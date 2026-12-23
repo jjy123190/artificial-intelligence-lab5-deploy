@@ -1,0 +1,23 @@
+{
+  "scope": "Saved v31 development evidence only; full verification environment is not bundled.",
+  "files": [
+    {
+      "source": "实验/results/qa_span_dev_replay_v31_20261219/summary.json",
+      "package": "后续改进/v31_summary.json",
+      "bytes": 70533,
+      "sha256": "7ef1e4e77e66f9f3cd4cdb89c391584e3e1c87780edad78a3b058a1ad3e1e5e4"
+    },
+    {
+      "source": "实验/results/qa_span_dev_replay_v31_20261219/decisions.jsonl",
+      "package": "后续改进/v31_decisions.jsonl",
+      "bytes": 662141,
+      "sha256": "a37172fcb7b86455f748a2f70474c5727f707603b91276222a3d0cdbbfbc3f45"
+    },
+    {
+      "source": "实验/qa/qa_span_dev_replay_v31_20261219/standalone_verify_receipt.json",
+      "package": "后续改进/v31_original_verify_receipt.json",
+      "bytes": 646,
+      "sha256": "67fe1ebff2d239d1328e8012f29d7565b92df3bccb5637b5a4163a8c035195b7"
+    }
+  ]
+}

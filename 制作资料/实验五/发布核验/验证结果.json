@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-23T02:32:09.012Z",
+  "checks": [
+    {
+      "name": "四方法离线复算",
+      "status": "passed",
+      "predictionScores": 2696,
+      "curvePositions": 674,
+      "summaryRows": 12,
+      "bootstrapComparisons": 12,
+      "bootstrapReplicates": 10000,
+      "receipt": "四方法复算.json"
+    },
+    {
+      "name": "历史v16离线复算",
+      "status": "passed",
+      "receipt": "历史结果复算.json"
+    },
+    {
+      "name": "课程后端测试",
+      "status": "passed",
+      "tests": 33,
+      "command": "python -B -X utf8 -m unittest tests.test_course -q"
+    },
+    {
+      "name": "前端生产构建",
+      "status": "passed",
+      "command": "npm run build"
+    },
+    {
+      "name": "前端路由检查",
+      "status": "passed",
+      "command": "npm run test:routes"
+    },
+    {
+      "name": "实验五浏览器检查",
+      "status": "passed",
+      "checks": 9,
+      "browser": "Microsoft Edge",
+      "receipt": "网页检查.json"
+    },
+    {
+      "name": "实验包完整性与链接",
+      "status": "passed",
+      "files": 192,
+      "localLinks": 82,
+      "receipt": "实验包完整性.json"
+    }
+  ]
+}

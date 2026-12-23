@@ -1,0 +1,552 @@
+{
+  "status": "passed",
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-23T02:29:57.669917+00:00",
+  "manifest": "核验/package_manifest.json",
+  "manifestSha256": "4b88ee6d61eab7c1a8380463358688a7d11a1759d983eedf61d1e3fc5c81073e",
+  "filesChecked": 192,
+  "bytesChecked": 21273324,
+  "localLinksChecked": 82,
+  "links": [
+    {
+      "document": "README.md",
+      "line": 13,
+      "target": "低资源语言RAG课程实验报告.docx",
+      "status": "passed"
+    },
+    {
+      "document": "README.md",
+      "line": 13,
+      "target": "低资源语言RAG课程实验报告.md",
+      "status": "passed"
+    },
+    {
+      "document": "README.md",
+      "line": 14,
+      "target": "报告更新审阅_20261222/修改与核验说明.md",
+      "status": "passed"
+    },
+    {
+      "document": "README.md",
+      "line": 15,
+      "target": "报告更新审阅_20261222/去AI味前后对比.md",
+      "status": "passed"
+    },
+    {
+      "document": "README.md",
+      "line": 16,
+      "target": "数据/四方法补测_20261222/RESULTS.md",
+      "status": "passed"
+    },
+    {
+      "document": "README.md",
+      "line": 16,
+      "target": "数据/四方法补测_20261222/summary.csv",
+      "status": "passed"
+    },
+    {
+      "document": "README.md",
+      "line": 17,
+      "target": "数据/四方法补测_20261222/scores.jsonl",
+      "status": "passed"
+    },
+    {
+      "document": "README.md",
+      "line": 17,
+      "target": "数据/四方法补测_20261222/curves.csv",
+      "status": "passed"
+    },
+    {
+      "document": "README.md",
+      "line": 18,
+      "target": "图表/四方法补测_20261222",
+      "status": "passed"
+    },
+    {
+      "document": "README.md",
+      "line": 19,
+      "target": "复现/reproduce_stage18.py",
+      "status": "passed"
+    },
+    {
+      "document": "README.md",
+      "line": 19,
+      "target": "复现/阶段十八复算结果/verification.json",
+      "status": "passed"
+    },
+    {
+      "document": "README.md",
+      "line": 20,
+      "target": "复现/reproduce.py",
+      "status": "passed"
+    },
+    {
+      "document": "README.md",
+      "line": 20,
+      "target": "复现/复算结果/verification.json",
+      "status": "passed"
+    },
+    {
+      "document": "README.md",
+      "line": 21,
+      "target": "源代码/README.md",
+      "status": "passed"
+    },
+    {
+      "document": "README.md",
+      "line": 22,
+      "target": "核验/package_manifest.json",
+      "status": "passed"
+    },
+    {
+      "document": "README.md",
+      "line": 22,
+      "target": "核验/verify_package.py",
+      "status": "passed"
+    },
+    {
+      "document": "低资源语言RAG课程实验报告.md",
+      "line": 41,
+      "target": "图表/系统流程.png",
+      "status": "passed"
+    },
+    {
+      "document": "低资源语言RAG课程实验报告.md",
+      "line": 217,
+      "target": "图表/四方法补测_20261222/split_comparison.png",
+      "status": "passed"
+    },
+    {
+      "document": "低资源语言RAG课程实验报告.md",
+      "line": 219,
+      "target": "图表/四方法补测_20261222/cumulative_train.png",
+      "status": "passed"
+    },
+    {
+      "document": "低资源语言RAG课程实验报告.md",
+      "line": 223,
+      "target": "图表/四方法补测_20261222/cumulative_dev.png",
+      "status": "passed"
+    },
+    {
+      "document": "低资源语言RAG课程实验报告.md",
+      "line": 225,
+      "target": "图表/四方法补测_20261222/cumulative_test.png",
+      "status": "passed"
+    },
+    {
+      "document": "低资源语言RAG课程实验报告.md",
+      "line": 231,
+      "target": "图表/四方法补测_20261222/three_splits_em.png",
+      "status": "passed"
+    },
+    {
+      "document": "低资源语言RAG课程实验报告.md",
+      "line": 237,
+      "target": "图表/四方法补测_20261222/three_splits_f1.png",
+      "status": "passed"
+    },
+    {
+      "document": "源代码/README.md",
+      "line": 7,
+      "target": "scripts/reranker_aligned_v5.py",
+      "status": "passed"
+    },
+    {
+      "document": "源代码/README.md",
+      "line": 8,
+      "target": "scripts/support_repair_v16.py",
+      "status": "passed"
+    },
+    {
+      "document": "源代码/README.md",
+      "line": 9,
+      "target": "scripts/verification_v16.py",
+      "status": "passed"
+    },
+    {
+      "document": "源代码/README.md",
+      "line": 10,
+      "target": "scripts/qa_v15.py",
+      "status": "passed"
+    },
+    {
+      "document": "源代码/README.md",
+      "line": 11,
+      "target": "scripts/retrieval_v15.py",
+      "status": "passed"
+    },
+    {
+      "document": "源代码/README.md",
+      "line": 12,
+      "target": "scripts/evaluate_v16.py",
+      "status": "passed"
+    },
+    {
+      "document": "源代码/README.md",
+      "line": 13,
+      "target": "scripts/translation_v15.py",
+      "status": "passed"
+    },
+    {
+      "document": "源代码/README.md",
+      "line": 13,
+      "target": "scripts/localize_v16.py",
+      "status": "passed"
+    },
+    {
+      "document": "源代码/README.md",
+      "line": 14,
+      "target": "configs/development_release_v16.json",
+      "status": "passed"
+    },
+    {
+      "document": "数据/四方法补测_20261222/RESULTS.md",
+      "line": 57,
+      "target": "charts/split_comparison.png",
+      "status": "passed"
+    },
+    {
+      "document": "数据/四方法补测_20261222/RESULTS.md",
+      "line": 59,
+      "target": "charts/split_comparison.svg",
+      "status": "passed"
+    },
+    {
+      "document": "数据/四方法补测_20261222/RESULTS.md",
+      "line": 61,
+      "target": "charts/cumulative_train.png",
+      "status": "passed"
+    },
+    {
+      "document": "数据/四方法补测_20261222/RESULTS.md",
+      "line": 63,
+      "target": "charts/cumulative_train.svg",
+      "status": "passed"
+    },
+    {
+      "document": "数据/四方法补测_20261222/RESULTS.md",
+      "line": 65,
+      "target": "charts/cumulative_dev.png",
+      "status": "passed"
+    },
+    {
+      "document": "数据/四方法补测_20261222/RESULTS.md",
+      "line": 67,
+      "target": "charts/cumulative_dev.svg",
+      "status": "passed"
+    },
+    {
+      "document": "数据/四方法补测_20261222/RESULTS.md",
+      "line": 69,
+      "target": "charts/cumulative_test.png",
+      "status": "passed"
+    },
+    {
+      "document": "数据/四方法补测_20261222/RESULTS.md",
+      "line": 71,
+      "target": "charts/cumulative_test.svg",
+      "status": "passed"
+    },
+    {
+      "document": "数据/四方法补测_20261222/RESULTS.md",
+      "line": 73,
+      "target": "charts/three_splits_em.png",
+      "status": "passed"
+    },
+    {
+      "document": "数据/四方法补测_20261222/RESULTS.md",
+      "line": 75,
+      "target": "charts/three_splits_em.svg",
+      "status": "passed"
+    },
+    {
+      "document": "数据/四方法补测_20261222/RESULTS.md",
+      "line": 77,
+      "target": "charts/three_splits_f1.png",
+      "status": "passed"
+    },
+    {
+      "document": "数据/四方法补测_20261222/RESULTS.md",
+      "line": 79,
+      "target": "charts/three_splits_f1.svg",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 3,
+      "target": "../低资源语言RAG课程实验报告.docx",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 3,
+      "target": "../低资源语言RAG课程实验报告.md",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 18,
+      "target": "../数据/四方法补测_20261222/RESULTS.md",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 18,
+      "target": "../数据/四方法补测_20261222/PROTOCOL.md",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 22,
+      "target": "anti-defensive-writing-SKILL.md",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 22,
+      "target": "lieflat-less-ai-tone-SKILL.md",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 24,
+      "target": "changes.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 24,
+      "target": "post_edit_style_adjustments.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 26,
+      "target": "approved_changes_completed.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 35,
+      "target": "去AI味前后对比.md",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 37,
+      "target": "after_candidates_labeled.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 37,
+      "target": "after_local_hits_labeled.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 37,
+      "target": "after_review_summary.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 51,
+      "target": "../核验/stage18_current_check/verification.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 53,
+      "target": "../复现/复算结果/verification.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 54,
+      "target": "../核验/browser_20261222/lab05-qa.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 55,
+      "target": "../核验/report_visual_review_20261222.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 56,
+      "target": "../核验/delivery_consistency_20261222.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 57,
+      "target": "../核验/package_manifest.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 57,
+      "target": "../核验/package_verification.json",
+      "status": "generated_receipt"
+    },
+    {
+      "document": "报告更新审阅_20261222/修改与核验说明.md",
+      "line": 59,
+      "target": "../核验/validation_receipts_20261222.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/去AI味前后对比.md",
+      "line": 3,
+      "target": "original_report.md",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/去AI味前后对比.md",
+      "line": 3,
+      "target": "../低资源语言RAG课程实验报告.md",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/去AI味前后对比.md",
+      "line": 23,
+      "target": "approved_changes_completed.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/去AI味前后对比.md",
+      "line": 23,
+      "target": "changes.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/去AI味前后对比.md",
+      "line": 33,
+      "target": "after_candidates_labeled.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/去AI味前后对比.md",
+      "line": 33,
+      "target": "after_local_hits_labeled.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/去AI味前后对比.md",
+      "line": 33,
+      "target": "after_review_summary.json",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/去AI味前后对比.md",
+      "line": 153,
+      "target": "../图表/系统流程.png",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/去AI味前后对比.md",
+      "line": 342,
+      "target": "../图表/四方法补测_20261222/split_comparison.png",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/去AI味前后对比.md",
+      "line": 344,
+      "target": "../图表/四方法补测_20261222/cumulative_train.png",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/去AI味前后对比.md",
+      "line": 348,
+      "target": "../图表/四方法补测_20261222/cumulative_dev.png",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/去AI味前后对比.md",
+      "line": 350,
+      "target": "../图表/四方法补测_20261222/cumulative_test.png",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/去AI味前后对比.md",
+      "line": 356,
+      "target": "../图表/四方法补测_20261222/three_splits_em.png",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/去AI味前后对比.md",
+      "line": 362,
+      "target": "../图表/四方法补测_20261222/three_splits_f1.png",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/README.md",
+      "line": 5,
+      "target": "../README.md",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/README.md",
+      "line": 5,
+      "target": "../低资源语言RAG课程实验报告.md",
+      "status": "passed"
+    },
+    {
+      "document": "报告更新审阅_20261222/README.md",
+      "line": 5,
+      "target": "修改与核验说明.md",
+      "status": "passed"
+    }
+  ],
+  "companionWorkspaceLinks": [
+    {
+      "document": "README.md",
+      "line": 7,
+      "target": "../../../deliverables/README.md#实验五",
+      "status": "companion_workspace_link_outside_package"
+    },
+    {
+      "document": "README.md",
+      "line": 7,
+      "target": "../../运行说明/实验五补测与展示.md",
+      "status": "companion_workspace_link_outside_package"
+    },
+    {
+      "document": "README.md",
+      "line": 7,
+      "target": "../../../制作资料/实验五/README.md",
+      "status": "companion_workspace_link_outside_package"
+    },
+    {
+      "document": "README.md",
+      "line": 77,
+      "target": "../../web",
+      "status": "companion_workspace_link_outside_package"
+    },
+    {
+      "document": "README.md",
+      "line": 77,
+      "target": "../../运行说明/实验五补测与展示.md",
+      "status": "companion_workspace_link_outside_package"
+    },
+    {
+      "document": "低资源语言RAG课程实验报告.md",
+      "line": 453,
+      "target": "../../运行说明/实验五补测与展示.md",
+      "status": "companion_workspace_link_outside_package"
+    },
+    {
+      "document": "报告更新审阅_20261222/去AI味前后对比.md",
+      "line": 578,
+      "target": "../../仓库预览/artificial-intelligence-main/源码/运行说明/实验五补测</ins>与<del>交付状态**</del><ins>展示.md",
+      "status": "companion_workspace_link_outside_package"
+    }
+  ],
+  "errors": [],
+  "scope": "Verifies saved package bytes and package-local Markdown links; numerical and visual validation have separate receipts.",
+  "modelCalls": 0,
+  "networkCalls": 0
+}

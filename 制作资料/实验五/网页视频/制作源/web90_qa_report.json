@@ -1,0 +1,279 @@
+{
+  "file": "F:\\人工智能\\演示视频_20261222\\网页演示_逻辑清晰版\\02_豪萨语RAG_网页演示_逻辑清晰版_90秒.mp4",
+  "duration": 90.0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 2160,
+  "chapters": [
+    {
+      "id": 0,
+      "time_base": "1/48000",
+      "start": 0,
+      "start_time": "0.000000",
+      "end": 336000,
+      "end_time": "7.000000",
+      "tags": {
+        "title": "实验目标"
+      }
+    },
+    {
+      "id": 1,
+      "time_base": "1/48000",
+      "start": 336000,
+      "start_time": "7.000000",
+      "end": 1224000,
+      "end_time": "25.500000",
+      "tags": {
+        "title": "四种方法"
+      }
+    },
+    {
+      "id": 2,
+      "time_base": "1/48000",
+      "start": 1224000,
+      "start_time": "25.500000",
+      "end": 2246400,
+      "end_time": "46.800000",
+      "tags": {
+        "title": "同题结果"
+      }
+    },
+    {
+      "id": 3,
+      "time_base": "1/48000",
+      "start": 2246400,
+      "start_time": "46.800000",
+      "end": 3009600,
+      "end_time": "62.700000",
+      "tags": {
+        "title": "案例：97与短答整理"
+      }
+    },
+    {
+      "id": 4,
+      "time_base": "1/48000",
+      "start": 3009600,
+      "start_time": "62.700000",
+      "end": 3528000,
+      "end_time": "73.500000",
+      "tags": {
+        "title": "案例：保留数量限定"
+      }
+    },
+    {
+      "id": 5,
+      "time_base": "1/48000",
+      "start": 3528000,
+      "start_time": "73.500000",
+      "end": 4320000,
+      "end_time": "90.000000",
+      "tags": {
+        "title": "结论与下一步"
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "id": "intro",
+      "time": 3.725,
+      "bounds": [
+        688,
+        985,
+        1217,
+        1049
+      ],
+      "max_text_width": 722.0
+    },
+    {
+      "id": "methods_ab",
+      "time": 10.883,
+      "bounds": [
+        731,
+        985,
+        1189,
+        1049
+      ],
+      "max_text_width": 608.0
+    },
+    {
+      "id": "methods_c",
+      "time": 16.731,
+      "bounds": [
+        708,
+        985,
+        1211,
+        1049
+      ],
+      "max_text_width": 668.5
+    },
+    {
+      "id": "methods_plus",
+      "time": 22.512,
+      "bounds": [
+        673,
+        985,
+        1246,
+        1049
+      ],
+      "max_text_width": 760.0
+    },
+    {
+      "id": "results_scope",
+      "time": 30.403,
+      "bounds": [
+        644,
+        985,
+        1274,
+        1049
+      ],
+      "max_text_width": 836.0
+    },
+    {
+      "id": "results_abc",
+      "time": 37.545,
+      "bounds": [
+        699,
+        985,
+        1219,
+        1049
+      ],
+      "max_text_width": 691.0
+    },
+    {
+      "id": "results_plus",
+      "time": 43.756,
+      "bounds": [
+        715,
+        985,
+        1204,
+        1049
+      ],
+      "max_text_width": 649.4
+    },
+    {
+      "id": "case18_evidence",
+      "time": 51.791,
+      "bounds": [
+        586,
+        985,
+        1315,
+        1049
+      ],
+      "max_text_width": 988.5
+    },
+    {
+      "id": "case18_answer",
+      "time": 59.392,
+      "bounds": [
+        722,
+        985,
+        1198,
+        1049
+      ],
+      "max_text_width": 633.4
+    },
+    {
+      "id": "case26_change",
+      "time": 66.39,
+      "bounds": [
+        801,
+        985,
+        1118,
+        1049
+      ],
+      "max_text_width": 469.1
+    },
+    {
+      "id": "case26_meaning",
+      "time": 71.118,
+      "bounds": [
+        792,
+        985,
+        1145,
+        1049
+      ],
+      "max_text_width": 494.0
+    },
+    {
+      "id": "conclusion",
+      "time": 77.3,
+      "bounds": [
+        702,
+        985,
+        1217,
+        1049
+      ],
+      "max_text_width": 684.0
+    },
+    {
+      "id": "next",
+      "time": 84.245,
+      "bounds": [
+        630,
+        985,
+        1289,
+        1049
+      ],
+      "max_text_width": 874.0
+    }
+  ],
+  "actions": [
+    {
+      "label": "case18-evidence",
+      "time": 54.403,
+      "frame": "F:\\人工智能\\演示视频_20261222\\工作文件\\网页逻辑重构\\qa\\action_case18-evidence.png"
+    },
+    {
+      "label": "case18-short-answer",
+      "time": 58.939,
+      "frame": "F:\\人工智能\\演示视频_20261222\\工作文件\\网页逻辑重构\\qa\\action_case18-short-answer.png"
+    },
+    {
+      "label": "case26-scope",
+      "time": 69.684,
+      "frame": "F:\\人工智能\\演示视频_20261222\\工作文件\\网页逻辑重构\\qa\\action_case26-scope.png"
+    },
+    {
+      "label": "conclusion",
+      "time": 74.306,
+      "frame": "F:\\人工智能\\演示视频_20261222\\工作文件\\网页逻辑重构\\qa\\action_conclusion.png"
+    }
+  ],
+  "audio": {
+    "duration": 90.0,
+    "source_peak": 0.794097900390625,
+    "delivered_peak": 0.7940036058425903,
+    "clipped_samples": 0,
+    "source_delivered_correlation": 0.9999672391806754,
+    "last_line_end": 87.3915625,
+    "closing_pause_seconds": 2.6084374999999937
+  },
+  "ending": {
+    "held_summary_image_mae": 2.539950872699474,
+    "faded_last_frame_mae": 3.5331360918209875,
+    "fade_start": 89.35,
+    "fade_duration": 0.65
+  },
+  "asr_key_checks": {
+    "intro": true,
+    "results_abc": true,
+    "results_plus": true,
+    "case18_evidence": true,
+    "case26_change": true,
+    "next": true
+  },
+  "bytes": 6561093,
+  "sha256": "2c4019aa873e2b0b19d2bbf241a707e6f4f428072a3301f026e100c39977b728",
+  "voice": {
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-25%",
+    "pitch": "+0Hz",
+    "tempo": [
+      1.09,
+      1.5
+    ]
+  }
+}

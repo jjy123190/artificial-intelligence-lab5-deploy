@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-22T12:59:47.534350+08:00",
+  "rankings_sha256": {
+    "train": "8431efbe1ef1db027a73521d83f8586322eaa299f09ab14a192813796b0e7c75",
+    "test": "14761043e59414c7dd877b9fcff85bf01e696255fe1cd86fcc3777dc8bdaae8c"
+  },
+  "test_vectors_sha256": "99d67feaf29167423ce239715d287b33e38cd49ddd029c93b53e0d3761d8282b",
+  "dev_top20_replay_rows": 196,
+  "reused_train_vectors": 179,
+  "new_test_vectors": 299,
+  "encoder_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "torch": "2.8.0+cpu",
+  "max_query_tokens": 31,
+  "truncated_queries": 0,
+  "test_encoding_seconds": 2.331177000000025,
+  "reference_labels_used": false
+}

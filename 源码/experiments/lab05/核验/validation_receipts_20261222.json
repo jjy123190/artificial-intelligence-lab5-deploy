@@ -1,0 +1,623 @@
+{
+  "capturedAt": "2026-12-22T10:06:34.911Z",
+  "purpose": "保存本轮和历史复算、浏览器及Word视觉审阅的验收结果快照；原复算输出可重生成。",
+  "receipts": [
+    {
+      "path": "核验/stage18_current_check/verification.json",
+      "sha256": "516aaae42b55bab5c30e2650340292d31040c802e242f7d120e76d3c343f8d9e",
+      "record": {
+        "status": "passed",
+        "input_hashes_checked": 36,
+        "prediction_scores_recomputed": 2696,
+        "questions": 674,
+        "split_questions": {
+          "train": 179,
+          "dev": 196,
+          "test": 299
+        },
+        "split_labeled": {
+          "train": 178,
+          "dev": 196,
+          "test": 299
+        },
+        "summary_rows": 12,
+        "curve_positions": 674,
+        "paired_comparisons": 12,
+        "bootstrap_intervals_recomputed": 12,
+        "bootstrap_intervals_integrity_checked": 12,
+        "bootstrap_replicates": 10000,
+        "seed": 20261219,
+        "raw_prediction_rows": 956,
+        "unique_new_calls": 954,
+        "source_schema_valid": 942,
+        "source_truncated": 1,
+        "all_raw_rows_retained": true,
+        "article_groups_disjoint": true,
+        "model_calls": 0,
+        "network_calls": 0,
+        "independently_validated_factuality": false,
+        "limits": [
+          "Recomputes frozen cached predictions; does not regenerate outputs or retrain models.",
+          "EM/F1 measure text matching. No new human judgments or H_auto are produced.",
+          "Curves follow fixed question order and are not optimization/epoch learning curves.",
+          "Dev was used for development; Test had already been evaluated before the A/B supplement."
+        ]
+      }
+    },
+    {
+      "path": "复现/复算结果/verification.json",
+      "sha256": "5a97354e1f1eeb99dff77de7c287fe5bb16e877449b0e22abe4b43cc7b3251dd",
+      "record": {
+        "status": "passed",
+        "input_hashes_checked": 14,
+        "dev_questions": 196,
+        "normal_outputs_recomputed": 144,
+        "lexical_forms_recomputed_per_output": 2,
+        "archived_outputs_with_controls": 151,
+        "main_comparison_outputs": 36,
+        "main_common_questions": 12,
+        "retrieval_methods": 5,
+        "top20_rank_records_verified": 980,
+        "machine_reference_reviews": 36,
+        "machine_judgments_independently_semantically_validated": false,
+        "test_records_opened": 0,
+        "model_calls": 0,
+        "network_calls": 0,
+        "qa_summary": [
+          {
+            "cohort": "new_Dev12",
+            "arm": "A_native",
+            "n": 12,
+            "em_count": 1,
+            "em": 0.08333333333333333,
+            "token_f1": 0.11375661375661376,
+            "answered_by_flag": 12,
+            "abstained_by_flag": 0,
+            "answer_coverage_by_flag": 1,
+            "correction_calls": 0,
+            "contract_valid": 12
+          },
+          {
+            "cohort": "new_Dev12",
+            "arm": "B_monolingual",
+            "n": 12,
+            "em_count": 2,
+            "em": 0.16666666666666666,
+            "token_f1": 0.3173076923076923,
+            "answered_by_flag": 12,
+            "abstained_by_flag": 0,
+            "answer_coverage_by_flag": 1,
+            "correction_calls": 0,
+            "contract_valid": 10
+          },
+          {
+            "cohort": "new_Dev12",
+            "arm": "C_translation_BM25",
+            "n": 12,
+            "em_count": 2,
+            "em": 0.16666666666666666,
+            "token_f1": 0.2777777777777778,
+            "answered_by_flag": 12,
+            "abstained_by_flag": 0,
+            "answer_coverage_by_flag": 1,
+            "correction_calls": 0,
+            "contract_valid": 10
+          },
+          {
+            "cohort": "new_Dev12",
+            "arm": "D_crosslingual",
+            "n": 12,
+            "em_count": 2,
+            "em": 0.16666666666666666,
+            "token_f1": 0.27777777777777773,
+            "answered_by_flag": 10,
+            "abstained_by_flag": 2,
+            "answer_coverage_by_flag": 0.8333333333333334,
+            "correction_calls": 0,
+            "contract_valid": 7
+          },
+          {
+            "cohort": "new_Dev12",
+            "arm": "F_D_checked",
+            "n": 12,
+            "em_count": 2,
+            "em": 0.16666666666666666,
+            "token_f1": 0.27777777777777773,
+            "answered_by_flag": 5,
+            "abstained_by_flag": 7,
+            "answer_coverage_by_flag": 0.4166666666666667,
+            "correction_calls": 7,
+            "contract_valid": 12
+          },
+          {
+            "cohort": "new_Dev12",
+            "arm": "Dprime_density",
+            "n": 12,
+            "em_count": 2,
+            "em": 0.16666666666666666,
+            "token_f1": 0.3209150326797386,
+            "answered_by_flag": 11,
+            "abstained_by_flag": 1,
+            "answer_coverage_by_flag": 0.9166666666666666,
+            "correction_calls": 0,
+            "contract_valid": 10
+          },
+          {
+            "cohort": "new_Dev12",
+            "arm": "E_R5_MT",
+            "n": 12,
+            "em_count": 2,
+            "em": 0.16666666666666666,
+            "token_f1": 0.34059829059829055,
+            "answered_by_flag": 11,
+            "abstained_by_flag": 1,
+            "answer_coverage_by_flag": 0.9166666666666666,
+            "correction_calls": 0,
+            "contract_valid": 7
+          },
+          {
+            "cohort": "new_Dev12",
+            "arm": "G_R5_checked",
+            "n": 12,
+            "em_count": 1,
+            "em": 0.08333333333333333,
+            "token_f1": 0.2239316239316239,
+            "answered_by_flag": 5,
+            "abstained_by_flag": 7,
+            "answer_coverage_by_flag": 0.4166666666666667,
+            "correction_calls": 7,
+            "contract_valid": 12
+          },
+          {
+            "cohort": "exposed_pilot24",
+            "arm": "E_R5_MT",
+            "n": 24,
+            "em_count": 11,
+            "em": 0.4583333333333333,
+            "token_f1": 0.4861111111111111,
+            "answered_by_flag": 24,
+            "abstained_by_flag": 0,
+            "answer_coverage_by_flag": 1,
+            "correction_calls": 0,
+            "contract_valid": 22
+          },
+          {
+            "cohort": "exposed_pilot24",
+            "arm": "G_R5_checked",
+            "n": 24,
+            "em_count": 6,
+            "em": 0.25,
+            "token_f1": 0.2777777777777778,
+            "answered_by_flag": 11,
+            "abstained_by_flag": 13,
+            "answer_coverage_by_flag": 0.4583333333333333,
+            "correction_calls": 14,
+            "contract_valid": 24
+          }
+        ],
+        "retrieval": [
+          {
+            "method": "B_monolingual",
+            "scope": "all_Dev196",
+            "n": 196,
+            "hit_at_1": 114,
+            "recall_at_1": 0.5816326530612245,
+            "hit_at_3": 153,
+            "recall_at_3": 0.7806122448979592,
+            "hit_at_20": 180,
+            "recall_at_20": 0.9183673469387755
+          },
+          {
+            "method": "B_monolingual",
+            "scope": "new_generation_Dev12",
+            "n": 12,
+            "hit_at_1": 4,
+            "recall_at_1": 0.3333333333333333,
+            "hit_at_3": 9,
+            "recall_at_3": 0.75,
+            "hit_at_20": 11,
+            "recall_at_20": 0.9166666666666666
+          },
+          {
+            "method": "C_translation_BM25",
+            "scope": "all_Dev196",
+            "n": 196,
+            "hit_at_1": 112,
+            "recall_at_1": 0.5714285714285714,
+            "hit_at_3": 137,
+            "recall_at_3": 0.6989795918367347,
+            "hit_at_20": 175,
+            "recall_at_20": 0.8928571428571429
+          },
+          {
+            "method": "C_translation_BM25",
+            "scope": "new_generation_Dev12",
+            "n": 12,
+            "hit_at_1": 6,
+            "recall_at_1": 0.5,
+            "hit_at_3": 6,
+            "recall_at_3": 0.5,
+            "hit_at_20": 10,
+            "recall_at_20": 0.8333333333333334
+          },
+          {
+            "method": "D_crosslingual_E5",
+            "scope": "all_Dev196",
+            "n": 196,
+            "hit_at_1": 90,
+            "recall_at_1": 0.45918367346938777,
+            "hit_at_3": 125,
+            "recall_at_3": 0.6377551020408163,
+            "hit_at_20": 157,
+            "recall_at_20": 0.8010204081632653
+          },
+          {
+            "method": "D_crosslingual_E5",
+            "scope": "new_generation_Dev12",
+            "n": 12,
+            "hit_at_1": 3,
+            "recall_at_1": 0.25,
+            "hit_at_3": 5,
+            "recall_at_3": 0.4166666666666667,
+            "hit_at_20": 8,
+            "recall_at_20": 0.6666666666666666
+          },
+          {
+            "method": "Dprime_density",
+            "scope": "all_Dev196",
+            "n": 196,
+            "hit_at_1": 107,
+            "recall_at_1": 0.5459183673469388,
+            "hit_at_3": 142,
+            "recall_at_3": 0.7244897959183674,
+            "hit_at_20": 170,
+            "recall_at_20": 0.8673469387755102
+          },
+          {
+            "method": "Dprime_density",
+            "scope": "new_generation_Dev12",
+            "n": 12,
+            "hit_at_1": 3,
+            "recall_at_1": 0.25,
+            "hit_at_3": 6,
+            "recall_at_3": 0.5,
+            "hit_at_20": 8,
+            "recall_at_20": 0.6666666666666666
+          },
+          {
+            "method": "E_R5",
+            "scope": "all_Dev196",
+            "n": 196,
+            "hit_at_1": 122,
+            "recall_at_1": 0.6224489795918368,
+            "hit_at_3": 154,
+            "recall_at_3": 0.7857142857142857,
+            "hit_at_20": 170,
+            "recall_at_20": 0.8673469387755102
+          },
+          {
+            "method": "E_R5",
+            "scope": "new_generation_Dev12",
+            "n": 12,
+            "hit_at_1": 5,
+            "recall_at_1": 0.4166666666666667,
+            "hit_at_3": 7,
+            "recall_at_3": 0.5833333333333334,
+            "hit_at_20": 8,
+            "recall_at_20": 0.6666666666666666
+          }
+        ],
+        "machine_reference_review": [
+          {
+            "arm": "A_native",
+            "n": 12,
+            "supported": 4,
+            "contradicted": 5,
+            "undetermined": 3,
+            "abstained_by_content": 0,
+            "abstained_by_flag": 0,
+            "nonabstained_English": 12,
+            "determinate": 9,
+            "reference_conflict_determinate": 0.5555555555555556,
+            "determinate_coverage": 0.75,
+            "conflict_lower_bound": 0.4166666666666667,
+            "conflict_upper_bound": 0.6666666666666666
+          },
+          {
+            "arm": "B_monolingual",
+            "n": 12,
+            "supported": 6,
+            "contradicted": 3,
+            "undetermined": 2,
+            "abstained_by_content": 1,
+            "abstained_by_flag": 0,
+            "nonabstained_English": 11,
+            "determinate": 9,
+            "reference_conflict_determinate": 0.3333333333333333,
+            "determinate_coverage": 0.8181818181818182,
+            "conflict_lower_bound": 0.2727272727272727,
+            "conflict_upper_bound": 0.45454545454545453
+          },
+          {
+            "arm": "G_R5_checked",
+            "n": 12,
+            "supported": 5,
+            "contradicted": 0,
+            "undetermined": 0,
+            "abstained_by_content": 7,
+            "abstained_by_flag": 7,
+            "nonabstained_English": 5,
+            "determinate": 5,
+            "reference_conflict_determinate": 0,
+            "determinate_coverage": 1,
+            "conflict_lower_bound": 0,
+            "conflict_upper_bound": 0
+          }
+        ],
+        "limits": [
+          "Recomputes cached output metrics, not generation or retraining.",
+          "Does not validate the semantic truth of manually authored machine review judgments.",
+          "English companion reference-conflict diagnostics are not validated Hausa hallucination rates.",
+          "Development-only evidence; no independent Test performance claim."
+        ]
+      }
+    },
+    {
+      "path": "复现/阶段十八复算结果/verification.json",
+      "sha256": "516aaae42b55bab5c30e2650340292d31040c802e242f7d120e76d3c343f8d9e",
+      "record": {
+        "status": "passed",
+        "input_hashes_checked": 36,
+        "prediction_scores_recomputed": 2696,
+        "questions": 674,
+        "split_questions": {
+          "train": 179,
+          "dev": 196,
+          "test": 299
+        },
+        "split_labeled": {
+          "train": 178,
+          "dev": 196,
+          "test": 299
+        },
+        "summary_rows": 12,
+        "curve_positions": 674,
+        "paired_comparisons": 12,
+        "bootstrap_intervals_recomputed": 12,
+        "bootstrap_intervals_integrity_checked": 12,
+        "bootstrap_replicates": 10000,
+        "seed": 20261219,
+        "raw_prediction_rows": 956,
+        "unique_new_calls": 954,
+        "source_schema_valid": 942,
+        "source_truncated": 1,
+        "all_raw_rows_retained": true,
+        "article_groups_disjoint": true,
+        "model_calls": 0,
+        "network_calls": 0,
+        "independently_validated_factuality": false,
+        "limits": [
+          "Recomputes frozen cached predictions; does not regenerate outputs or retrain models.",
+          "EM/F1 measure text matching. No new human judgments or H_auto are produced.",
+          "Curves follow fixed question order and are not optimization/epoch learning curves.",
+          "Dev was used for development; Test had already been evaluated before the A/B supplement."
+        ]
+      }
+    },
+    {
+      "path": "核验/browser_20261222/lab05-qa.json",
+      "sha256": "621a1c3448fb0e85ba267cb762d3ef1b930dc18271247909db877029aa380bde",
+      "record": {
+        "base": "http://127.0.0.1:8876",
+        "checks": [
+          "home card and all task entries",
+          "all 12 table rows agree with sealed data",
+          "same-axis curves, toggles and keyboard readout",
+          "downloads contain real data and charts",
+          "case filters, four answers and source documents",
+          "protocol, improvements and direct reload",
+          "responsive layouts, navigation and no page overflow",
+          "request error offers a working retry",
+          "no JavaScript errors or failed real requests"
+        ],
+        "errors": [],
+        "failedRequests": [],
+        "at": "2026-12-22T09:37:29.188Z"
+      }
+    },
+    {
+      "path": "核验/report_visual_review_20261222.json",
+      "sha256": "d514dfcbfd0ccd8edd4263a7b5885d9e34151c67c587095804e18661d1cf797c",
+      "record": {
+        "schemaVersion": 1,
+        "reviewedAt": "2026-12-22T09:59:06.065Z",
+        "reviewer": "Codex 会话内逐页视觉审阅",
+        "document": "低资源语言RAG课程实验报告.docx",
+        "docxSha256": "92a327cee59b6eafd57a8af68a9cbe4305a9ecb73ef355b73580abd8b074880f",
+        "renderReceipt": "核验/render_20261222/render_receipt.json",
+        "renderReceiptSha256": "9bda29dde6743044a831686d8f8b570abdcb7a109b24b84f1ec6214188bb187f",
+        "pageCount": 25,
+        "tableCount": 19,
+        "status": "passed",
+        "pages": [
+          {
+            "page": 1,
+            "path": "核验/render_20261222/page-01.png",
+            "sha256": "ede14991dc847dede72e9749d4d7da73d189ed56c5c060720f970e002ae90a2c",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 2,
+            "path": "核验/render_20261222/page-02.png",
+            "sha256": "910c3f85bab9efe2157afa5020322e21ffcad1a65ee0cbdfcd9eed237e578506",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 3,
+            "path": "核验/render_20261222/page-03.png",
+            "sha256": "43ea35e206b8beeb45541b78afc4260a2d69d74f2fb4077fb2e59a54b772b7a8",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 4,
+            "path": "核验/render_20261222/page-04.png",
+            "sha256": "3a6a079a36444fa5ee2ed598bae9b09678bec38e33b47af39c2a6953328e3746",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 5,
+            "path": "核验/render_20261222/page-05.png",
+            "sha256": "05655546c3cd04183852bbcbf872ca3a65acdc9e1a355ae4d5df347be8aa9312",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 6,
+            "path": "核验/render_20261222/page-06.png",
+            "sha256": "57aedbd531746dddfed1e2ba0992f596e95a5aab07049c6e02453fe241866276",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 7,
+            "path": "核验/render_20261222/page-07.png",
+            "sha256": "25d9c2ac0a2c504542270e0adde683b707d31646f9b6dab3ae76827ff623c6a8",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 8,
+            "path": "核验/render_20261222/page-08.png",
+            "sha256": "ca0802e9ca83c8c93c2149b65ccf66216acd6ee2aed06dbfc5d0b8547103decb",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 9,
+            "path": "核验/render_20261222/page-09.png",
+            "sha256": "1ddc23974dacb3889fe1e3172da6d58683c9224928adb0ed8726d34b0bd074e5",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 10,
+            "path": "核验/render_20261222/page-10.png",
+            "sha256": "57987806af5959b95e5e516697786e74cadf294ccf031d71067f441b8479587e",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 11,
+            "path": "核验/render_20261222/page-11.png",
+            "sha256": "128824087a1d6b9505b0d3325615ca99d7b8158eda6cbb44be94f1da92caac07",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 12,
+            "path": "核验/render_20261222/page-12.png",
+            "sha256": "1a73cf0c91698a09a56666386ba85d596cad1354d255ff35d3d851f0b13dcdd3",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 13,
+            "path": "核验/render_20261222/page-13.png",
+            "sha256": "dd5552221ae656f8d016452a6a27c454ad4a09544a1f8d3048f30aa6f1ae1c76",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 14,
+            "path": "核验/render_20261222/page-14.png",
+            "sha256": "f5066cb3f3c615d840887d375dd84c9607d74193990842f5666ce0dc10f307a7",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 15,
+            "path": "核验/render_20261222/page-15.png",
+            "sha256": "7b0242e2b7aa8d0d431f1853ec67d3ac1703f229dc6116747a54c16a3500ffc9",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 16,
+            "path": "核验/render_20261222/page-16.png",
+            "sha256": "57da956177ecf761fd22984b31c85e2323702feaaadd9740f949d2ce73edb863",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 17,
+            "path": "核验/render_20261222/page-17.png",
+            "sha256": "468474095ed14c5b0796a76e0ee9ca0a93c1fbd6e05675331ccbea16f8b93a9d",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 18,
+            "path": "核验/render_20261222/page-18.png",
+            "sha256": "33245fc969244cf08183df44bc801bcff2b7777eddbb82e35bfa7bf178e9f203",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 19,
+            "path": "核验/render_20261222/page-19.png",
+            "sha256": "274df6b138e0ecf3b5043ac62c3743867e5d735696502006735f8b67ff6ff11c",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 20,
+            "path": "核验/render_20261222/page-20.png",
+            "sha256": "0ce0d46f3ba80491270b55262e7aa0f76be904fd6c9406d5a8167377a3f0b03b",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 21,
+            "path": "核验/render_20261222/page-21.png",
+            "sha256": "2904035abb28bea6f7862835cf3725408042981b4e1536f3c976647058adc25e",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 22,
+            "path": "核验/render_20261222/page-22.png",
+            "sha256": "223b67d70bf23d780509b4109820bba9718e808881d9c022ce074434367c4714",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 23,
+            "path": "核验/render_20261222/page-23.png",
+            "sha256": "59bf37606e198f9f7af095f7684acb53730423f5490de9b69b4404a0d54b46e5",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 24,
+            "path": "核验/render_20261222/page-24.png",
+            "sha256": "b9f45bcf869baa50c3894c4c2075d1500de62f141d431f457959da9b08a42403",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          },
+          {
+            "page": 25,
+            "path": "核验/render_20261222/page-25.png",
+            "sha256": "3768f69482e40f55766c203021997f1849da360e5f4769224618c228eec77fcc",
+            "status": "passed",
+            "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+          }
+        ],
+        "limitations": "仅记录版面视觉核验；实验数值另由离线复算记录支撑。核验/report_word.pdf 是历史文件，未作为本次报告验收对象。"
+      }
+    }
+  ]
+}

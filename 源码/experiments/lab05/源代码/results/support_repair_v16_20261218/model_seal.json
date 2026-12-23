@@ -1,0 +1,10 @@
+{
+  "model_config_sha256": "2dbf08eb6a7c48f5a2db14d719a2327d80cd58e283952fd59dc1e0e8e2073ae1",
+  "calibration_predictions_sha256": "d9a85a2737cc5a3f4966bedefbe94fe2ce821468a71cec934079c25f2417675d",
+  "models": {
+    "results/support_repair_v16_20261218/models/seed_20261218.safetensors": "1fa7bce83213fdc437d7f8ac612ef8459149716922cc213367f166f6ad3e6552",
+    "results/support_repair_v16_20261218/models/seed_20261219.safetensors": "8421404fa88a0d75ac784b7e1f70912c2d3243b90ae4c3cf5950a14124458309",
+    "results/support_repair_v16_20261218/models/seed_20261220.safetensors": "9f96415e57b28be2de7ef516eb84f8f0eab9ec9d4104747fd7492c99927c5840"
+  },
+  "before_any_v16_generated_Dev_scoring": true
+}

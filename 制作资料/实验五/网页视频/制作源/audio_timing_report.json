@@ -1,0 +1,73 @@
+{
+  "speech_seconds": 74.62052083333333,
+  "audio_seconds": 90,
+  "last_speech_end": 87.3915625,
+  "peak": 0.794097900390625,
+  "lines": [
+    {
+      "id": "intro",
+      "duration": 5.681895833333333,
+      "peak": 0.793182373046875
+    },
+    {
+      "id": "methods_ab",
+      "duration": 5.968979166666666,
+      "peak": 0.787353515625
+    },
+    {
+      "id": "methods_c",
+      "duration": 4.8754375,
+      "peak": 0.790069580078125
+    },
+    {
+      "id": "methods_plus",
+      "duration": 5.293895833333333,
+      "peak": 0.787811279296875
+    },
+    {
+      "id": "results_scope",
+      "duration": 7.5500625,
+      "peak": 0.792572021484375
+    },
+    {
+      "id": "results_abc",
+      "duration": 6.171979166666667,
+      "peak": 0.78948974609375
+    },
+    {
+      "id": "results_plus",
+      "duration": 5.192208333333333,
+      "peak": 0.789459228515625
+    },
+    {
+      "id": "case18_evidence",
+      "duration": 6.7113958333333334,
+      "peak": 0.790802001953125
+    },
+    {
+      "id": "case18_answer",
+      "duration": 5.6226666666666665,
+      "peak": 0.793182373046875
+    },
+    {
+      "id": "case26_change",
+      "duration": 4.7093541666666665,
+      "peak": 0.79241943359375
+    },
+    {
+      "id": "case26_meaning",
+      "duration": 3.8514166666666667,
+      "peak": 0.7327880859375
+    },
+    {
+      "id": "conclusion",
+      "duration": 5.999666666666666,
+      "peak": 0.794097900390625
+    },
+    {
+      "id": "next",
+      "duration": 6.9915625,
+      "peak": 0.77850341796875
+    }
+  ]
+}

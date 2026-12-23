@@ -1,0 +1,84 @@
+{
+  "stage": "after",
+  "reviewDate": "2026-12-22",
+  "reportSha256": "79cc1134e65f74756c183d27f85d9696dace4aee3d32597a05dd916f6b0f67a1",
+  "hanCharacters": 8216,
+  "scriptParagraphs": 104,
+  "scriptHeadings": 64,
+  "candidateCount": 187,
+  "rename": {
+    "candidates": 81,
+    "groups": 0,
+    "groupsPerCandidateParagraph": 0,
+    "paragraphsAtLeastTwo": 0,
+    "labels": {
+      "0组": 81
+    }
+  },
+  "cohesion": {
+    "candidates": 83,
+    "labels": {
+      "无法判断": 5,
+      "明确承接": 41,
+      "有关但转换突然": 37
+    },
+    "longestChain": 8,
+    "longChains": [
+      {
+        "interfaces": 8,
+        "startIndex": 47,
+        "endIndex": 54,
+        "startLine": 275,
+        "endLine": 327,
+        "disposition": "保留",
+        "reason": "分类及分母解释、编号限制和复现步骤需要连续承接；候选可能跨标题或表格，不按链长制造跳转。"
+      },
+      {
+        "interfaces": 6,
+        "startIndex": 65,
+        "endIndex": 70,
+        "startLine": 400,
+        "endLine": 429,
+        "disposition": "保留",
+        "reason": "分类及分母解释、编号限制和复现步骤需要连续承接；候选可能跨标题或表格，不按链长制造跳转。"
+      }
+    ]
+  },
+  "colon": {
+    "candidates": 22,
+    "conclusion": 0,
+    "metadata": 20,
+    "otherBody": 2,
+    "conclusionRatioAllCandidates": 0,
+    "conclusionRatioBody": 0
+  },
+  "iso3": {
+    "candidates": 1,
+    "highlyIsomorphic": 0,
+    "labels": {
+      "部分同构": 1
+    }
+  },
+  "enumerations": {
+    "raw": 28,
+    "effective": 0,
+    "retained": 28
+  },
+  "synonymHeuristics": {
+    "raw": 3,
+    "falsePositive": 3
+  },
+  "semicolons": {
+    "raw": 36,
+    "planned": 0,
+    "retained": 36
+  },
+  "quotes": {
+    "pairs": 5,
+    "planned": 0,
+    "retained": 5
+  },
+  "noRawCandidatesRemoved": true,
+  "authorshipInference": false,
+  "interpretation": "新增四方法结果、协议、配置和附件使正文扩展。单文档前后计数不构成统计效果、作者身份或AI参与程度的证据。必要配置、限定、负结果和衔接均保留。"
+}

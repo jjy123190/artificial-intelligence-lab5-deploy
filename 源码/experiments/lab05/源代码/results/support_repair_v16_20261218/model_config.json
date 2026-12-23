@@ -1,0 +1,360 @@
+{
+  "protocol": {
+    "version": "support_repair_v16",
+    "changes": [
+      "drop_exact_positive_negative_conflicts",
+      "deduplicate_identical_cases_within_root",
+      "same_frozen_NLLB_query_source_for_training_calibration_and_inference",
+      "add_English_question_plus_answer_conditioned_E5_features"
+    ],
+    "training": "Train supervision only; unchanged 178 source groups; no generated Dev answers used for fitting",
+    "calibration": "original 32 Dev roots minus every group exposed in v15 generation; no replacement; cleaned by the identical deterministic rules",
+    "human_labels": "pending; source QA and synthetic labels remain weak supervision",
+    "encoder": "existing_local_frozen_multilingual_e5_small",
+    "head": {
+      "hidden": 32,
+      "dropout": 0.15,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.05,
+      "epochs": 10,
+      "seeds": [
+        20261218,
+        20261219,
+        20261220
+      ],
+      "ensemble": "arithmetic_mean_probability"
+    },
+    "loss": {
+      "positive_weight": 4.0,
+      "contrastive_weight": 0.5,
+      "margin": 0.5,
+      "group_weighting": "one_equal_weight_per_root_question"
+    },
+    "thresholds": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "selection": "minimum empirical weak-label FPR subject to TPR>=0.8; then higher TPR; then higher threshold",
+    "deployment_gate": "on the SAME cleaned calibration rows: TPR>=0.8 and FPR<=frozen_v1_v2_union_FPR_under_matched_MT",
+    "development_comparison": "all existing v15 D/E initial responses; at most one newly recorded correction, same evidence and fixed Gemma",
+    "prompt_tuning_on_old_Dev": false,
+    "test_qa_evaluations": 0,
+    "downloads": "none; cached offline models only",
+    "limits": [
+      "Calibration is weak synthetic data, not human factual truth.",
+      "Old and new generation samples are exposed Dev, not independent Test.",
+      "Three fixed seeds are an ensemble and stability diagnostic, not three independent datasets."
+    ]
+  },
+  "input_dim": 2318,
+  "training_cases": 855,
+  "calibration_cases": 149,
+  "training_groups": 178,
+  "calibration_groups": 31,
+  "selected": {
+    "threshold": 0.4,
+    "tp": 25,
+    "fp": 39,
+    "positive_n": 31,
+    "negative_n": 118,
+    "TPR": 0.8064516129032258,
+    "FPR": 0.3305084745762712,
+    "balanced_accuracy": 0.7379715691634773
+  },
+  "all_operating_points": [
+    {
+      "threshold": 0.05,
+      "tp": 31,
+      "fp": 85,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 1.0,
+      "FPR": 0.7203389830508474,
+      "balanced_accuracy": 0.6398305084745763
+    },
+    {
+      "threshold": 0.1,
+      "tp": 27,
+      "fp": 66,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.8709677419354839,
+      "FPR": 0.559322033898305,
+      "balanced_accuracy": 0.6558228540185895
+    },
+    {
+      "threshold": 0.15,
+      "tp": 27,
+      "fp": 58,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.8709677419354839,
+      "FPR": 0.4915254237288136,
+      "balanced_accuracy": 0.6897211591033352
+    },
+    {
+      "threshold": 0.2,
+      "tp": 27,
+      "fp": 50,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.8709677419354839,
+      "FPR": 0.423728813559322,
+      "balanced_accuracy": 0.723619464188081
+    },
+    {
+      "threshold": 0.25,
+      "tp": 27,
+      "fp": 47,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.8709677419354839,
+      "FPR": 0.3983050847457627,
+      "balanced_accuracy": 0.7363313285948606
+    },
+    {
+      "threshold": 0.3,
+      "tp": 27,
+      "fp": 43,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.8709677419354839,
+      "FPR": 0.3644067796610169,
+      "balanced_accuracy": 0.7532804811372336
+    },
+    {
+      "threshold": 0.35,
+      "tp": 27,
+      "fp": 41,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.8709677419354839,
+      "FPR": 0.3474576271186441,
+      "balanced_accuracy": 0.76175505740842
+    },
+    {
+      "threshold": 0.4,
+      "tp": 25,
+      "fp": 39,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.8064516129032258,
+      "FPR": 0.3305084745762712,
+      "balanced_accuracy": 0.7379715691634773
+    },
+    {
+      "threshold": 0.45,
+      "tp": 24,
+      "fp": 38,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.7741935483870968,
+      "FPR": 0.3220338983050847,
+      "balanced_accuracy": 0.726079825041006
+    },
+    {
+      "threshold": 0.5,
+      "tp": 24,
+      "fp": 35,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.7741935483870968,
+      "FPR": 0.2966101694915254,
+      "balanced_accuracy": 0.7387916894477857
+    },
+    {
+      "threshold": 0.55,
+      "tp": 23,
+      "fp": 33,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.7419354838709677,
+      "FPR": 0.2796610169491525,
+      "balanced_accuracy": 0.7311372334609076
+    },
+    {
+      "threshold": 0.6,
+      "tp": 22,
+      "fp": 31,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.7096774193548387,
+      "FPR": 0.2627118644067797,
+      "balanced_accuracy": 0.7234827774740296
+    },
+    {
+      "threshold": 0.65,
+      "tp": 20,
+      "fp": 28,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.6451612903225806,
+      "FPR": 0.23728813559322035,
+      "balanced_accuracy": 0.7039365773646801
+    },
+    {
+      "threshold": 0.7,
+      "tp": 19,
+      "fp": 25,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.6129032258064516,
+      "FPR": 0.211864406779661,
+      "balanced_accuracy": 0.7005194095133953
+    },
+    {
+      "threshold": 0.75,
+      "tp": 19,
+      "fp": 21,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.6129032258064516,
+      "FPR": 0.17796610169491525,
+      "balanced_accuracy": 0.7174685620557681
+    },
+    {
+      "threshold": 0.8,
+      "tp": 16,
+      "fp": 19,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.5161290322580645,
+      "FPR": 0.16101694915254236,
+      "balanced_accuracy": 0.6775560415527611
+    },
+    {
+      "threshold": 0.85,
+      "tp": 15,
+      "fp": 14,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.4838709677419355,
+      "FPR": 0.11864406779661017,
+      "balanced_accuracy": 0.6826134499726627
+    },
+    {
+      "threshold": 0.9,
+      "tp": 11,
+      "fp": 10,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.3548387096774194,
+      "FPR": 0.0847457627118644,
+      "balanced_accuracy": 0.6350464734827775
+    },
+    {
+      "threshold": 0.95,
+      "tp": 9,
+      "fp": 3,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.2903225806451613,
+      "FPR": 0.025423728813559324,
+      "balanced_accuracy": 0.632449425915801
+    }
+  ],
+  "deployment_gate_passed": true,
+  "baseline_same_clean_rows": {
+    "native": {
+      "threshold": 0.45,
+      "tp": 26,
+      "fp": 39,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.8387096774193549,
+      "FPR": 0.3305084745762712,
+      "balanced_accuracy": 0.7541006014215419
+    },
+    "bilingual": {
+      "threshold": 0.5,
+      "tp": 23,
+      "fp": 34,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.7419354838709677,
+      "FPR": 0.288135593220339,
+      "balanced_accuracy": 0.7268999453253144
+    },
+    "union_matched_MT": {
+      "threshold": 0.5,
+      "tp": 26,
+      "fp": 42,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.8387096774193549,
+      "FPR": 0.3559322033898305,
+      "balanced_accuracy": 0.7413887370147623
+    },
+    "union_original_reference_English": {
+      "threshold": 0.5,
+      "tp": 27,
+      "fp": 44,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.8709677419354839,
+      "FPR": 0.3728813559322034,
+      "balanced_accuracy": 0.7490431930016404
+    }
+  },
+  "seed_metrics_at_ensemble_threshold": {
+    "20261218": {
+      "threshold": 0.4,
+      "tp": 25,
+      "fp": 38,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.8064516129032258,
+      "FPR": 0.3220338983050847,
+      "balanced_accuracy": 0.7422088572990705
+    },
+    "20261219": {
+      "threshold": 0.4,
+      "tp": 25,
+      "fp": 40,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.8064516129032258,
+      "FPR": 0.3389830508474576,
+      "balanced_accuracy": 0.7337342810278841
+    },
+    "20261220": {
+      "threshold": 0.4,
+      "tp": 25,
+      "fp": 41,
+      "positive_n": 31,
+      "negative_n": 118,
+      "TPR": 0.8064516129032258,
+      "FPR": 0.3474576271186441,
+      "balanced_accuracy": 0.7294969928922909
+    }
+  },
+  "model_files": {
+    "results/support_repair_v16_20261218/models/seed_20261218.safetensors": "1fa7bce83213fdc437d7f8ac612ef8459149716922cc213367f166f6ad3e6552",
+    "results/support_repair_v16_20261218/models/seed_20261219.safetensors": "8421404fa88a0d75ac784b7e1f70912c2d3243b90ae4c3cf5950a14124458309",
+    "results/support_repair_v16_20261218/models/seed_20261220.safetensors": "9f96415e57b28be2de7ef516eb84f8f0eab9ec9d4104747fd7492c99927c5840"
+  },
+  "training_case_sha256": "e4d1518b35a4c63d398e30c6a58111319708c5d326edb39475a555eb438c9fa0",
+  "embedding_sha256": "3791c7dd16ead02b055951655b5c34063ff4d8b82e9944330be760f3afe16120",
+  "source_sha256": "b7c34a7b962d05519b7afabdb75fb1a64c605ef9d5154e4bb8c9b7268b49c9fc",
+  "human_semantic_accuracy": null,
+  "human_hallucination_rate": null,
+  "test_qa_evaluations": 0
+}

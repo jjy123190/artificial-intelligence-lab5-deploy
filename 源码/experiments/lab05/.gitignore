@@ -1,0 +1,11 @@
+# Retain the four small trained components used by the archived experiment.
+!/源代码/results/reranker_aligned_v5_20261218/selected.safetensors
+!/源代码/results/support_repair_v16_20261218/models/seed_20261218.safetensors
+!/源代码/results/support_repair_v16_20261218/models/seed_20261219.safetensors
+!/源代码/results/support_repair_v16_20261218/models/seed_20261220.safetensors
+
+# Offline checks can regenerate these outputs.
+/复现/复算结果/*
+!/复现/复算结果/verification.json
+/复现/阶段十八复算结果/*
+!/复现/阶段十八复算结果/verification.json

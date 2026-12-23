@@ -3,7 +3,7 @@
 第33组 · 软件工程5班
 组长：梁镇贤；组员：陈宗波、温文辉、陈宇冲、刘亦达。
 
-本目录包含实验一至实验四的完整代码、输入数据、已构建网页和实验结果。实验四按课程指定题目研究图像小样本学习，和前三个股权实验共用网站入口，数据与评价范围独立。报告与演示材料不参与网站运行。
+本目录包含实验一至实验五的代码、实验数据、网页和复算入口。实验五包含豪萨语 RAG 方法源码、四方法评估页面、封存预测与图表。实验四按课程指定题目研究图像小样本学习，和前三个股权实验共用网站入口，数据与评价范围独立。报告与演示材料不参与网站运行。
 
 ## 1. 启动网站
 
@@ -11,7 +11,7 @@
 
 1. 将整个 `源码` 文件夹放在可写的普通目录中。
 2. 安装Python 3.11或以上版本，双击 `打开网站.cmd`。
-3. 在首页选择实验一至实验四。
+3. 在首页选择实验一至实验五。
 4. 使用结束后双击 `停止网站.cmd`。
 
 启动器会检查Python及网页依赖；首次安装缺失依赖需要联网。再次打开时会核对运行服务的代码指纹；如果源码或网页构建已更新，会在原端口重新加载本项目服务，避免网页与API不匹配。`web/dist` 已包含构建后的网页，正常浏览不需要Node.js。网站使用项目专属进程和本机状态，案例编辑不会覆盖原始CSV。
@@ -27,7 +27,7 @@ python -B -X utf8 main.py web --port 8876
 
 浏览器访问 `http://127.0.0.1:8876/#/home`。也可执行 `powershell -NoProfile -ExecutionPolicy Bypass -File .\start_web.ps1 -Port 8876`。
 
-## 2. 四个实验入口
+## 2. 五个实验入口
 
 | 实验 | 网站入口 | 实现与功能 |
 | --- | --- | --- |
@@ -35,8 +35,9 @@ python -B -X utf8 main.py web --port 8876
 | 实验二 | `#/labs/lab02` | `experiments/lab02`；确定性、不确定性、混合推理、算法优化和实测对比 |
 | 实验三 | `#/labs/lab03` | `experiments/lab03`；多跳搜索、GA与路径学习、LLM辅助、对比分析及搜索树回放 |
 | 实验四 | `#/labs/lab04` | `experiments/lab04`；小样本图像分类、模型说明、性能评估 |
+| 实验五 | `#/labs/lab05/comparison` | `web/src/lab-five`；四方法对比、评估曲线、逐题案例、实验口径与提升空间 |
 
-四个实验共用 `backend` 和 `web`。实验四的 `GET /api/labs/lab04/product/catalog` 只返回模型、协议和消融配置，不带成绩；`POST /api/labs/lab04/product/preview` 按 `shots` 和 `seed` 返回每类一张实际参考图，不运行分类；`POST /api/labs/lab04/product/run` 运行内置图片，`POST /api/labs/lab04/product/upload` 运行上传图片。页面只把实际运行的逐张预测作为成绩；内部审计与研究归档仍保留。
+五个实验共用 `backend` 和 `web`。实验四的 `GET /api/labs/lab04/product/catalog` 只返回模型、协议和消融配置，不带成绩；`POST /api/labs/lab04/product/preview` 按 `shots` 和 `seed` 返回每类一张实际参考图，不运行分类；`POST /api/labs/lab04/product/run` 运行内置图片，`POST /api/labs/lab04/product/upload` 运行上传图片。页面只把实际运行的逐张预测作为成绩；内部审计与研究归档仍保留。
 
 网页默认使用 ResNet12＋局部匹配、5-shot、任务编号 `20261124`。分类列表有 13 种 256 维方案，包含用于校准消融的完整特征校准参照。先在“图像分类”运行选中方案，再到“模型对比”查看相同图片的表现和 11 项配对消融。自定义任务需提供 5 个类别的参考图（每类 1 或 5 张），可上传 1–75 张查询图。真实类别可选，只有已标注部分计分。普通上传默认不作查询均衡。选择“完整特征校准”还可查看本次参考和查询特征的均值距离、方差差异以及分类前后的原型位移；这些距离不是准确率。
 
@@ -51,9 +52,11 @@ python -B -X utf8 main.py web --port 8876
 │  ├─ lab01/
 │  ├─ lab02/
 │  ├─ lab03/
-│  └─ lab04/
+│  ├─ lab04/
+│  └─ lab05/                # 豪萨语RAG源码、数据、报告图表与离线复算
 ├─ web/src/                # 前端源码
 ├─ web/dist/               # 已构建网页
+├─ web/public/lab05/       # 四方法封存结果、曲线和来源文档
 ├─ data/                   # 原始输入与固定配置
 ├─ outputs/lab01/          # 实验一结果
 ├─ outputs/lab02/          # 实验二结果
@@ -115,3 +118,16 @@ python -m pip install -r experiments/lab04/requirements.txt scipy
 在 `源码` 中双击 `打开网站.cmd` 或执行 `powershell -NoProfile -ExecutionPolicy Bypass -File .\start_web.ps1 -Entry lab04`。网站起始状态不显示成绩，默认演示可选用任务 `20261124`；更换图片后分数与排名可能改变。普通上传支持单张查询；仅在确认查询图片按类等量采集时启用“查询均衡”。课程实测端侧平台为 Windows CPU，未对手机或 NPU 作性能承诺。
 
 [网站演示、Word 和 PPT](../deliverables/README.md#实验四) · [模型与训练复现](experiments/lab04/README.md) · [同骨干校准消融研究](experiments/lab04/UNIFIED256.md)。原始训练日志和批量评测记录仍可用于研究复核，不是网站打开时应显示的成绩。
+
+## 实验五评估展示
+
+[启动、数据文件与验收说明](运行说明/实验五补测与展示.md)。页面默认展示四方法的 Test299，另可切换 Train178 和 Dev196。四方法在各划分使用相同题目及顺序。曲线支持同一划分四方法比较，以及同一方法的训练、验证、测试比较。
+
+展示数据已经包含在 `web/public/lab05` 和 `web/dist/lab05`，正常浏览不需要运行 Ollama、E5 或 NLLB。[experiments/lab05](experiments/lab05/README.md)保存课程实验包，包含方法源码、冻结预测、评分、图表和离线复算脚本。运行以下命令核对逐题结果与交付文件：
+
+```powershell
+python -B -X utf8 experiments/lab05/复现/reproduce_stage18.py
+python -B -X utf8 experiments/lab05/核验/verify_package.py
+```
+
+[正式报告、PPT 与两段视频](../deliverables/README.md#实验五) · [讲稿、字幕与制作源](../制作资料/实验五/README.md)。

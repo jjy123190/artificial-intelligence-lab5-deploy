@@ -1,0 +1,412 @@
+{
+  "root_modules": [
+    "reranker_aligned_v5",
+    "support_repair_v16",
+    "verification_v16",
+    "qa_v15",
+    "retrieval_v15",
+    "evaluate_v16",
+    "localize_v16",
+    "release_contract_v15"
+  ],
+  "files": [
+    {
+      "source": "configs/development_release_v15.json",
+      "package": "源代码/configs/development_release_v15.json",
+      "bytes": 6665,
+      "sha256": "737ef05819485f982599873ea3beeb778cd61fd253bbb64491cab43a3d736e6e"
+    },
+    {
+      "source": "configs/development_release_v16.json",
+      "package": "源代码/configs/development_release_v16.json",
+      "bytes": 32607,
+      "sha256": "17c867468d4fced5ab91126fc849c48c3851b82d54eee1a7f41730501df50dd5"
+    },
+    {
+      "source": "configs/e5_model_lock.json",
+      "package": "源代码/configs/e5_model_lock.json",
+      "bytes": 1603,
+      "sha256": "34c618d49aa1d5a21f9635002249b467348c77c2409b417c3e9df69cc3fae160"
+    },
+    {
+      "source": "configs/nllb_model_lock_v15.json",
+      "package": "源代码/configs/nllb_model_lock_v15.json",
+      "bytes": 2029,
+      "sha256": "fb278af00cc5891c743573c73a194026e3fc7ebd1e71970c72acbbe07d2e9d8d"
+    },
+    {
+      "source": "configs/retrieval_recovery_v1.json",
+      "package": "源代码/configs/retrieval_recovery_v1.json",
+      "bytes": 2242,
+      "sha256": "22a1d24dfdddeb39d0e21528cdf13b647f029b65da975af397851fe3c0290c8c"
+    },
+    {
+      "source": "configs/split_policy.json",
+      "package": "源代码/configs/split_policy.json",
+      "bytes": 1665,
+      "sha256": "3f64140220f10450ad5f4594fa402801d2156d7671817e31983aacbbec170c75"
+    },
+    {
+      "source": "results/qa_v16_20261218/policy.json",
+      "package": "源代码/results/qa_v16_20261218/policy.json",
+      "bytes": 1347,
+      "sha256": "f91892d4fa6064cc293e142706bb869d1d0765003661156549bd396ae9d730a4"
+    },
+    {
+      "source": "results/reranker_aligned_v5_20261218/config.json",
+      "package": "源代码/results/reranker_aligned_v5_20261218/config.json",
+      "bytes": 470,
+      "sha256": "93357c045a32256a4657d3dd5eba43eb2645f5693cf759cb338a217a82226490"
+    },
+    {
+      "source": "results/reranker_aligned_v5_20261218/selected.safetensors",
+      "package": "源代码/results/reranker_aligned_v5_20261218/selected.safetensors",
+      "bytes": 26336,
+      "sha256": "0407211f5c934e2f506794dcbc1fe9c729878adf2871080fdaf314c857d2fcf0"
+    },
+    {
+      "source": "results/reranker_aligned_v5_20261218/summary.json",
+      "package": "源代码/results/reranker_aligned_v5_20261218/summary.json",
+      "bytes": 5535,
+      "sha256": "5c6787116ecffcc830dda01b85c11d7f8b442038da8a1bc04a3a5b3333d18a9c"
+    },
+    {
+      "source": "results/support_repair_v16_20261218/model_config.json",
+      "package": "源代码/results/support_repair_v16_20261218/model_config.json",
+      "bytes": 9615,
+      "sha256": "2dbf08eb6a7c48f5a2db14d719a2327d80cd58e283952fd59dc1e0e8e2073ae1"
+    },
+    {
+      "source": "results/support_repair_v16_20261218/model_seal.json",
+      "package": "源代码/results/support_repair_v16_20261218/model_seal.json",
+      "bytes": 698,
+      "sha256": "c188c0af74cd0a6a22aef9ca8b06b18cc2239d321aa7b95848d850b9076d11b0"
+    },
+    {
+      "source": "results/support_repair_v16_20261218/models/seed_20261218.safetensors",
+      "package": "源代码/results/support_repair_v16_20261218/models/seed_20261218.safetensors",
+      "bytes": 315948,
+      "sha256": "1fa7bce83213fdc437d7f8ac612ef8459149716922cc213367f166f6ad3e6552"
+    },
+    {
+      "source": "results/support_repair_v16_20261218/models/seed_20261219.safetensors",
+      "package": "源代码/results/support_repair_v16_20261218/models/seed_20261219.safetensors",
+      "bytes": 315948,
+      "sha256": "8421404fa88a0d75ac784b7e1f70912c2d3243b90ae4c3cf5950a14124458309"
+    },
+    {
+      "source": "results/support_repair_v16_20261218/models/seed_20261220.safetensors",
+      "package": "源代码/results/support_repair_v16_20261218/models/seed_20261220.safetensors",
+      "bytes": 315948,
+      "sha256": "9f96415e57b28be2de7ef516eb84f8f0eab9ec9d4104747fd7492c99927c5840"
+    },
+    {
+      "source": "scripts/answer_corrected_v7.py",
+      "package": "源代码/scripts/answer_corrected_v7.py",
+      "bytes": 16798,
+      "sha256": "de9f2a00a5ae503f0e561d04bf77129279331d3c9942904238bf100c831e98fe"
+    },
+    {
+      "source": "scripts/answer_evidence_v13.py",
+      "package": "源代码/scripts/answer_evidence_v13.py",
+      "bytes": 22033,
+      "sha256": "6875cc6dc9cd1d2dd2bd8b0f7a10ee33e44d6583cd9fe31d2fe911e9607cc966"
+    },
+    {
+      "source": "scripts/answer_focus_v3.py",
+      "package": "源代码/scripts/answer_focus_v3.py",
+      "bytes": 14753,
+      "sha256": "f3b076b3197bd2fd9b7d11841853824ae4993bf1617c338e3b06bf1fd761a642"
+    },
+    {
+      "source": "scripts/answer_release_v10.py",
+      "package": "源代码/scripts/answer_release_v10.py",
+      "bytes": 17101,
+      "sha256": "9b46401e75641e2017a9791b88b33d1c76b3811a068f8e8bc5f900045a64a50f"
+    },
+    {
+      "source": "scripts/answer_repair_v2.py",
+      "package": "源代码/scripts/answer_repair_v2.py",
+      "bytes": 16907,
+      "sha256": "f3d29b9ca056bf01a787f9413b31a3848b253018b52786461a706f0eaa3445fe"
+    },
+    {
+      "source": "scripts/answer_span_v4.py",
+      "package": "源代码/scripts/answer_span_v4.py",
+      "bytes": 21559,
+      "sha256": "20aabb9f3077a6ee3018d6c8970997ecb84c0ef7f5e3edd262398313f4e537f1"
+    },
+    {
+      "source": "scripts/anyof_branch_order_technical.py",
+      "package": "源代码/scripts/anyof_branch_order_technical.py",
+      "bytes": 12523,
+      "sha256": "bc1ca8280c03c88ed6f851086670002d71382e0a34a64c9ca5a9fc90deba659c"
+    },
+    {
+      "source": "scripts/audit_splits.py",
+      "package": "源代码/scripts/audit_splits.py",
+      "bytes": 3153,
+      "sha256": "fc00b5ea7371b62c35582f251e7715c3c894024b1e7aa6a0b6051b45f3205b9e"
+    },
+    {
+      "source": "scripts/common.py",
+      "package": "源代码/scripts/common.py",
+      "bytes": 5343,
+      "sha256": "adcbeb8ff475c61086c5f67d3448dc604aa7665770c0df4c6654146e971d96ba"
+    },
+    {
+      "source": "scripts/evaluate_answer_batch_v11.py",
+      "package": "源代码/scripts/evaluate_answer_batch_v11.py",
+      "bytes": 11706,
+      "sha256": "995e3c43d7ceaefcdfa9c4e4ae056057d847990e9e8208b9d6e1d31339eac780"
+    },
+    {
+      "source": "scripts/evaluate_v15.py",
+      "package": "源代码/scripts/evaluate_v15.py",
+      "bytes": 9844,
+      "sha256": "99aa492ea677fa94c1d22316d6b3120e43646b1ddd3a9a9c03c4e4dd4051f09d"
+    },
+    {
+      "source": "scripts/evaluate_v16.py",
+      "package": "源代码/scripts/evaluate_v16.py",
+      "bytes": 9520,
+      "sha256": "9c1de59a060619249817253490061259a2144a9ac84e170640e97aefb1206c73"
+    },
+    {
+      "source": "scripts/fact_support_bilingual_v2.py",
+      "package": "源代码/scripts/fact_support_bilingual_v2.py",
+      "bytes": 9675,
+      "sha256": "9c8ec0ae8b9fbccf6267e27e568d88ee638ff419a42353e2e16b41cfb7dfad38"
+    },
+    {
+      "source": "scripts/fact_support_v1.py",
+      "package": "源代码/scripts/fact_support_v1.py",
+      "bytes": 16227,
+      "sha256": "da87965c4c471369541d3e0773b32ba2d761711d9fd8d616cd2894995b04a915"
+    },
+    {
+      "source": "scripts/finalize_correction_v7.py",
+      "package": "源代码/scripts/finalize_correction_v7.py",
+      "bytes": 12594,
+      "sha256": "ef894e2bc79a752283372135796b4b1352e0a391b7bb88044bad9875e3ce4e69"
+    },
+    {
+      "source": "scripts/localize_v15.py",
+      "package": "源代码/scripts/localize_v15.py",
+      "bytes": 9086,
+      "sha256": "6573799a6336932e0a0590e1725308f981be89a9f00977c5f25a3c924a0df5f7"
+    },
+    {
+      "source": "scripts/localize_v16.py",
+      "package": "源代码/scripts/localize_v16.py",
+      "bytes": 7256,
+      "sha256": "865a6a0004596d193fd5bbf47346b76ad2279ba42fcf2d1be71bbe5ab1dc3fbe"
+    },
+    {
+      "source": "scripts/model_identity_v2_1.py",
+      "package": "源代码/scripts/model_identity_v2_1.py",
+      "bytes": 5879,
+      "sha256": "2bc62a5f35d3830e279aea288227228380c7f4fb6f8b7248735e51f3948d6b22"
+    },
+    {
+      "source": "scripts/output_contract_v1.py",
+      "package": "源代码/scripts/output_contract_v1.py",
+      "bytes": 10852,
+      "sha256": "11a413640c2bbbb931f3bb4cb60e3c3c71fdd8172494d41aacbb0ed486f9bf20"
+    },
+    {
+      "source": "scripts/output_contract_v2.py",
+      "package": "源代码/scripts/output_contract_v2.py",
+      "bytes": 12309,
+      "sha256": "4cc61762ffd7be7af267d2549f5a95c656fea128b596415eb584958e853d2150"
+    },
+    {
+      "source": "scripts/output_contract_v2_1.py",
+      "package": "源代码/scripts/output_contract_v2_1.py",
+      "bytes": 7291,
+      "sha256": "85a2dec618d971d867dd393dcd876facd64c646f170ce343a84017675596b63e"
+    },
+    {
+      "source": "scripts/output_contract_v2_2.py",
+      "package": "源代码/scripts/output_contract_v2_2.py",
+      "bytes": 5908,
+      "sha256": "7b7e93d91b1d2ba1abdf523fc313f808662889f15d28d0a93f576ee21ec29e16"
+    },
+    {
+      "source": "scripts/output_contract_v2_3.py",
+      "package": "源代码/scripts/output_contract_v2_3.py",
+      "bytes": 13070,
+      "sha256": "0f5e54408df8683075ca04bfbb111c430e1077d6c51c4be117a1140dd7b188f3"
+    },
+    {
+      "source": "scripts/pilot_core.py",
+      "package": "源代码/scripts/pilot_core.py",
+      "bytes": 3186,
+      "sha256": "baf8d85880346f7138dc64e7e00bc9739ace74aa7391245bbcb1d9253f60a309"
+    },
+    {
+      "source": "scripts/prepare_anyof_probe.py",
+      "package": "源代码/scripts/prepare_anyof_probe.py",
+      "bytes": 27935,
+      "sha256": "e8586de9d1c759880ffe8ced9510622294f6dbd8fa404ba681968e640ead54e7"
+    },
+    {
+      "source": "scripts/qa_v15.py",
+      "package": "源代码/scripts/qa_v15.py",
+      "bytes": 20889,
+      "sha256": "37a4902daf5fe76e27c673eec5531d485fef0a132bc97395dfb129dc5c3e988e"
+    },
+    {
+      "source": "scripts/release_contract_v15.py",
+      "package": "源代码/scripts/release_contract_v15.py",
+      "bytes": 4665,
+      "sha256": "bc0fd9abf450e272fffbb144340629257900f752349584e19b3ed900f8692250"
+    },
+    {
+      "source": "scripts/reranker_aligned_v5.py",
+      "package": "源代码/scripts/reranker_aligned_v5.py",
+      "bytes": 6413,
+      "sha256": "b60712938700e48fb79c2349ccee61fa435abe0a03f0df053005b8ff1f77eacb"
+    },
+    {
+      "source": "scripts/reranker_bilingual_v4.py",
+      "package": "源代码/scripts/reranker_bilingual_v4.py",
+      "bytes": 9645,
+      "sha256": "1aa45de1a681e3084d20f2a32bb514d96c49f97e0cfdc4f06d73ff976286cee9"
+    },
+    {
+      "source": "scripts/reranker_bilingual_v4b.py",
+      "package": "源代码/scripts/reranker_bilingual_v4b.py",
+      "bytes": 5051,
+      "sha256": "fc606a0941469e3f7b7b68ae9b772f144521eeb50b5b263147c2f8bb04af3dc6"
+    },
+    {
+      "source": "scripts/reranker_core.py",
+      "package": "源代码/scripts/reranker_core.py",
+      "bytes": 14438,
+      "sha256": "212317bb60004b316b871ad1f0298edea1d4177de86d21dc7c90f1e47fff43ea"
+    },
+    {
+      "source": "scripts/reranker_repair_v2.py",
+      "package": "源代码/scripts/reranker_repair_v2.py",
+      "bytes": 6673,
+      "sha256": "83defb4718cf7b3c94634f1a068f93e77ee69e3c63ab2df84de5207750025704"
+    },
+    {
+      "source": "scripts/resources.py",
+      "package": "源代码/scripts/resources.py",
+      "bytes": 3438,
+      "sha256": "9994a5d74e94979cfc19360c80827b157e8ea6ba72a33f0c36256abb50bb92ea"
+    },
+    {
+      "source": "scripts/retrieval_generation.py",
+      "package": "源代码/scripts/retrieval_generation.py",
+      "bytes": 13729,
+      "sha256": "9659f39a4250e000100d0ba18da87ecf2fd726ca4049b7c105356cd36ebe3813"
+    },
+    {
+      "source": "scripts/retrieval_v15.py",
+      "package": "源代码/scripts/retrieval_v15.py",
+      "bytes": 7990,
+      "sha256": "b7c99f3393dcdd12e956b2f5aa608bdf3827f23ee1c5cf8626cc4544785a3ba7"
+    },
+    {
+      "source": "scripts/run_anyof_branch_order_technical.py",
+      "package": "源代码/scripts/run_anyof_branch_order_technical.py",
+      "bytes": 26072,
+      "sha256": "62a96a1fd8098ca64fffeb0b28394164b0da2ea832b0753827d742788048f2fd"
+    },
+    {
+      "source": "scripts/run_output_contract_v1.py",
+      "package": "源代码/scripts/run_output_contract_v1.py",
+      "bytes": 14352,
+      "sha256": "3088bd20db25a50ce14a902581f11fd3d3f26ae98a55cc1abb8357d77442e3f8"
+    },
+    {
+      "source": "scripts/run_output_contract_v2_2.py",
+      "package": "源代码/scripts/run_output_contract_v2_2.py",
+      "bytes": 16310,
+      "sha256": "8ac73f18b2c39161b27eb2eb71d2654f84fc598d7f0a459e95ff45cff0182acc"
+    },
+    {
+      "source": "scripts/run_pilot.py",
+      "package": "源代码/scripts/run_pilot.py",
+      "bytes": 10826,
+      "sha256": "66dfa41be810b0eb6c15443b3a7562ef4b1e43bb74e04cc4383f99bdf2626a7e"
+    },
+    {
+      "source": "scripts/serial_scheduler_v2_3.py",
+      "package": "源代码/scripts/serial_scheduler_v2_3.py",
+      "bytes": 7438,
+      "sha256": "eb26752faafc877ad449225afe789cfc7b72384f576b0732d812a92321e7ce6d"
+    },
+    {
+      "source": "scripts/split_rules.py",
+      "package": "源代码/scripts/split_rules.py",
+      "bytes": 8338,
+      "sha256": "0fde7b5954be5f5cad61eb8d66b8b3a4f16535f37b6aea3583f66c8d2cec25b7"
+    },
+    {
+      "source": "scripts/support_repair_v16.py",
+      "package": "源代码/scripts/support_repair_v16.py",
+      "bytes": 25746,
+      "sha256": "b7c34a7b962d05519b7afabdb75fb1a64c605ef9d5154e4bb8c9b7268b49c9fc"
+    },
+    {
+      "source": "scripts/translation_v15.py",
+      "package": "源代码/scripts/translation_v15.py",
+      "bytes": 11185,
+      "sha256": "6699a5711fadf7fafc0f872eca6adc83abd5dc217b85265d13cd4d863992407b"
+    },
+    {
+      "source": "scripts/verification_v15.py",
+      "package": "源代码/scripts/verification_v15.py",
+      "bytes": 14481,
+      "sha256": "6d85d3f2269779da0059c2756a3ab83f9e678e77e9a22050ba253fafd39900a5"
+    },
+    {
+      "source": "scripts/verification_v16.py",
+      "package": "源代码/scripts/verification_v16.py",
+      "bytes": 16788,
+      "sha256": "2810214d8070a4a35d94577f2be589d82f47119126c22190b4c2067abcd236f8"
+    }
+  ],
+  "external_import_names": [
+    "__future__",
+    "argparse",
+    "ast",
+    "collections",
+    "contextlib",
+    "copy",
+    "csv",
+    "ctranslate2",
+    "datetime",
+    "gc",
+    "hashlib",
+    "html",
+    "io",
+    "itertools",
+    "json",
+    "jsonschema",
+    "math",
+    "numpy",
+    "os",
+    "pathlib",
+    "psutil",
+    "re",
+    "requests",
+    "safetensors",
+    "shutil",
+    "statistics",
+    "subprocess",
+    "sys",
+    "threading",
+    "time",
+    "torch",
+    "transformers",
+    "unicodedata",
+    "urllib",
+    "uuid"
+  ],
+  "note": "Selected method sources and local dependencies copied byte-for-byte from the frozen experiment. This package runs cached-result reproduction; full training and generation require the original environment."
+}

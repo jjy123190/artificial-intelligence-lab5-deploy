@@ -1,0 +1,72 @@
+{
+  "run_id": "retrieval_recovery_v1_20261217",
+  "parent_run": "reranker_v1_20261217",
+  "purpose": "bounded_exploratory_dev_comparison_after_failed_mlp",
+  "train_split": "train",
+  "evaluation_split": "dev",
+  "retrieval_k": 20,
+  "context_k": 3,
+  "seeds": [
+    20261216,
+    20261217,
+    20261218
+  ],
+  "fusion": {
+    "alphas": [
+      0,
+      0.1,
+      0.25,
+      0.5
+    ],
+    "normalization": "within_query_population_zscore",
+    "selection": "one_shared_alpha_across_all_seeds_no_best_seed"
+  },
+  "density": {
+    "k": 10,
+    "formula": "2*cos(query,document)-mean_top10_cos(training_queries,document)",
+    "reference_questions": "train_only_no_dev_or_test_reference",
+    "scope": "entire_705_document_corpus",
+    "full_csls_query_constant_omitted": true
+  },
+  "diagonal": {
+    "dimension": 384,
+    "amplitude": 0.25,
+    "weight_formula": "1+0.25*tanh(theta)",
+    "score": "weighted_cosine",
+    "initialization": "theta_zero_identity",
+    "epochs": 20,
+    "batch_size": 16,
+    "learning_rate": 0.01,
+    "prior_penalty": 0.01,
+    "temperature": 0.02,
+    "optimizer": "AdamW",
+    "weight_decay": 0,
+    "gradient_clip": 1,
+    "checkpoint": "fixed_final_epoch_no_dev_epoch_selection",
+    "negative_source": "unchanged_parent_training_pairs",
+    "negative_label_status": "auto_screened_not_human_verified"
+  },
+  "selection": {
+    "primary": "mean_dev_recall_at_3",
+    "secondary": "mean_dev_mrr",
+    "require_every_seed_recall_at_3_at_least_baseline": true,
+    "require_mean_mrr_at_least_baseline": true,
+    "require_recall_at_20_at_least_baseline": true,
+    "automatically_change_default": false
+  },
+  "limits": {
+    "torch_threads": 4,
+    "minimum_available_ram_gib": 1.5,
+    "model_downloads": 0,
+    "encoder_calls": 0,
+    "generation_calls": 0,
+    "test_label_parsing": false,
+    "new_training_runs": 3,
+    "additional_unplanned_variants": false
+  },
+  "inference": "exploratory_same_dev_not_independent_test_evidence",
+  "sources": [
+    "Conneau et al., Word Translation Without Parallel Data, arXiv:1710.04087 (CSLS form adapted to frozen cross-language retrieval)",
+    "intfloat/multilingual-e5-small pinned local model card revision 614241f622f53c4eeff9890bdc4f31cfecc418b3"
+  ]
+}

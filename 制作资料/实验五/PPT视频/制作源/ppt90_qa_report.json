@@ -1,0 +1,134 @@
+{
+  "file": "01_豪萨语RAG_PPT汇报_1.5倍语速.mp4",
+  "duration": 60.0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frames": 1440,
+  "codec": [
+    "h264",
+    "aac"
+  ],
+  "chapters": 8,
+  "subtitle_checks": [
+    {
+      "id": "ppt_01_1",
+      "time": 2.5055305555555556,
+      "max_width": 760,
+      "bounds": [
+        674,
+        1033,
+        1227,
+        1059
+      ]
+    },
+    {
+      "id": "ppt_03_1",
+      "time": 9.06235,
+      "max_width": 805,
+      "bounds": [
+        657,
+        995,
+        1244,
+        1059
+      ]
+    },
+    {
+      "id": "ppt_06_1",
+      "time": 16.470602777777778,
+      "max_width": 709,
+      "bounds": [
+        693,
+        995,
+        1208,
+        1059
+      ]
+    },
+    {
+      "id": "ppt_06_2",
+      "time": 22.742749305555552,
+      "max_width": 709,
+      "bounds": [
+        693,
+        995,
+        1208,
+        1059
+      ]
+    },
+    {
+      "id": "ppt_09_2",
+      "time": 29.181372916666664,
+      "max_width": 558,
+      "bounds": [
+        750,
+        1033,
+        1150,
+        1059
+      ]
+    },
+    {
+      "id": "ppt_10_2",
+      "time": 35.27405486111111,
+      "max_width": 697,
+      "bounds": [
+        698,
+        995,
+        1203,
+        1059
+      ]
+    },
+    {
+      "id": "ppt_13_1",
+      "time": 42.09622152777778,
+      "max_width": 656,
+      "bounds": [
+        713,
+        995,
+        1187,
+        1059
+      ]
+    },
+    {
+      "id": "ppt_14_2",
+      "time": 49.218770138888885,
+      "max_width": 661,
+      "bounds": [
+        709,
+        995,
+        1191,
+        1059
+      ]
+    },
+    {
+      "id": "ppt_18_2",
+      "time": 56.13880694444445,
+      "max_width": 646,
+      "bounds": [
+        716,
+        995,
+        1183,
+        1059
+      ]
+    }
+  ],
+  "action_checks": [],
+  "audio": {
+    "sample_rate": 48000,
+    "duration": 60.0,
+    "peak": 0.7940673828125,
+    "clipped_samples": 0,
+    "delivered_aac_peak": 0.7939695715904236
+  },
+  "voice": {
+    "name": "zh-CN-YunxiNeural",
+    "rate": "-25%",
+    "pitch": "+0Hz",
+    "relative_speed": 1.5,
+    "post_tempo": 1.635,
+    "effective_rate": "相对上一版语速1.5倍"
+  },
+  "bytes": 2044213,
+  "sha256": "6a03ecd0c9663a44fb8da96e5779ad8d69b10bc402d1fad8e63703b7952780e0"
+}

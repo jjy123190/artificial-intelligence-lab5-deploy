@@ -1,0 +1,886 @@
+{
+ "meta": {
+  "n_candidates": 129,
+  "n_rename": 55,
+  "n_cohesion": 55,
+  "n_colon": 18,
+  "n_iso3": 1,
+  "truncated": false
+ },
+ "rename": [
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 7,
+   "para": "本实验面向低资源语言问答中的语义错配和事实幻觉，构建双语共享表示、正负文档对比重排、事实一致性校验与有界修正三部分组成的检索增强生成框架。实验采用 AfriQA 豪萨语子集，在 705 篇英语文档组成的小规模知识库上检索，并与原生语言模型及使用固定豪萨语机器译文知识库的普通单语 RAG 对比。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 9,
+   "para": "在已用于模型选择的 196 条开发问题上，对比重排的文档 Recall@3 为 154/196（78.57%），普通单语 RAG 为 153/196（78.06%），直接跨语 E5 为 125/196（63.78%）。在各方法共同回答的 12 条开发问题上，完整方法的原始豪萨语词面 EM 为 1/12，普通单语 RAG 为 2/12；完整方法仅保留 5/12 个非拒答输出。结果表明，检索排序有所改善，但尚未转化为端到端回答准确率提升。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 11,
+   "para": "为分析事实性，另对原生模型、单语 RAG 和完整方法的 36 条英文辅助回答，依据固定参考材料进行一次非盲机器辅助核查。可判定回答中的参考冲突分别为 5/9、3/9、0/5，完整方法同时拒答 7/12。该诊断衡量英文辅助回答与参考材料的冲突，不能据此声称幻觉已被消除。实验验证了三个模块可运行，并定位弱监督校验、错误翻译和过度拒答造成的失效。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 13,
+   "para": "关键词：低资源语言；跨语言问答；对比学习；检索增强生成；事实一致性；选择性拒答"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 17,
+   "para": "正文围绕已封存的 v16 方法与同批问题对照展开。检索指标、词面评价和参考核查计数均由保存记录复算，模型与训练设置由原始配置核对。评价采用自动指标与固定参考下的机器辅助诊断；正式测试分区保持封存，后续版本的探索性改进另列说明。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 23,
+   "para": "题目关注的困难不只在生成器参数规模，还在可用文本语言与用户语言不同。AfriQA 提供面向非洲语言的跨语开放检索问答任务，指出本地语言数字内容不足、机器翻译和多语检索仍有明显挑战 [1]。本实验选用其中的豪萨语场景，以英语来源文档作为知识库；单语基线使用同一文档的固定机器译文，以便比较系统能否利用跨语证据。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 27,
+   "para": "Lewis 等提出将参数化生成模型与可检索的非参数知识结合，在知识密集型任务中使用外部文档 [2]。外部检索让回答具备可追溯材料，但检索命中不等于答案被正确使用。本文采用检索后生成的工程流程，未复现原论文的端到端潜文档边缘化训练。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 29,
+   "para": "Multilingual E5 通过多语言对比预训练与监督微调学习文本表示 [3]，适合提供共享向量空间。本实验冻结其 small 编码器，仅训练低秩查询残差适配器；因此，实验验证的是小样本适配效果，而非从头训练双语大模型。NLLB 为低资源语言翻译提供通用技术路线 [4]，本实验使用已有固定译文；翻译误差可能传递到检索与生成，回译一致性本身不能证明翻译正确。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 33,
+   "para": "Self-RAG 将检索、生成及反思结合，通过专门训练的反思标记控制生成 [5]。本实验借鉴“生成后检查并反馈”的思路，以外部支持分类器和规则给出失败原因，最多触发一次修正；没有训练 Self-RAG 的反思标记。FActScore 将长文本拆为原子事实并判断知识源支持 [6]。这里以短答案为单位做固定参考冲突诊断，不宣称复现了 FActScore。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 35,
+   "para": "这几条路线共同提示：相关性、证据支持、事实正确和语言表达应分开评价。某个说法没有出现在检索材料中，可能只是材料不足；一条有合法引用的答案，也可能仍然回答了错误的问题。本文分别报告检索召回、词面匹配、输出约定、参考冲突与拒答覆盖率。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 39,
+   "para": "系统先将豪萨语问题与英语文档映射到共享空间，再从候选文档中选择前三篇供生成器使用。对比训练的目标是提高相关文档相对于噪声文档的得分；它不直接保证最终答案事实正确。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 45,
+   "para": "使用冻结的 multilingual-e5-small 得到 384 维向量 q 与 d。查询适配器包含 384→8→384 的低秩映射及语言偏置 b，输出归一化后的 q̃。偏置以 Train 英文问题与豪萨语问题的均值差初始化，更新仅作用于适配器。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 51,
+   "para": "sbase 为既有固定候选重排分数，包含基础相似度、密度校正及词汇特征，不应把总得分解释为纯余弦相似度。R5 只重排密度校正检索的前 20 篇候选，再保留前 3 篇；候选以外的文档不会被该模块找回。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 55,
+   "para": "监督来源为 179 条 Train 问题及其双语配对。每个问题使用标注文档作为正例，从保留训练分区的 173 篇文档池筛选 3 个弱负例。同文章组的其他问题不作为双语对比负例。非标注文档仍可能相关，因此负例只能称为弱标签。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 59,
+   "para": "两项 InfoNCE 使用温度 0.05。AdamW 学习率为 0.001，weight decay 为 0.1，种子为 20261218；候选检查点为 0、10、30 轮，β 候选为 0.25、0.5、1。开发集按 Recall@3、MRR、Recall@1 的顺序选模，最终选中第 30 轮、β=1。该选择使用过 Dev196，后文不能将其视为独立泛化结果。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 65,
+   "para": "事实分支将生成问题、英文辅助答案与检索证据组合，使用冻结 E5 表示及向量乘积、绝对差和余弦特征，形成 2318 维输入。追加的“英文问题＋候选答案”特征，使分类器更容易关注题目所问关系。训练、校准和推理中的英文问题均使用同一固定 NLLB 译文来源；训练统计量用于标准化。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 80,
+   "para": "各根问题等权，避免负例数量不同导致问题权重失衡。确定性清理去掉 18 个正负同文冲突中的负项及 23 个同标签重复项；数据仍是弱监督。阈值选择要求弱校准 TPR≥0.8，在此约束下优先降低 FPR。选中阈值对应 TP=25/31、FP=39/118，即 TPR=80.65%、FPR=33.05%。这些数值衡量弱标签拟合，不能当作实际问答幻觉率。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 84,
+   "para": "初答首先接受 JSON 字段、证据引用绑定、答案或带符号数字出现位置、题型、数量对象与是非极性检查，并经过支持分类器。通过则保留；否则反馈具体失败原因，使用原证据和固定提示最多重新生成一次。修正仍未通过时输出规范空拒答，并保存原始回复。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 86,
+   "para": "v16 复用 100 条冻结初答，对其中 51 条执行校验回放，产生 31 次实际新修正，仅 1 次修正通过。正常问答中 48 条经校验的最终输出全部满足输出约定，但拒答也可满足约定，因此该结果只说明流程执行可靠。Gemma 与 E5 主体均未微调；上述损失训练的是外部适配器和校验头。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 90,
+   "para": "实验数据来自 AfriQA 豪萨语子集。清理后的训练分区为 179 题，其中 178 题用于答案监督；开发分区为 196 题。知识库含 705 篇英语文档，并保留相同文档 ID 的豪萨语机器译文。正式测试分区 299 题及 1 条隔离样本保持封存，本报告不汇报其结果。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 102,
+   "para": "分组去重综合豪萨语问题、英文问题、原文段落及文章标题，跨分区连通组按 test、dev、train 的优先级保留。标题只是文章身份代理，未解析全部重定向和语义近义改写。共享知识库是无标签检索候选集，不能等同于可用于训练的监督文档池。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 106,
+   "para": "所有对照使用已锁定的 gemma4:e2b，温度 0、随机种子 20261216、上下文 4096、最大生成 256 token、think=false。D、D′、E 使用相同固定机器翻译问题辅助与生成流程；F 和 G 分别对 D 和 E 的同一初答进行校验及最多一次修正。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 108,
+   "para": "A 为原生豪萨语问题、无外部证据；B 使用豪萨语问题检索豪萨语译文文档。A/B 与跨语系统在翻译辅助和材料语言上存在系统级差异，所以 A/B/G 是完整系统对照，不能将差异全部归因于对比损失。所有生成样本均来自已暴露开发集，不作统计显著性或独立测试优越性声明。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 110,
+   "para": "主表固定使用原始豪萨语输出。统一本地化后的另一版本在附件中复算并分列保存，不逐题选择更高分版本。答案评分在生成与决策固定后读取开发参考答案；本次交付复算没有发起模型调用。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 116,
+   "para": "文档 Recall@k 表示唯一标注 golddocid 是否位于前 k 篇。只有一个标注文档，其他未标相关文档不算命中。豪萨语词面 EM 先做 NFKC、大小写归一化、标点及符号转空格，再与任一参考别名精确比较；token F1 使用词袋交集，并取各别名的最大值。所有题目保留在分母中，拒答记 0。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 118,
+   "para": "输出约定合格率检查字段和引用规则；回答覆盖率首先按保存的 abstain 标志统计。二者都不是语义准确率。英文参考核查另按回答内容识别明确拒答，故可能与标志覆盖率不同。参考冲突率与判定覆盖率用于分析事实性风险，不把词面未匹配直接记为幻觉。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 130,
+   "para": "对比重排的 Recall@3 相对直接跨语 E5 增加 29 题、14.80 个百分点，相对密度校正增加 12 题、6.12 个百分点。相对普通单语 RAG 只增加 1 题、0.51 个百分点，而 Recall@20 少 10 题。R5 与密度校正的 @20 同为 170/196，符合“只调整固定前 20 篇顺序”的实现。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 132,
+   "para": "在真正用于同批回答对照的 12 题上，B 的 Recall@3 为 9/12，E 为 7/12。全开发集检索略优与小生成子集未占优可以同时成立。检索统计不能替代该子集的生成结果，更不能推断更低幻觉率。G 沿用 E 的证据检索结果。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 136,
+   "para": "表 4 中 A、B、G 分别对应题目要求的原生 LLM、普通单语 RAG 和完整方法。C 为固定翻译后 BM25，D 为直接跨语 E5，D′ 添加密度校正，E 添加双语对比重排，F 为 D 加事实校验，G 为 E 加同一校验策略。全部条件在相同 12 道问题上评价。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 151,
+   "para": "普通单语 RAG 的 EM 为 16.67%，原生 LLM 和完整方法均为 8.33%。E 的词面 F1 为 0.3406，加校验后的 G 降为 0.2239；回答覆盖率从 11/12 降为 5/12。G 相对 B 没有新增词面正确题，并少保留 1 道原本词面正确题。由于只有 12 题，差异仅作观察，不能声称统计显著。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 153,
+   "para": "F 与 D 的 EM/F1 相同，但非拒答从 10/12 减少到 5/12。它说明校验可以删除未匹配参考的输出，同时也付出覆盖率成本；这不足以证明被删除的全部答案都是幻觉。B 有 1 条内容明确拒答、结构标志却为 false 的输出，因此表中的 12/12 指标志口径，第 7 节按内容将其单列。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 162,
+   "para": "旧 24 题仅有 E/G 可直接成对比较，不能与新 12 题拼接后充当 A/B/G 主表。两批均提示当前校验策略过于保守。主结论是三模块已实现，但完整系统未在可比样本上取得准确率优势；输出约定改善也没有抵消拒答造成的得分损失。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 166,
+   "para": "为补充题目要求的幻觉分析，对 A/B/G 的全部 36 条英文辅助回答进行一次事后、非盲、单一 Codex 机器辅助判读。材料限定为原始英文问题、固定参考答案和原始参考段落；不使用当前世界知识替换历史参考，不判断豪萨语表达。完整判断、参考摘录和理由保存在附件。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 168,
+   "para": "支持 S 表示表达了参考事实或明确别名；冲突 C 表示提出不相容实体、日期或关系；无法判定 U 包括不完整、非响应、同义反复和无法核实的过细回答；拒答 R 包括显式标志或清楚的自然语言拒答。可判定参考冲突率定义为 C/(S+C)，可判定覆盖率定义为 (S+C)/(S+C+U)。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 178,
+   "para": "若把 U 全视作无冲突或有冲突，以非拒答英文输出为分母，A 的分类不确定性范围为 41.67%–66.67%，B 为 27.27%–45.45%，G 为 0/5。该范围仅反映本批无法判定项如何计数，不是总体幻觉率的置信区间，也没有覆盖机器核查自身的判断误差。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 180,
+   "para": "G 的 0/5 来自仅剩的 5 个英文回答，同时拒答 7/12。不同方法保留下来的回答集合不同，且英文辅助文本可能与豪萨语输出不一致；因此不能写成“完整系统消除了幻觉”“豪萨语幻觉率为零”或“证明优于 B”。这里测的是固定参考下的英文回答冲突，不能外推为豪萨语总体事实错误率。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 184,
+   "para": "本实验采用可离线复算的自动词面指标和固定参考材料下的机器辅助核查。前者反映参考答案匹配程度，后者保存 36 条回答的分类、证据摘录和理由，用于定位事实冲突。资料不足或无法明确判定的回答保留为 U，拒答单列为 R；不能以减少作答数量替代事实性提升，也不能将英文辅助诊断等同于豪萨语表达质量。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 188,
+   "para": "表 7 汇总 12 题英文辅助核查，ID 为 hau:dev 的末段。括号内 S/C/U/R 与上一节定义一致。这里只展示参考诊断，豪萨语原文和完整证据可在数据附件中查阅。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 209,
+   "para": "第 110 题中，B 的前三篇包含标注文档，但模型选用了另一篇体育赛事材料中的 1955 年。答案具有可追踪引用，仍不回答欧洲探索非洲的时间。这说明引用存在与证据相关性是两项不同条件，按数字出现进行检查也可能错放。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 213,
+   "para": "第 42 题中，G 的 Tsukiji Market 与参考 Tsukiji 指向同一市场，但豪萨语词面 EM 为 0、F1 为 2/3；第 98 题的简称同样可能被 EM 低估。相反，第 125 题的英文内容与参考一致，也不能保证豪萨语答案忠实。原始与本地化文本及其指标分列保存，不逐题选择更高分版本。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 215,
+   "para": "第 110 题参考只给 15 世纪，1415 不能因位于该世纪就直接算正确，也不能仅因没有完全匹配就算幻觉。第 25 题的“最流行语言”与材料“官方语言”表述不完全对齐，因此 A 的 French 保守记为无法判定。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 221,
+   "para": "小规模双语对比适配能改变固定候选集合的排序，在 Dev196 上提升直接跨语基线的前列命中；加入一致性校验能形成可追溯的拒答和修正路径。当前数据没有支持完整方法提升回答准确率，也没有提供真实豪萨语幻觉率下降的证据。该负结果应作为实验结论保留，不能仅展示有利检索数字。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 225,
+   "para": "第一，Dev196 被用于选模，12 题与旧 24 题都经历开发观察。小样本只适合诊断，无法估计独立测试性能。第二，正负样本来自源 QA 和合成扰动；有些未标文档其实相关，源正例也未必充分支持问题所问关系，弱标签可能误导校验头。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 227,
+   "para": "第三，固定机器翻译可能改变问题实体、否定词和答案含义。普通单语基线也使用机器译文知识库，模型差异与翻译误差共同影响结果。第四，规则中对字面出现和数字绑定的要求容易拒绝正确释义，又可能接受“材料里出现但与问题无关”的数字。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 229,
+   "para": "第五，校验器、规则和修正提示作为一个整体变化，当前对照不能分离各项的因果贡献。三种随机种子是同一训练资料上的概率集成，不能当作三份独立实验。第六，唯一 gold 文档的召回只衡量标注命中，未测证据片段实际包含答案的比例。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 233,
+   "para": "优先利用已保存的原始答案、双语输出、标注文档及逐题核查理由，定位翻译偏差、引用无关和校验误拒，追踪同一问题在各环节的变化。若开展新实验，应按文章组隔离数据，固定检索集合与修正预算，检验问题、答案和证据之间的关系判别，避免依据已暴露个案持续添加规则。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 235,
+   "para": "在方法冻结和计算资源允许后，可扩大生成样本并使用封存测试集评价，同时报告回答覆盖率与条件错误率的权衡。后续消融可固定检索结果，分别移除对比适配、学习校验、规则和修正，限制一次只改变一个因素。当前结论限于开发集诊断；本次交付完成三个模块的实现说明、同批对照、可复算评价和失败分析。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 239,
+   "para": "本报告附带可独立运行的 Python 标准库脚本。它读取固定的开发数据和历史输出，重新计算 144 条正常回答的两种词面指标、5 种检索方法的 980 条前 20 篇排序记录、主比较的 36 条记录，以及机器参考诊断汇总。该复现不加载模型、不联网、不读取 Test 标签。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 245,
+   "para": "先在交付目录打开终端，使用 Python 3.9 或以上版本；未安装 RTK 时去掉命令开头的“rtk proxy”。运行会生成“复现/复算结果”中的 CSV 与 verification.json。输入以 SHA256 固定；数值复算不能证明机器核查理由的语义正确性。入口和范围见 README.md。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 259,
+   "para": "“源代码”包含三个模块及本地导入依赖、配置与小型已训练参数；预训练 E5、NLLB 和 Gemma 模型及大规模缓存未打包。完整重训或重新生成需要原始工作区、语料和相应缓存，并使用新输出目录；不能直接在历史封存路径重跑。附件的可移植复现范围是已有结果的离线复算。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 261,
+   "para": "交付包提供报告、方法源码、固定结果数据和离线复算入口。表格中的数值可追溯至逐题记录与配置文件；完整训练和生成所需的大模型权重及语料不随包附带。题目平台所需姓名、学号及小组关联须使用本人信息，本报告未执行平台提交。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 279,
+   "para": "方法配置：源代码/configs/developmentreleasev16.json；重排实现：源代码/scripts/rerankeralignedv5.py；事实支持与校验实现：源代码/scripts/supportrepairv16.py 和 verificationv16.py。附件使用范围见 README.md。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 281,
+   "para": "问答输出：数据/v16outputs.jsonl；144 条正常输出：数据/v16comparison.jsonl；主比较：数据/maincomparison36.json；检索排名：数据目录中的 5 个 rankings.jsonl；独立复算：复现/复算结果/verification.json。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 283,
+   "para": "参考诊断：数据/referencefactreviewprotocol.json 与 referencefactreviewmachine.json，按本报告第 7 节协议保存 36 条理由。核验/inputmanifest.json 记录本次离线复算的输入摘要。"
+  },
+  {
+   "type": "rename",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 285,
+   "para": "文献书目信息在报告整理时依据 arXiv 与 ACL Anthology 的原始页面核对。文献用于说明技术来源；本文的所有实验数字均来自本项目数据，未移用上述论文中的性能数字。"
+  }
+ ],
+ "cohesion": [
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 7,
+   "prev_tail": "课程实验报告　｜　豪萨语问答与英语知识库　｜　2026 年 12 月 19 日",
+   "next_head": "本实验面向低资源语言问答中的语义错配和事实幻觉，构建双语共享表示、正负文档对比重排、事实一致性校验与有界修正三部分组成的检索增强生成框架"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 9,
+   "prev_tail": "实验采用 AfriQA 豪萨语子集，在 705 篇英语文档组成的小规模知识库上检索，并与原生语言模型及使用固定豪萨语机器译文知识库的普通单语 RAG 对比",
+   "next_head": "在已用于模型选择的 196 条开发问题上，对比重排的文档 Recall@3 为 154/196（78.57%），普通单语 RAG 为 153/196（78.06%），直接跨语 E5 为 125/196（63.78%）"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 11,
+   "prev_tail": "结果表明，检索排序有所改善，但尚未转化为端到端回答准确率提升",
+   "next_head": "为分析事实性，另对原生模型、单语 RAG 和完整方法的 36 条英文辅助回答，依据固定参考材料进行一次非盲机器辅助核查"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 13,
+   "prev_tail": "实验验证了三个模块可运行，并定位弱监督校验、错误翻译和过度拒答造成的失效",
+   "next_head": "关键词：低资源语言"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 17,
+   "prev_tail": "选择性拒答",
+   "next_head": "正文围绕已封存的 v16 方法与同批问题对照展开"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 23,
+   "prev_tail": "正式测试分区保持封存，后续版本的探索性改进另列说明",
+   "next_head": "题目关注的困难不只在生成器参数规模，还在可用文本语言与用户语言不同"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 27,
+   "prev_tail": "单语基线使用同一文档的固定机器译文，以便比较系统能否利用跨语证据",
+   "next_head": "Lewis 等提出将参数化生成模型与可检索的非参数知识结合，在知识密集型任务中使用外部文档 [2]"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 29,
+   "prev_tail": "本文采用检索后生成的工程流程，未复现原论文的端到端潜文档边缘化训练",
+   "next_head": "Multilingual E5 通过多语言对比预训练与监督微调学习文本表示 [3]，适合提供共享向量空间"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 33,
+   "prev_tail": "翻译误差可能传递到检索与生成，回译一致性本身不能证明翻译正确",
+   "next_head": "Self-RAG 将检索、生成及反思结合，通过专门训练的反思标记控制生成 [5]"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 35,
+   "prev_tail": "这里以短答案为单位做固定参考冲突诊断，不宣称复现了 FActScore",
+   "next_head": "这几条路线共同提示：相关性、证据支持、事实正确和语言表达应分开评价"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 39,
+   "prev_tail": "本文分别报告检索召回、词面匹配、输出约定、参考冲突与拒答覆盖率",
+   "next_head": "系统先将豪萨语问题与英语文档映射到共享空间，再从候选文档中选择前三篇供生成器使用"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 45,
+   "prev_tail": "它不直接保证最终答案事实正确",
+   "next_head": "使用冻结的 multilingual-e5-small 得到 384 维向量 q 与 d"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 51,
+   "prev_tail": "偏置以 Train 英文问题与豪萨语问题的均值差初始化，更新仅作用于适配器",
+   "next_head": "sbase 为既有固定候选重排分数，包含基础相似度、密度校正及词汇特征，不应把总得分解释为纯余弦相似度"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 55,
+   "prev_tail": "候选以外的文档不会被该模块找回",
+   "next_head": "监督来源为 179 条 Train 问题及其双语配对"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 59,
+   "prev_tail": "非标注文档仍可能相关，因此负例只能称为弱标签",
+   "next_head": "两项 InfoNCE 使用温度 0.05"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 65,
+   "prev_tail": "该选择使用过 Dev196，后文不能将其视为独立泛化结果",
+   "next_head": "事实分支将生成问题、英文辅助答案与检索证据组合，使用冻结 E5 表示及向量乘积、绝对差和余弦特征，形成 2318 维输入"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 80,
+   "prev_tail": "训练统计量用于标准化",
+   "next_head": "各根问题等权，避免负例数量不同导致问题权重失衡"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 84,
+   "prev_tail": "这些数值衡量弱标签拟合，不能当作实际问答幻觉率",
+   "next_head": "初答首先接受 JSON 字段、证据引用绑定、答案或带符号数字出现位置、题型、数量对象与是非极性检查，并经过支持分类器"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 86,
+   "prev_tail": "修正仍未通过时输出规范空拒答，并保存原始回复",
+   "next_head": "v16 复用 100 条冻结初答，对其中 51 条执行校验回放，产生 31 次实际新修正，仅 1 次修正通过"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 90,
+   "prev_tail": "上述损失训练的是外部适配器和校验头",
+   "next_head": "实验数据来自 AfriQA 豪萨语子集"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 102,
+   "prev_tail": "正式测试分区 299 题及 1 条隔离样本保持封存，本报告不汇报其结果",
+   "next_head": "分组去重综合豪萨语问题、英文问题、原文段落及文章标题，跨分区连通组按 test、dev、train 的优先级保留"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 106,
+   "prev_tail": "共享知识库是无标签检索候选集，不能等同于可用于训练的监督文档池",
+   "next_head": "所有对照使用已锁定的 gemma4:e2b，温度 0、随机种子 20261216、上下文 4096、最大生成 256 token、think=false"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 108,
+   "prev_tail": "F 和 G 分别对 D 和 E 的同一初答进行校验及最多一次修正",
+   "next_head": "A 为原生豪萨语问题、无外部证据"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 110,
+   "prev_tail": "所有生成样本均来自已暴露开发集，不作统计显著性或独立测试优越性声明",
+   "next_head": "主表固定使用原始豪萨语输出"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 116,
+   "prev_tail": "本次交付复算没有发起模型调用",
+   "next_head": "文档 Recall@k 表示唯一标注 golddocid 是否位于前 k 篇"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 118,
+   "prev_tail": "所有题目保留在分母中，拒答记 0",
+   "next_head": "输出约定合格率检查字段和引用规则"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 130,
+   "prev_tail": "参考冲突率与判定覆盖率用于分析事实性风险，不把词面未匹配直接记为幻觉",
+   "next_head": "对比重排的 Recall@3 相对直接跨语 E5 增加 29 题、14.80 个百分点，相对密度校正增加 12 题、6.12 个百分点"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 132,
+   "prev_tail": "R5 与密度校正的 @20 同为 170/196，符合“只调整固定前 20 篇顺序”的实现",
+   "next_head": "在真正用于同批回答对照的 12 题上，B 的 Recall@3 为 9/12，E 为 7/12"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 136,
+   "prev_tail": "G 沿用 E 的证据检索结果",
+   "next_head": "表 4 中 A、B、G 分别对应题目要求的原生 LLM、普通单语 RAG 和完整方法"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 151,
+   "prev_tail": "全部条件在相同 12 道问题上评价",
+   "next_head": "普通单语 RAG 的 EM 为 16.67%，原生 LLM 和完整方法均为 8.33%"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 153,
+   "prev_tail": "由于只有 12 题，差异仅作观察，不能声称统计显著",
+   "next_head": "F 与 D 的 EM/F1 相同，但非拒答从 10/12 减少到 5/12"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 162,
+   "prev_tail": "B 有 1 条内容明确拒答、结构标志却为 false 的输出，因此表中的 12/12 指标志口径，第 7 节按内容将其单列",
+   "next_head": "旧 24 题仅有 E/G 可直接成对比较，不能与新 12 题拼接后充当 A/B/G 主表"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 166,
+   "prev_tail": "输出约定改善也没有抵消拒答造成的得分损失",
+   "next_head": "为补充题目要求的幻觉分析，对 A/B/G 的全部 36 条英文辅助回答进行一次事后、非盲、单一 Codex 机器辅助判读"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 168,
+   "prev_tail": "完整判断、参考摘录和理由保存在附件",
+   "next_head": "支持 S 表示表达了参考事实或明确别名"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 178,
+   "prev_tail": "可判定参考冲突率定义为 C/(S+C)，可判定覆盖率定义为 (S+C)/(S+C+U)",
+   "next_head": "若把 U 全视作无冲突或有冲突，以非拒答英文输出为分母，A 的分类不确定性范围为 41.67%–66.67%，B 为 27.27%–45.45%，G 为 0/5"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 180,
+   "prev_tail": "该范围仅反映本批无法判定项如何计数，不是总体幻觉率的置信区间，也没有覆盖机器核查自身的判断误差",
+   "next_head": "G 的 0/5 来自仅剩的 5 个英文回答，同时拒答 7/12"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 184,
+   "prev_tail": "这里测的是固定参考下的英文回答冲突，不能外推为豪萨语总体事实错误率",
+   "next_head": "本实验采用可离线复算的自动词面指标和固定参考材料下的机器辅助核查"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 188,
+   "prev_tail": "不能以减少作答数量替代事实性提升，也不能将英文辅助诊断等同于豪萨语表达质量",
+   "next_head": "表 7 汇总 12 题英文辅助核查，ID 为 hau:dev 的末段"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 209,
+   "prev_tail": "这里只展示参考诊断，豪萨语原文和完整证据可在数据附件中查阅",
+   "next_head": "第 110 题中，B 的前三篇包含标注文档，但模型选用了另一篇体育赛事材料中的 1955 年"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 213,
+   "prev_tail": "这说明引用存在与证据相关性是两项不同条件，按数字出现进行检查也可能错放",
+   "next_head": "第 42 题中，G 的 Tsukiji Market 与参考 Tsukiji 指向同一市场，但豪萨语词面 EM 为 0、F1 为 2/3"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 215,
+   "prev_tail": "原始与本地化文本及其指标分列保存，不逐题选择更高分版本",
+   "next_head": "第 110 题参考只给 15 世纪，1415 不能因位于该世纪就直接算正确，也不能仅因没有完全匹配就算幻觉"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 221,
+   "prev_tail": "第 25 题的“最流行语言”与材料“官方语言”表述不完全对齐，因此 A 的 French 保守记为无法判定",
+   "next_head": "小规模双语对比适配能改变固定候选集合的排序，在 Dev196 上提升直接跨语基线的前列命中"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 225,
+   "prev_tail": "该负结果应作为实验结论保留，不能仅展示有利检索数字",
+   "next_head": "第一，Dev196 被用于选模，12 题与旧 24 题都经历开发观察"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 227,
+   "prev_tail": "有些未标文档其实相关，源正例也未必充分支持问题所问关系，弱标签可能误导校验头",
+   "next_head": "第三，固定机器翻译可能改变问题实体、否定词和答案含义"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 229,
+   "prev_tail": "第四，规则中对字面出现和数字绑定的要求容易拒绝正确释义，又可能接受“材料里出现但与问题无关”的数字",
+   "next_head": "第五，校验器、规则和修正提示作为一个整体变化，当前对照不能分离各项的因果贡献"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 233,
+   "prev_tail": "第六，唯一 gold 文档的召回只衡量标注命中，未测证据片段实际包含答案的比例",
+   "next_head": "优先利用已保存的原始答案、双语输出、标注文档及逐题核查理由，定位翻译偏差、引用无关和校验误拒，追踪同一问题在各环节的变化"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 235,
+   "prev_tail": "若开展新实验，应按文章组隔离数据，固定检索集合与修正预算，检验问题、答案和证据之间的关系判别，避免依据已暴露个案持续添加规则",
+   "next_head": "在方法冻结和计算资源允许后，可扩大生成样本并使用封存测试集评价，同时报告回答覆盖率与条件错误率的权衡"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 239,
+   "prev_tail": "本次交付完成三个模块的实现说明、同批对照、可复算评价和失败分析",
+   "next_head": "本报告附带可独立运行的 Python 标准库脚本"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 245,
+   "prev_tail": "该复现不加载模型、不联网、不读取 Test 标签",
+   "next_head": "先在交付目录打开终端，使用 Python 3.9 或以上版本"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 259,
+   "prev_tail": "入口和范围见 README.md",
+   "next_head": "“源代码”包含三个模块及本地导入依赖、配置与小型已训练参数"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 261,
+   "prev_tail": "附件的可移植复现范围是已有结果的离线复算",
+   "next_head": "交付包提供报告、方法源码、固定结果数据和离线复算入口"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 279,
+   "prev_tail": "题目平台所需姓名、学号及小组关联须使用本人信息，本报告未执行平台提交",
+   "next_head": "方法配置：源代码/configs/developmentreleasev16.json"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 281,
+   "prev_tail": "附件使用范围见 README.md",
+   "next_head": "问答输出：数据/v16outputs.jsonl"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 283,
+   "prev_tail": "独立复算：复现/复算结果/verification.json",
+   "next_head": "参考诊断：数据/referencefactreviewprotocol.json 与 referencefactreviewmachine.json，按本报告第 7 节协议保存 36 条理由"
+  },
+  {
+   "type": "cohesion",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 285,
+   "prev_tail": "核验/inputmanifest.json 记录本次离线复算的输入摘要",
+   "next_head": "文献书目信息在报告整理时依据 arXiv 与 ACL Anthology 的原始页面核对"
+  }
+ ],
+ "colon": [
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 13,
+   "colon_before": "关键词",
+   "colon_after": "低资源语言；跨语言问答；对比学习；检索增强生成；事实一致性；选择性拒答",
+   "sentence": "关键词：低资源语言；跨语言问答；对比学习；检索增强生成；事实一致性；选择性拒答"
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 35,
+   "colon_before": "这几条路线共同提示",
+   "colon_after": "相关性、证据支持、事实正确和语言表达应分开评价。某个说法没有出现在检索材料中，可能只是材料不足；一条有合法引用的答案，也",
+   "sentence": "这几条路线共同提示：相关性、证据支持、事实正确和语言表达应分开评价。某个说法没有出现在检索材料中，可能只是材料不足；一条有合法引用的答案，也可能仍然回答了错误的问题。本文分别报告检索召回、词面匹配、输出约定、参考冲突与拒答覆盖率。"
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 106,
+   "colon_before": "所有对照使用已锁定的 gemma4",
+   "colon_after": "e2b，温度 0、随机种子 20261216、上下文 4096、最大生成 256 token、think=false。D",
+   "sentence": "所有对照使用已锁定的 gemma4:e2b，温度 0、随机种子 20261216、上下文 4096、最大生成 256 token、think=false。D、D′、E 使用相同固定机器翻译问题辅助与生成流程；F 和 G 分别对 D 和 E "
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 188,
+   "colon_before": "ID 为 hau",
+   "colon_after": "dev 的末段。括号内 S/C/U/R 与上一节定义一致。这里只展示参考诊断，豪萨语原文和完整证据可在数据附件中查阅。",
+   "sentence": "表 7 汇总 12 题英文辅助核查，ID 为 hau:dev 的末段。括号内 S/C/U/R 与上一节定义一致。这里只展示参考诊断，豪萨语原文和完整证据可在数据附件中查阅。"
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 265,
+   "colon_before": "ra, C. E., et al. 2023. AfriQA",
+   "colon_after": " Cross-lingual Open-Retrieval Question Answering for African",
+   "sentence": "[1] Ogundepo, O., Gwadabe, T. R., Rivera, C. E., et al. 2023. AfriQA: Cross-lingual Open-Retrieval Question Answering fo"
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 265,
+   "colon_before": "f EMNLP 2023, 14957–14972. DOI",
+   "colon_after": " 10.18653/v1/2023.findings-emnlp.997.",
+   "sentence": "[1] Ogundepo, O., Gwadabe, T. R., Rivera, C. E., et al. 2023. AfriQA: Cross-lingual Open-Retrieval Question Answering fo"
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 267,
+   "colon_before": "dge-Intensive NLP Tasks. arXiv",
+   "colon_after": "2005.11401.",
+   "sentence": "[2] Lewis, P., Perez, E., Piktus, A., et al. 2020. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. arX"
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 269,
+   "colon_before": "ultilingual E5 Text Embeddings",
+   "colon_after": " A Technical Report. arXiv:2402.05672.",
+   "sentence": "[3] Wang, L., Yang, N., Huang, X., Yang, L., Majumder, R., and Wei, F. 2024. Multilingual E5 Text Embeddings: A Technica"
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 271,
+   "colon_before": " 2022. No Language Left Behind",
+   "colon_after": " Scaling Human-Centered Machine Translation. arXiv:2207.0467",
+   "sentence": "[4] NLLB Team et al. 2022. No Language Left Behind: Scaling Human-Centered Machine Translation. arXiv:2207.04672."
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 273,
+   "colon_before": " Hajishirzi, H. 2023. Self-RAG",
+   "colon_after": " Learning to Retrieve, Generate, and Critique through Self-R",
+   "sentence": "[5] Asai, A., Wu, Z., Wang, Y., Sil, A., and Hajishirzi, H. 2023. Self-RAG: Learning to Retrieve, Generate, and Critique"
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 273,
+   "colon_before": "eflection. arXiv",
+   "colon_after": "2310.11511. 本文采用该预印本版本的书目信息。",
+   "sentence": "[5] Asai, A., Wu, Z., Wang, Y., Sil, A., and Hajishirzi, H. 2023. Self-RAG: Learning to Retrieve, Generate, and Critique"
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 275,
+   "colon_before": "yu, X., et al. 2023. FActScore",
+   "colon_after": " Fine-grained Atomic Evaluation of Factual Precision in Long",
+   "sentence": "[6] Min, S., Krishna, K., Lyu, X., et al. 2023. FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long F"
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 275,
+   "colon_before": ". EMNLP 2023, 12076–12100. DOI",
+   "colon_after": " 10.18653/v1/2023.emnlp-main.741.",
+   "sentence": "[6] Min, S., Krishna, K., Lyu, X., et al. 2023. FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long F"
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 279,
+   "colon_before": "方法配置",
+   "colon_after": "源代码/configs/development_release_v16.json；重排实现：源代码/scripts/re",
+   "sentence": "方法配置：源代码/configs/development_release_v16.json；重排实现：源代码/scripts/reranker_aligned_v5.py；事实支持与校验实现：源代码/scripts/support_repa"
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 279,
+   "colon_before": "ranker_aligned_v5.py；事实支持与校验实现",
+   "colon_after": "源代码/scripts/support_repair_v16.py 和 verification_v16.py。附件使用",
+   "sentence": "方法配置：源代码/configs/development_release_v16.json；重排实现：源代码/scripts/reranker_aligned_v5.py；事实支持与校验实现：源代码/scripts/support_repa"
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 281,
+   "colon_before": "问答输出",
+   "colon_after": "数据/v16_outputs.jsonl；144 条正常输出：数据/v16_comparison.jsonl；主比较：数",
+   "sentence": "问答输出：数据/v16_outputs.jsonl；144 条正常输出：数据/v16_comparison.jsonl；主比较：数据/main_comparison_36.json；检索排名：数据目录中的 5 个 rankings.json"
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 281,
+   "colon_before": "据/main_comparison_36.json；检索排名",
+   "colon_after": "数据目录中的 5 个 rankings.jsonl；独立复算：复现/复算结果/verification.json。",
+   "sentence": "问答输出：数据/v16_outputs.jsonl；144 条正常输出：数据/v16_comparison.jsonl；主比较：数据/main_comparison_36.json；检索排名：数据目录中的 5 个 rankings.json"
+  },
+  {
+   "type": "colon",
+   "file": "低资源语言RAG课程实验报告.md",
+   "line": 283,
+   "colon_before": "参考诊断",
+   "colon_after": "数据/reference_fact_review_protocol.json 与 reference_fact_revi",
+   "sentence": "参考诊断：数据/reference_fact_review_protocol.json 与 reference_fact_review_machine.json，按本报告第 7 节协议保存 36 条理由。核验/input_manifest."
+  }
+ ],
+ "iso3": [
+  {
+   "line": 11,
+   "sents": [
+    "可判定回答中的参考冲突分别为 5/9、3/9、0/5，完整方法同时拒答 7/12",
+    "该诊断衡量英文辅助回答与参考材料的冲突，不能据此声称幻觉已被消除",
+    "实验验证了三个模块可运行，并定位弱监督校验、错误翻译和过度拒答造成的失效"
+   ],
+   "file": "低资源语言RAG课程实验报告.md"
+  }
+ ]
+}

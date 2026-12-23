@@ -32,14 +32,12 @@ export default function CoursePortal({
           <h1>
             {lab
               ? "实验" + lab.number + " · " + lab.name
-              : "股权知识与智能推理实验平台"}
+              : "人工智能课程实验平台"}
           </h1>
           <p>
             {lab
               ? lab.summary
-              : "统一场景：" +
-                (catalog?.scene || "企业股权关系、结构线索与人工复核") +
-                "。"}
+              : "从知识表示与智能推理，到图像识别与低资源语言问答；选择实验查看方法、结果与交互演示。"}
           </p>
         </div>
       </header>

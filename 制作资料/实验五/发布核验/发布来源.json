@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-23T02:20:40.457Z",
+  "experimentSourceDate": "2026-12-22",
+  "sourceManifest": {
+    "path": "原交付包_manifest.json",
+    "sha256": "b5c7bfcc5fa86236cacfd4d4fa8fec10357e841ec704e0a4e54d74df31f8c821"
+  },
+  "releaseManifest": "../../../源码/experiments/lab05/核验/package_manifest.json",
+  "report": {
+    "path": "../../../deliverables/lab5/实验五_低资源语言RAG_实验报告.docx",
+    "sha256": "aa609a3193bf40fac4d4d5ba99d79e7c95125ef1c24b14e35dec28edbeb6ede0",
+    "bytes": 1745050
+  },
+  "changes": [
+    "保留最终Word报告，并为仓库副本重新计算文件摘要。",
+    "README改为仓库相对入口，精确放行4个小型训练权重。",
+    "冻结输入、模型预测、评分数据和图表保持来源文件字节。",
+    "当前Markdown报告中的网站说明链接已调整为仓库相对路径；审阅快照保留原稿文字。"
+  ],
+  "deliverables": [
+    {
+      "path": "deliverables/lab5/实验五_低资源语言RAG_实验报告.docx",
+      "bytes": 1745050,
+      "sha256": "aa609a3193bf40fac4d4d5ba99d79e7c95125ef1c24b14e35dec28edbeb6ede0"
+    },
+    {
+      "path": "deliverables/lab5/实验五_豪萨语RAG_汇报.pptx",
+      "bytes": 505610,
+      "sha256": "523edebc935888ba6181c84b037e7566611c17a1a5c42b5f240e9b2954edd837"
+    },
+    {
+      "path": "deliverables/lab5/实验五_豪萨语RAG_汇报.pdf",
+      "bytes": 813781,
+      "sha256": "f48a5e0c1474b97321a5fed02e08b94cce0c054b9a555fbfabc66f18d4768925"
+    },
+    {
+      "path": "deliverables/lab5/实验五_PPT汇报_1.5倍语速.mp4",
+      "bytes": 2044213,
+      "sha256": "6a03ecd0c9663a44fb8da96e5779ad8d69b10bc402d1fad8e63703b7952780e0"
+    },
+    {
+      "path": "deliverables/lab5/实验五_网页演示_90秒.mp4",
+      "bytes": 6561093,
+      "sha256": "2c4019aa873e2b0b19d2bbf241a707e6f4f428072a3301f026e100c39977b728"
+    }
+  ],
+  "sourcePackageOriginalReportEntry": {
+    "path": "低资源语言RAG课程实验报告.docx",
+    "bytes": 1645646,
+    "sha256": "92a327cee59b6eafd57a8af68a9cbe4305a9ecb73ef355b73580abd8b074880f"
+  }
+}

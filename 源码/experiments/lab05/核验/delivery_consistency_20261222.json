@@ -1,0 +1,637 @@
+{
+  "checkedAt": "2026-12-22T10:07:57.138Z",
+  "status": "passed",
+  "fileGroups": 21,
+  "compared": [
+    {
+      "file": "audit.json",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/audit.json",
+          "sha256": "101977d7d4f2a972c484c000ff5b334013c4fce5d0c16363bee9ea5824c6f455"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/audit.json",
+          "sha256": "101977d7d4f2a972c484c000ff5b334013c4fce5d0c16363bee9ea5824c6f455"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/audit.json",
+          "sha256": "101977d7d4f2a972c484c000ff5b334013c4fce5d0c16363bee9ea5824c6f455"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/audit.json",
+          "sha256": "101977d7d4f2a972c484c000ff5b334013c4fce5d0c16363bee9ea5824c6f455"
+        }
+      ]
+    },
+    {
+      "file": "charts/cumulative_dev.png",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/charts/cumulative_dev.png",
+          "sha256": "d9cc9e84e3f08438b995057b4c8159035ec43da1cbb593f0a6e4056710dca6ad"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/图表/四方法补测_20261222/cumulative_dev.png",
+          "sha256": "d9cc9e84e3f08438b995057b4c8159035ec43da1cbb593f0a6e4056710dca6ad"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/charts/cumulative_dev.png",
+          "sha256": "d9cc9e84e3f08438b995057b4c8159035ec43da1cbb593f0a6e4056710dca6ad"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/charts/cumulative_dev.png",
+          "sha256": "d9cc9e84e3f08438b995057b4c8159035ec43da1cbb593f0a6e4056710dca6ad"
+        },
+        {
+          "copy": "reportDataChart",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/charts/cumulative_dev.png",
+          "sha256": "d9cc9e84e3f08438b995057b4c8159035ec43da1cbb593f0a6e4056710dca6ad"
+        }
+      ]
+    },
+    {
+      "file": "charts/cumulative_dev.svg",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/charts/cumulative_dev.svg",
+          "sha256": "841260a3fa0ac031f5da1c5092592104aecfc593620cfc6556e2ce95b17a0b4c"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/图表/四方法补测_20261222/cumulative_dev.svg",
+          "sha256": "841260a3fa0ac031f5da1c5092592104aecfc593620cfc6556e2ce95b17a0b4c"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/charts/cumulative_dev.svg",
+          "sha256": "841260a3fa0ac031f5da1c5092592104aecfc593620cfc6556e2ce95b17a0b4c"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/charts/cumulative_dev.svg",
+          "sha256": "841260a3fa0ac031f5da1c5092592104aecfc593620cfc6556e2ce95b17a0b4c"
+        },
+        {
+          "copy": "reportDataChart",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/charts/cumulative_dev.svg",
+          "sha256": "841260a3fa0ac031f5da1c5092592104aecfc593620cfc6556e2ce95b17a0b4c"
+        }
+      ]
+    },
+    {
+      "file": "charts/cumulative_test.png",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/charts/cumulative_test.png",
+          "sha256": "256b1459ecfff45ee8543242bc6550fcea087a018f9bd1f66dcd56f2cd1483b3"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/图表/四方法补测_20261222/cumulative_test.png",
+          "sha256": "256b1459ecfff45ee8543242bc6550fcea087a018f9bd1f66dcd56f2cd1483b3"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/charts/cumulative_test.png",
+          "sha256": "256b1459ecfff45ee8543242bc6550fcea087a018f9bd1f66dcd56f2cd1483b3"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/charts/cumulative_test.png",
+          "sha256": "256b1459ecfff45ee8543242bc6550fcea087a018f9bd1f66dcd56f2cd1483b3"
+        },
+        {
+          "copy": "reportDataChart",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/charts/cumulative_test.png",
+          "sha256": "256b1459ecfff45ee8543242bc6550fcea087a018f9bd1f66dcd56f2cd1483b3"
+        }
+      ]
+    },
+    {
+      "file": "charts/cumulative_test.svg",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/charts/cumulative_test.svg",
+          "sha256": "7236cee2fb7c42f65fd3a062e5dd862e3762dd8e0af1d7d628bf46a6b79bb6a1"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/图表/四方法补测_20261222/cumulative_test.svg",
+          "sha256": "7236cee2fb7c42f65fd3a062e5dd862e3762dd8e0af1d7d628bf46a6b79bb6a1"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/charts/cumulative_test.svg",
+          "sha256": "7236cee2fb7c42f65fd3a062e5dd862e3762dd8e0af1d7d628bf46a6b79bb6a1"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/charts/cumulative_test.svg",
+          "sha256": "7236cee2fb7c42f65fd3a062e5dd862e3762dd8e0af1d7d628bf46a6b79bb6a1"
+        },
+        {
+          "copy": "reportDataChart",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/charts/cumulative_test.svg",
+          "sha256": "7236cee2fb7c42f65fd3a062e5dd862e3762dd8e0af1d7d628bf46a6b79bb6a1"
+        }
+      ]
+    },
+    {
+      "file": "charts/cumulative_train.png",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/charts/cumulative_train.png",
+          "sha256": "7a3e370ade9a4cd3237daed3d7696710a508206b79223522a7e02d246b2bc905"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/图表/四方法补测_20261222/cumulative_train.png",
+          "sha256": "7a3e370ade9a4cd3237daed3d7696710a508206b79223522a7e02d246b2bc905"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/charts/cumulative_train.png",
+          "sha256": "7a3e370ade9a4cd3237daed3d7696710a508206b79223522a7e02d246b2bc905"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/charts/cumulative_train.png",
+          "sha256": "7a3e370ade9a4cd3237daed3d7696710a508206b79223522a7e02d246b2bc905"
+        },
+        {
+          "copy": "reportDataChart",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/charts/cumulative_train.png",
+          "sha256": "7a3e370ade9a4cd3237daed3d7696710a508206b79223522a7e02d246b2bc905"
+        }
+      ]
+    },
+    {
+      "file": "charts/cumulative_train.svg",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/charts/cumulative_train.svg",
+          "sha256": "6d32fb784fbd30f6edf9e6b2793adb0fa64f5635026e7f791860556b62a70ec5"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/图表/四方法补测_20261222/cumulative_train.svg",
+          "sha256": "6d32fb784fbd30f6edf9e6b2793adb0fa64f5635026e7f791860556b62a70ec5"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/charts/cumulative_train.svg",
+          "sha256": "6d32fb784fbd30f6edf9e6b2793adb0fa64f5635026e7f791860556b62a70ec5"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/charts/cumulative_train.svg",
+          "sha256": "6d32fb784fbd30f6edf9e6b2793adb0fa64f5635026e7f791860556b62a70ec5"
+        },
+        {
+          "copy": "reportDataChart",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/charts/cumulative_train.svg",
+          "sha256": "6d32fb784fbd30f6edf9e6b2793adb0fa64f5635026e7f791860556b62a70ec5"
+        }
+      ]
+    },
+    {
+      "file": "charts/split_comparison.png",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/charts/split_comparison.png",
+          "sha256": "92ee5cd93a3f024c82a18ab8a0c6efbe35c3d7a335c26637fe41573a126ede3a"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/图表/四方法补测_20261222/split_comparison.png",
+          "sha256": "92ee5cd93a3f024c82a18ab8a0c6efbe35c3d7a335c26637fe41573a126ede3a"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/charts/split_comparison.png",
+          "sha256": "92ee5cd93a3f024c82a18ab8a0c6efbe35c3d7a335c26637fe41573a126ede3a"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/charts/split_comparison.png",
+          "sha256": "92ee5cd93a3f024c82a18ab8a0c6efbe35c3d7a335c26637fe41573a126ede3a"
+        },
+        {
+          "copy": "reportDataChart",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/charts/split_comparison.png",
+          "sha256": "92ee5cd93a3f024c82a18ab8a0c6efbe35c3d7a335c26637fe41573a126ede3a"
+        }
+      ]
+    },
+    {
+      "file": "charts/split_comparison.svg",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/charts/split_comparison.svg",
+          "sha256": "79fe99927d4a2239e82ef415205318239eafabddf8f7004b1f7f8c4d78f9cafa"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/图表/四方法补测_20261222/split_comparison.svg",
+          "sha256": "79fe99927d4a2239e82ef415205318239eafabddf8f7004b1f7f8c4d78f9cafa"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/charts/split_comparison.svg",
+          "sha256": "79fe99927d4a2239e82ef415205318239eafabddf8f7004b1f7f8c4d78f9cafa"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/charts/split_comparison.svg",
+          "sha256": "79fe99927d4a2239e82ef415205318239eafabddf8f7004b1f7f8c4d78f9cafa"
+        },
+        {
+          "copy": "reportDataChart",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/charts/split_comparison.svg",
+          "sha256": "79fe99927d4a2239e82ef415205318239eafabddf8f7004b1f7f8c4d78f9cafa"
+        }
+      ]
+    },
+    {
+      "file": "charts/three_splits_em.png",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/charts/three_splits_em.png",
+          "sha256": "fee879e952434faf0fae0c088ed20dcb6135c032077287badecfe2fc0311d8f1"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/图表/四方法补测_20261222/three_splits_em.png",
+          "sha256": "fee879e952434faf0fae0c088ed20dcb6135c032077287badecfe2fc0311d8f1"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/charts/three_splits_em.png",
+          "sha256": "fee879e952434faf0fae0c088ed20dcb6135c032077287badecfe2fc0311d8f1"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/charts/three_splits_em.png",
+          "sha256": "fee879e952434faf0fae0c088ed20dcb6135c032077287badecfe2fc0311d8f1"
+        },
+        {
+          "copy": "reportDataChart",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/charts/three_splits_em.png",
+          "sha256": "fee879e952434faf0fae0c088ed20dcb6135c032077287badecfe2fc0311d8f1"
+        }
+      ]
+    },
+    {
+      "file": "charts/three_splits_em.svg",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/charts/three_splits_em.svg",
+          "sha256": "4310cec0e62b43e15d457b9efa15e7edf161d6e0a3a5f0b9744d0a120def971d"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/图表/四方法补测_20261222/three_splits_em.svg",
+          "sha256": "4310cec0e62b43e15d457b9efa15e7edf161d6e0a3a5f0b9744d0a120def971d"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/charts/three_splits_em.svg",
+          "sha256": "4310cec0e62b43e15d457b9efa15e7edf161d6e0a3a5f0b9744d0a120def971d"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/charts/three_splits_em.svg",
+          "sha256": "4310cec0e62b43e15d457b9efa15e7edf161d6e0a3a5f0b9744d0a120def971d"
+        },
+        {
+          "copy": "reportDataChart",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/charts/three_splits_em.svg",
+          "sha256": "4310cec0e62b43e15d457b9efa15e7edf161d6e0a3a5f0b9744d0a120def971d"
+        }
+      ]
+    },
+    {
+      "file": "charts/three_splits_f1.png",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/charts/three_splits_f1.png",
+          "sha256": "ceef8a516c8b2026bc2b5cc3cf6fb240a6e5d560e8227c84a23c3d0eb5d54910"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/图表/四方法补测_20261222/three_splits_f1.png",
+          "sha256": "ceef8a516c8b2026bc2b5cc3cf6fb240a6e5d560e8227c84a23c3d0eb5d54910"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/charts/three_splits_f1.png",
+          "sha256": "ceef8a516c8b2026bc2b5cc3cf6fb240a6e5d560e8227c84a23c3d0eb5d54910"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/charts/three_splits_f1.png",
+          "sha256": "ceef8a516c8b2026bc2b5cc3cf6fb240a6e5d560e8227c84a23c3d0eb5d54910"
+        },
+        {
+          "copy": "reportDataChart",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/charts/three_splits_f1.png",
+          "sha256": "ceef8a516c8b2026bc2b5cc3cf6fb240a6e5d560e8227c84a23c3d0eb5d54910"
+        }
+      ]
+    },
+    {
+      "file": "charts/three_splits_f1.svg",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/charts/three_splits_f1.svg",
+          "sha256": "dd130395f225b2d7564a0e19d77565e4cb44e5b7be1a6034b353c6e68a3d0246"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/图表/四方法补测_20261222/three_splits_f1.svg",
+          "sha256": "dd130395f225b2d7564a0e19d77565e4cb44e5b7be1a6034b353c6e68a3d0246"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/charts/three_splits_f1.svg",
+          "sha256": "dd130395f225b2d7564a0e19d77565e4cb44e5b7be1a6034b353c6e68a3d0246"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/charts/three_splits_f1.svg",
+          "sha256": "dd130395f225b2d7564a0e19d77565e4cb44e5b7be1a6034b353c6e68a3d0246"
+        },
+        {
+          "copy": "reportDataChart",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/charts/three_splits_f1.svg",
+          "sha256": "dd130395f225b2d7564a0e19d77565e4cb44e5b7be1a6034b353c6e68a3d0246"
+        }
+      ]
+    },
+    {
+      "file": "corpus.json",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/corpus.json",
+          "sha256": "9485d5e4ef9bde0c7c8459a5968f4c2077e2ed31966d1315c25c4d79dd46c9c2"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/corpus.json",
+          "sha256": "9485d5e4ef9bde0c7c8459a5968f4c2077e2ed31966d1315c25c4d79dd46c9c2"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/corpus.json",
+          "sha256": "9485d5e4ef9bde0c7c8459a5968f4c2077e2ed31966d1315c25c4d79dd46c9c2"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/corpus.json",
+          "sha256": "9485d5e4ef9bde0c7c8459a5968f4c2077e2ed31966d1315c25c4d79dd46c9c2"
+        }
+      ]
+    },
+    {
+      "file": "curves.csv",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/curves.csv",
+          "sha256": "579818c479797c8dfb1903861ee987d10e2f0c0446ea03f783667fad314c2b5d"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/curves.csv",
+          "sha256": "579818c479797c8dfb1903861ee987d10e2f0c0446ea03f783667fad314c2b5d"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/curves.csv",
+          "sha256": "579818c479797c8dfb1903861ee987d10e2f0c0446ea03f783667fad314c2b5d"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/curves.csv",
+          "sha256": "579818c479797c8dfb1903861ee987d10e2f0c0446ea03f783667fad314c2b5d"
+        }
+      ]
+    },
+    {
+      "file": "experiment.json",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/experiment.json",
+          "sha256": "618ac29c8d6dd97cd28d94566b36d7032cea339e9a22a1d8da165d1d821079f2"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/experiment.json",
+          "sha256": "618ac29c8d6dd97cd28d94566b36d7032cea339e9a22a1d8da165d1d821079f2"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/experiment.json",
+          "sha256": "618ac29c8d6dd97cd28d94566b36d7032cea339e9a22a1d8da165d1d821079f2"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/experiment.json",
+          "sha256": "618ac29c8d6dd97cd28d94566b36d7032cea339e9a22a1d8da165d1d821079f2"
+        }
+      ]
+    },
+    {
+      "file": "paired.csv",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/paired.csv",
+          "sha256": "10c31458b8eb6027a56223b6e239eefeb883e3c81c5ec648167759dcd665ebaa"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/paired.csv",
+          "sha256": "10c31458b8eb6027a56223b6e239eefeb883e3c81c5ec648167759dcd665ebaa"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/paired.csv",
+          "sha256": "10c31458b8eb6027a56223b6e239eefeb883e3c81c5ec648167759dcd665ebaa"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/paired.csv",
+          "sha256": "10c31458b8eb6027a56223b6e239eefeb883e3c81c5ec648167759dcd665ebaa"
+        }
+      ]
+    },
+    {
+      "file": "PROTOCOL.md",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/PROTOCOL.md",
+          "sha256": "4f7497cba07c17a4989ee3f1c1f0416aa1e8e5b1e5ae3af841e1e106be9272aa"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/PROTOCOL.md",
+          "sha256": "4f7497cba07c17a4989ee3f1c1f0416aa1e8e5b1e5ae3af841e1e106be9272aa"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/PROTOCOL.md",
+          "sha256": "4f7497cba07c17a4989ee3f1c1f0416aa1e8e5b1e5ae3af841e1e106be9272aa"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/PROTOCOL.md",
+          "sha256": "4f7497cba07c17a4989ee3f1c1f0416aa1e8e5b1e5ae3af841e1e106be9272aa"
+        }
+      ]
+    },
+    {
+      "file": "RESULTS.md",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/RESULTS.md",
+          "sha256": "a43b67e5a6bb5aa9f515763284578bd8944c2a5efea324b8f771260cc6962ed9"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/RESULTS.md",
+          "sha256": "a43b67e5a6bb5aa9f515763284578bd8944c2a5efea324b8f771260cc6962ed9"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/RESULTS.md",
+          "sha256": "a43b67e5a6bb5aa9f515763284578bd8944c2a5efea324b8f771260cc6962ed9"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/RESULTS.md",
+          "sha256": "a43b67e5a6bb5aa9f515763284578bd8944c2a5efea324b8f771260cc6962ed9"
+        }
+      ]
+    },
+    {
+      "file": "scores.jsonl",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/scores.jsonl",
+          "sha256": "6e744eaaf2a3b87f01c17382eeac56aa68982b84a2b0c4af5bea7d81f842bf52"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/scores.jsonl",
+          "sha256": "6e744eaaf2a3b87f01c17382eeac56aa68982b84a2b0c4af5bea7d81f842bf52"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/scores.jsonl",
+          "sha256": "6e744eaaf2a3b87f01c17382eeac56aa68982b84a2b0c4af5bea7d81f842bf52"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/scores.jsonl",
+          "sha256": "6e744eaaf2a3b87f01c17382eeac56aa68982b84a2b0c4af5bea7d81f842bf52"
+        }
+      ]
+    },
+    {
+      "file": "summary.csv",
+      "status": "passed",
+      "copies": [
+        {
+          "copy": "experiment",
+          "path": "F:/人工智能/重设计实验_20261219/阶段十八四方法补测_20261222/delivery/summary.csv",
+          "sha256": "6afadb43f71b17ce013564eb0db842c18db69a36c26b970f803cf005e2f51a70"
+        },
+        {
+          "copy": "report",
+          "path": "F:/人工智能/课程作业交付_20261219/数据/四方法补测_20261222/summary.csv",
+          "sha256": "6afadb43f71b17ce013564eb0db842c18db69a36c26b970f803cf005e2f51a70"
+        },
+        {
+          "copy": "public",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/public/lab05/summary.csv",
+          "sha256": "6afadb43f71b17ce013564eb0db842c18db69a36c26b970f803cf005e2f51a70"
+        },
+        {
+          "copy": "dist",
+          "path": "F:/人工智能/仓库预览/artificial-intelligence-main/源码/web/dist/lab05/summary.csv",
+          "sha256": "6afadb43f71b17ce013564eb0db842c18db69a36c26b970f803cf005e2f51a70"
+        }
+      ]
+    }
+  ],
+  "responses": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 653,
+      "sha256": "bcad2cca47e8f3a157557e7f562dd65e4198dac64ec66f5d4d6d8baaebe0c473"
+    },
+    {
+      "path": "/lab05/summary.csv",
+      "status": 200,
+      "bytes": 1705,
+      "sha256": "6afadb43f71b17ce013564eb0db842c18db69a36c26b970f803cf005e2f51a70"
+    },
+    {
+      "path": "/lab05/experiment.json",
+      "status": 200,
+      "bytes": 1934676,
+      "sha256": "618ac29c8d6dd97cd28d94566b36d7032cea339e9a22a1d8da165d1d821079f2"
+    }
+  ],
+  "copyCountRange": [
+    4,
+    5
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "version": "v16_repaired_support_fixed_initial_replay",
+  "initials": "exact saved v15 D/E responses, same retrieval and automatic question translations",
+  "support": "mean of the three fixed Train-only v16 heads; threshold selected on cleaned isolated calibration only",
+  "nonboolean": "support pass, valid provided citation, literal signed answer, question-type and bounded bidirectional count binding",
+  "boolean": "same new support threshold plus original explicit predicate and polarity guard",
+  "count_binding": "at most five words on either side, bounded by clause/coordinator and nearest other number; no hand-written synonyms",
+  "acceptance_order": "keep checked initial; otherwise check one new correction; otherwise empty canonical refusal",
+  "max_corrections_per_initial": 1,
+  "correction_evidence": "exact same v15 top3 and evidence spans",
+  "generation": "identical fixed Gemma fingerprint, decoding, prompt template and output schema",
+  "human_fact_judgment": false,
+  "reference_answers_in_decisions": false,
+  "test_qa_accessed": false,
+  "limitations": [
+    "weak calibration is not human fact validation",
+    "Dev has been exposed; no independent-test claim",
+    "lexical guards can reject valid paraphrases",
+    "same initial replay isolates the revised verification package, not each individual change"
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "checked_at": "2026-12-22T21:02:53.649760+08:00",
+  "passed": true,
+  "checks": [
+    {
+      "check": "slide_count",
+      "passed": true,
+      "count": 20
+    },
+    {
+      "check": "speaker_notes_count",
+      "passed": true,
+      "count": 20
+    },
+    {
+      "check": "speaker_notes_match_metadata",
+      "passed": true
+    },
+    {
+      "check": "widescreen_16_9",
+      "passed": true,
+      "width_emu": 12192000,
+      "height_emu": 6858000
+    },
+    {
+      "check": "editable_native_text",
+      "passed": true,
+      "total": 476,
+      "by_slide": [
+        13,
+        24,
+        26,
+        23,
+        28,
+        31,
+        28,
+        24,
+        27,
+        14,
+        11,
+        11,
+        27,
+        23,
+        17,
+        22,
+        17,
+        19,
+        76,
+        15
+      ],
+      "pictures": 4
+    },
+    {
+      "check": "appendix_12_result_rows",
+      "passed": true,
+      "rows": [
+        {
+          "split": "train",
+          "method": "A",
+          "passed": true,
+          "values": [
+            "24 / 178",
+            "13.48",
+            "0.1899",
+            "—"
+          ]
+        },
+        {
+          "split": "train",
+          "method": "B",
+          "passed": true,
+          "values": [
+            "48 / 178",
+            "26.97",
+            "0.3882",
+            "72.63"
+          ]
+        },
+        {
+          "split": "train",
+          "method": "C",
+          "passed": true,
+          "values": [
+            "68 / 178",
+            "38.20",
+            "0.4906",
+            "88.27"
+          ]
+        },
+        {
+          "split": "train",
+          "method": "C_plus",
+          "passed": true,
+          "values": [
+            "73 / 178",
+            "41.01",
+            "0.5141",
+            "88.27"
+          ]
+        },
+        {
+          "split": "dev",
+          "method": "A",
+          "passed": true,
+          "values": [
+            "26 / 196",
+            "13.27",
+            "0.1594",
+            "—"
+          ]
+        },
+        {
+          "split": "dev",
+          "method": "B",
+          "passed": true,
+          "values": [
+            "61 / 196",
+            "31.12",
+            "0.4330",
+            "78.06"
+          ]
+        },
+        {
+          "split": "dev",
+          "method": "C",
+          "passed": true,
+          "values": [
+            "79 / 196",
+            "40.31",
+            "0.5276",
+            "92.35"
+          ]
+        },
+        {
+          "split": "dev",
+          "method": "C_plus",
+          "passed": true,
+          "values": [
+            "84 / 196",
+            "42.86",
+            "0.5488",
+            "92.35"
+          ]
+        },
+        {
+          "split": "test",
+          "method": "A",
+          "passed": true,
+          "values": [
+            "36 / 299",
+            "12.04",
+            "0.1511",
+            "—"
+          ]
+        },
+        {
+          "split": "test",
+          "method": "B",
+          "passed": true,
+          "values": [
+            "89 / 299",
+            "29.77",
+            "0.3920",
+            "71.24"
+          ]
+        },
+        {
+          "split": "test",
+          "method": "C",
+          "passed": true,
+          "values": [
+            "117 / 299",
+            "39.13",
+            "0.4855",
+            "85.28"
+          ]
+        },
+        {
+          "split": "test",
+          "method": "C_plus",
+          "passed": true,
+          "values": [
+            "125 / 299",
+            "41.81",
+            "0.5064",
+            "85.28"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "main_test_results",
+      "passed": true,
+      "rows": [
+        {
+          "method": "A",
+          "passed": true,
+          "values": [
+            "12.04%",
+            "36",
+            "0.1511"
+          ]
+        },
+        {
+          "method": "B",
+          "passed": true,
+          "values": [
+            "29.77%",
+            "89",
+            "0.3920"
+          ]
+        },
+        {
+          "method": "C",
+          "passed": true,
+          "values": [
+            "39.13%",
+            "117",
+            "0.4855"
+          ]
+        },
+        {
+          "method": "C_plus",
+          "passed": true,
+          "values": [
+            "41.81%",
+            "125",
+            "0.5064"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "cover_summary",
+      "passed": true
+    },
+    {
+      "check": "paired_gains_and_call_cost",
+      "passed": true
+    },
+    {
+      "check": "paired_interval_in_notes",
+      "passed": true,
+      "em_95ci": [
+        1.0,
+        4.682274247491639
+      ],
+      "f1_95ci": [
+        0.006482554560944391,
+        0.037831933285263325
+      ]
+    },
+    {
+      "check": "cumulative_curve_endpoints",
+      "passed": true,
+      "rows": [
+        {
+          "split": "train",
+          "method": "A",
+          "passed": true
+        },
+        {
+          "split": "train",
+          "method": "B",
+          "passed": true
+        },
+        {
+          "split": "train",
+          "method": "C",
+          "passed": true
+        },
+        {
+          "split": "train",
+          "method": "C_plus",
+          "passed": true
+        },
+        {
+          "split": "dev",
+          "method": "A",
+          "passed": true
+        },
+        {
+          "split": "dev",
+          "method": "B",
+          "passed": true
+        },
+        {
+          "split": "dev",
+          "method": "C",
+          "passed": true
+        },
+        {
+          "split": "dev",
+          "method": "C_plus",
+          "passed": true
+        },
+        {
+          "split": "test",
+          "method": "A",
+          "passed": true
+        },
+        {
+          "split": "test",
+          "method": "B",
+          "passed": true
+        },
+        {
+          "split": "test",
+          "method": "C",
+          "passed": true
+        },
+        {
+          "split": "test",
+          "method": "C_plus",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "check": "input_copy_matches_sealed_data",
+      "passed": true,
+      "source": "F:\\人工智能\\课程作业交付_20261219\\数据\\四方法补测_20261222\\experiment.json",
+      "sha256": "618ac29c8d6dd97cd28d94566b36d7032cea339e9a22a1d8da165d1d821079f2"
+    },
+    {
+      "check": "standalone_script_contains_all_notes",
+      "passed": true
+    },
+    {
+      "check": "powerpoint_opened_all_slides",
+      "passed": true
+    },
+    {
+      "check": "powerpoint_text_bounds",
+      "passed": true,
+      "warning_count": 0
+    },
+    {
+      "check": "pdf_page_dimensions",
+      "passed": true
+    },
+    {
+      "check": "pdf_page_count",
+      "passed": true,
+      "pages": 20,
+      "reader": "PyMuPDF"
+    },
+    {
+      "check": "powerpoint_exported_previews",
+      "passed": true,
+      "count": 20
+    },
+    {
+      "check": "output_file_exists:豪萨语RAG实验汇报.pptx",
+      "passed": true
+    },
+    {
+      "check": "output_file_exists:豪萨语RAG实验汇报.pdf",
+      "passed": true
+    },
+    {
+      "check": "output_file_exists:汇报讲稿.md",
+      "passed": true
+    },
+    {
+      "check": "output_file_exists:README.md",
+      "passed": true
+    },
+    {
+      "check": "output_file_exists:预览/overview.png",
+      "passed": true
+    }
+  ],
+  "outputs": [
+    {
+      "path": "F:\\人工智能\\汇报PPT_20261222\\豪萨语RAG实验汇报.pptx",
+      "bytes": 505610,
+      "sha256": "523edebc935888ba6181c84b037e7566611c17a1a5c42b5f240e9b2954edd837"
+    },
+    {
+      "path": "F:\\人工智能\\汇报PPT_20261222\\豪萨语RAG实验汇报.pdf",
+      "bytes": 813781,
+      "sha256": "f48a5e0c1474b97321a5fed02e08b94cce0c054b9a555fbfabc66f18d4768925"
+    },
+    {
+      "path": "F:\\人工智能\\汇报PPT_20261222\\汇报讲稿.md",
+      "bytes": 11570,
+      "sha256": "13af61b6018f1f34a1735cfe8dc240b55128789ff6064edcbf24f5e9ecd6abcf"
+    },
+    {
+      "path": "F:\\人工智能\\汇报PPT_20261222\\README.md",
+      "bytes": 1890,
+      "sha256": "3f01d4a94857143ef9d4764af1dc724ce16fefaeaea8a75134fd31dde3cc5253"
+    },
+    {
+      "path": "F:\\人工智能\\汇报PPT_20261222\\预览\\overview.png",
+      "bytes": 219589,
+      "sha256": "80b8eb6c850ddf6c215f7236b0e6a7b72d90d93ab1e8dfee70d7fd0f250e9a61"
+    }
+  ]
+}

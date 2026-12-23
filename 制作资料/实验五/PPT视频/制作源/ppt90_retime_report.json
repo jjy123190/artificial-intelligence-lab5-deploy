@@ -1,0 +1,11 @@
+{
+  "source_file": "F:\\人工智能\\演示视频_20261222\\90秒版_清朗男声提速版\\01_豪萨语RAG_PPT汇报_男声提速版.mp4",
+  "file": "F:\\人工智能\\演示视频_20261222\\1.5倍语速版\\01_豪萨语RAG_PPT汇报_1.5倍语速.mp4",
+  "relative_speed": 1.5,
+  "source_duration": 90.0,
+  "duration": 60,
+  "voice_seconds": 45.43,
+  "sentences": 9,
+  "bytes": 2044213,
+  "encode_seconds": 11.91
+}

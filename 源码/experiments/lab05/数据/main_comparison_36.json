@@ -1,0 +1,3705 @@
+[
+  {
+    "English_answer": "Importation",
+    "abstain": false,
+    "arm": "A_native",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 60,
+    "generation_calls": 1,
+    "generation_wall_s": 20.087106200000562,
+    "gold_doc_id": "p_6d056295ca6208b0ae8c",
+    "gold_document_in_top3": null,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "b8fd3571563874b707f394d6f9489acc926b61fbc75858215b53fee43cb92dd4",
+    "key": "hau:dev:49",
+    "localization": {
+      "answer": "Shigo da kaya",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 1.3939442000009876,
+        "hit_output_limit": false,
+        "input_sha256": "3f93c321ff16d67ed4edac17c5415501f5e43052f201386ab89a63b0ffe1a1e1",
+        "input_tokens": 6,
+        "output_tokens": 4,
+        "reference_labels_used": false,
+        "score": -0.7360771298408508,
+        "source": "Shigo da kaya",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "Carriage of goods"
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 1.6759305999985372,
+        "hit_output_limit": false,
+        "input_sha256": "3fd1223d2f1ca86558f07f3621b76f8765dcfaa6df7d56bc9b7d96c40dd52769",
+        "input_tokens": 4,
+        "output_tokens": 4,
+        "reference_labels_used": false,
+        "score": -0.7903599739074707,
+        "source": "Importation",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Shigo da kaya"
+      },
+      "method": "preserve_original_Hausa",
+      "reasons": [
+        "English_backtranslation_changed_content"
+      ],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "Shigo da kaya",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "A_native",
+    "prompt_tokens": 191,
+    "provided_doc_ids": [],
+    "question": "Wace hanya ake amfani da ita wurin shigo da kaya qasashe wanda akan iya yin watannin kafin aya sukai wata qasar?",
+    "raw_Hausa_answer": "Shigo da kaya",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "98a6a1e04acc73279a91827d2a8ea6e7d534d47841013bf44d8dafe5a51661b7",
+    "reference_aliases": [
+      "sufurin jirgin ruwa"
+    ],
+    "selected_evidence_id": "NO_RETRIEVAL",
+    "selected_evidence_quote": "",
+    "selected_request_id": "b8fd3571563874b707f394d6f9489acc926b61fbc75858215b53fee43cb92dd4",
+    "evidence": [],
+    "question_translation": "What method is used to bring goods from countries that can do it for a month before moving to another country?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Shigo da kaya",
+      "answer_en": "Importation",
+      "question_translation": "What method is used to bring goods from countries that can do it for a month before moving to another country?"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "The method used to enter goods from countries that can wait a month before entering another country is not specified in the provided evidence.",
+    "abstain": false,
+    "arm": "B_monolingual",
+    "cohort": "new_Dev12",
+    "contract_valid": false,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 103,
+    "generation_calls": 1,
+    "generation_wall_s": 22.52163010000004,
+    "gold_doc_id": "p_6d056295ca6208b0ae8c",
+    "gold_document_in_top3": false,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "9d78cda082966088eb9c581ef0db6f2127cc8713a410ca3e02231121e3d14312",
+    "key": "hau:dev:49",
+    "localization": {
+      "answer": "Ba a bayyana hanyar da ake amfani da ita wurin shigo da kaya qasashe wanda akan iya yin watannin kafin aya sukai wata qasar.",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 1.3939442000009876,
+        "hit_output_limit": false,
+        "input_sha256": "94260d1c3bcf32c19fb05c6ed8eb8cbc23ebc6f545b2a36c8e62105851a960af",
+        "input_tokens": 43,
+        "output_tokens": 27,
+        "reference_labels_used": false,
+        "score": -0.4882810115814209,
+        "source": "Hanyar da aka yi amfani da ita wajen shigo da kaya daga kasashe da za su iya jira wata guda kafin su shiga wata ba a ƙayyade a cikin tabbacin da aka bayar ba.",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "The method used to import goods from countries that could wait a month before entering the moon was not specified in the warranty."
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 1.6759305999985372,
+        "hit_output_limit": false,
+        "input_sha256": "3baca8e8215077abcda6a4a45d1b76ef4040d082518b948a5baee288bf7a5464",
+        "input_tokens": 28,
+        "output_tokens": 41,
+        "reference_labels_used": false,
+        "score": -0.42063069343566895,
+        "source": "The method used to enter goods from countries that can wait a month before entering another country is not specified in the provided evidence.",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Hanyar da aka yi amfani da ita wajen shigo da kaya daga kasashe da za su iya jira wata guda kafin su shiga wata ba a ƙayyade a cikin tabbacin da aka bayar ba."
+      },
+      "method": "preserve_original_Hausa",
+      "reasons": [
+        "English_backtranslation_changed_content"
+      ],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "Ba a bayyana hanyar da ake amfani da ita wurin shigo da kaya qasashe wanda akan iya yin watannin kafin aya sukai wata qasar.",
+    "localized_contract_valid": false,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "B_monolingual",
+    "prompt_tokens": 401,
+    "provided_doc_ids": [
+      "p_657d21cc96a7c21eb781",
+      "p_864f0b638395cbfa71ce",
+      "p_acbdfc6c606ae295d542"
+    ],
+    "question": "Wace hanya ake amfani da ita wurin shigo da kaya qasashe wanda akan iya yin watannin kafin aya sukai wata qasar?",
+    "raw_Hausa_answer": "Ba a bayyana hanyar da ake amfani da ita wurin shigo da kaya qasashe wanda akan iya yin watannin kafin aya sukai wata qasar.",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "b340e944f9fd7d184d5bffae43d2a2233391ef194049021afca0e50fc5c94781",
+    "reference_aliases": [
+      "sufurin jirgin ruwa"
+    ],
+    "selected_evidence_id": "ABSTAIN",
+    "selected_evidence_quote": "",
+    "selected_request_id": "9d78cda082966088eb9c581ef0db6f2127cc8713a410ca3e02231121e3d14312",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_657d21cc96a7c21eb781",
+        "original_chars": 92,
+        "provided_chars": 92,
+        "text": "Wannan jerin jihohi ne na juyin mulki da kuma yunkurin juyin mulki, a cikin tsari na zamani.",
+        "title": "Jerin juyin mulki da yunkurin juyin mulki ta kowace ƙasa",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_864f0b638395cbfa71ce",
+        "original_chars": 106,
+        "provided_chars": 106,
+        "text": "Aikin motsa jiki wani aiki ne na jiki da ke inganta ko kuma kiyaye lafiyar jiki da lafiyar jiki gaba ɗaya.",
+        "title": "Aikin motsa jiki",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_acbdfc6c606ae295d542",
+        "original_chars": 100,
+        "provided_chars": 100,
+        "text": "Wannan jerin tsibiran Faransa ne, ciki har da tsibirin Faransa da tsibirin Faransa na kasashen waje.",
+        "title": "Jerin tsibirin Faransa",
+        "truncated": false
+      }
+    ],
+    "question_translation": "",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Ba a bayyana hanyar da ake amfani da ita wurin shigo da kaya qasashe wanda akan iya yin watannin kafin aya sukai wata qasar.",
+      "answer_en": "The method used to enter goods from countries that can wait a month before entering another country is not specified in the provided evidence.",
+      "evidence_id": "ABSTAIN"
+    },
+    "effective_raw_contract_valid": false,
+    "effective_localized_contract_valid": false,
+    "contract_reasons": [
+      "citation_not_provided"
+    ],
+    "localized_contract_reasons": [
+      "citation_not_provided"
+    ]
+  },
+  {
+    "English_answer": "",
+    "abstain": true,
+    "arm": "G_R5_checked",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 1,
+    "decision": "abstain_no_checked_candidate",
+    "generated_tokens": 84,
+    "generation_calls": 2,
+    "generation_wall_s": 33.75608009999996,
+    "gold_doc_id": "p_6d056295ca6208b0ae8c",
+    "gold_document_in_top3": false,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "ad0dc08e8c725446a992b0dd2b80d2cf5b3f3ebb2bc8b922fec7d1fe445b93c8",
+    "key": "hau:dev:49",
+    "localization": {
+      "answer": "",
+      "changed": false,
+      "method": "abstention_or_empty",
+      "reasons": [],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "v16_repaired_verifier",
+    "original_arm": "E_R5_MT",
+    "prompt_tokens": 1026,
+    "provided_doc_ids": [
+      "p_a96e0cecc194792608ba",
+      "p_8850d92d11b349c0c554",
+      "p_30396102986f826871ba"
+    ],
+    "question": "Wace hanya ake amfani da ita wurin shigo da kaya qasashe wanda akan iya yin watannin kafin aya sukai wata qasar?",
+    "raw_Hausa_answer": "",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "76bce72083907adaced2a3868364544d6e998586a6fcdac2f08ca0e8616c1285",
+    "reference_aliases": [
+      "sufurin jirgin ruwa"
+    ],
+    "selected_evidence_id": "ABSTAIN",
+    "selected_evidence_quote": "",
+    "selected_request_id": null,
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_a96e0cecc194792608ba",
+        "original_chars": 239,
+        "provided_chars": 239,
+        "text": "Many passenger trains (usually medium and long-distance) have toilet facilities, often at the ends of carriages. Toilets suitable for wheelchair users are larger, and hence trains with such facilities may not have toilets in each carriage.",
+        "title": "Passenger train toilet",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_8850d92d11b349c0c554",
+        "original_chars": 249,
+        "provided_chars": 249,
+        "text": "The proposal creates a minimum retirement age. At the end of the transition period, there is no longer the possibility of retirement for contribution time. The minimum retirement age will be 62 for women and 65 for men for both private and servants.",
+        "title": "Pension reform in Brazil",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_30396102986f826871ba",
+        "original_chars": 260,
+        "provided_chars": 260,
+        "text": "An hour (symbol: h; also abbreviated hr) is a unit of time conventionally reckoned as 1⁄24 of a day and scientifically reckoned between 3,599 and 3,601 seconds, depending on the speed of Earth's rotation. There are 60 minutes in an hour, and 24 hours in a day.",
+        "title": "Hour",
+        "truncated": false
+      }
+    ],
+    "question_translation": "What method of importing goods was used that could be made months before arrival?",
+    "canonical_response": {
+      "abstain": true,
+      "answer": "",
+      "answer_en": "",
+      "evidence_id": "ABSTAIN"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "Shaka kaSenzangakhona",
+    "abstain": false,
+    "arm": "A_native",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 66,
+    "generation_calls": 1,
+    "generation_wall_s": 20.45035680000001,
+    "gold_doc_id": "p_bc66dba25c18fdd7e7c8",
+    "gold_document_in_top3": null,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "646790355db6480f6281db4cc8f6562b3780faa99e8880a01e0535c50f8229d3",
+    "key": "hau:dev:98",
+    "localization": {
+      "answer": "Shaka kaSenzangakhona",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7012463999999454,
+        "hit_output_limit": false,
+        "input_sha256": "ea21898255243c5e707ff175d37837984bfa0fa9cdb2e3ea0881ea0f64ce9c64",
+        "input_tokens": 9,
+        "output_tokens": 5,
+        "reference_labels_used": false,
+        "score": -1.3392143249511719,
+        "source": "Shaka kaSenzangakhona",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "I have doubts."
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7905778999993345,
+        "hit_output_limit": false,
+        "input_sha256": "ea21898255243c5e707ff175d37837984bfa0fa9cdb2e3ea0881ea0f64ce9c64",
+        "input_tokens": 9,
+        "output_tokens": 7,
+        "reference_labels_used": false,
+        "score": -0.16376124322414398,
+        "source": "Shaka kaSenzangakhona",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Shaka kaSenzangakhona"
+      },
+      "method": "preserve_original_Hausa",
+      "reasons": [
+        "English_backtranslation_changed_content"
+      ],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "Shaka kaSenzangakhona",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 1,
+      "signed_numeric_em": 1,
+      "token_f1": 1
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "A_native",
+    "prompt_tokens": 179,
+    "provided_doc_ids": [],
+    "question": "Wanene ya kafa masarautar Zulu daga 1816 zuwa 1828?",
+    "raw_Hausa_answer": "Shaka kaSenzangakhona",
+    "raw_metrics": {
+      "em": 1,
+      "signed_numeric_em": 1,
+      "token_f1": 1
+    },
+    "record_id": "8f387d9f19c9a67ac5d6339535bd962507660215063356739026725d762ef743",
+    "reference_aliases": [
+      "Shaka kaSenzangakhona"
+    ],
+    "selected_evidence_id": "NO_RETRIEVAL",
+    "selected_evidence_quote": "",
+    "selected_request_id": "646790355db6480f6281db4cc8f6562b3780faa99e8880a01e0535c50f8229d3",
+    "evidence": [],
+    "question_translation": "Who founded the Zulu system from 1816 to 1828?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Shaka kaSenzangakhona",
+      "answer_en": "Shaka kaSenzangakhona",
+      "question_translation": "Who founded the Zulu system from 1816 to 1828?"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "Shaka Zulu",
+    "abstain": false,
+    "arm": "B_monolingual",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 45,
+    "generation_calls": 1,
+    "generation_wall_s": 20.87736500000028,
+    "gold_doc_id": "p_bc66dba25c18fdd7e7c8",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "eb371605db47e032e8de13feb7028e712483771fbf2d3ecc2126a9581474d35d",
+    "key": "hau:dev:98",
+    "localization": {
+      "answer": "Shaka Zulu",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 1.207124799999292,
+        "hit_output_limit": false,
+        "input_sha256": "3315bfbdf99561a74718509773c6a34e51611692311195ab5092ddfe8f001bfa",
+        "input_tokens": 5,
+        "output_tokens": 6,
+        "reference_labels_used": false,
+        "score": -0.503095269203186,
+        "source": "Shaka Zulu",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "Doubts about the Zulu"
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 1.3695375000024796,
+        "hit_output_limit": false,
+        "input_sha256": "3315bfbdf99561a74718509773c6a34e51611692311195ab5092ddfe8f001bfa",
+        "input_tokens": 5,
+        "output_tokens": 3,
+        "reference_labels_used": false,
+        "score": -0.3237646222114563,
+        "source": "Shaka Zulu",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Shaka Zulu"
+      },
+      "method": "preserve_original_Hausa",
+      "reasons": [
+        "English_backtranslation_changed_content"
+      ],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "Shaka Zulu",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.5
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "B_monolingual",
+    "prompt_tokens": 640,
+    "provided_doc_ids": [
+      "p_bc66dba25c18fdd7e7c8",
+      "p_f1ec8afe2a9de340c3e2",
+      "p_3590a1ba071f08a8ed4e"
+    ],
+    "question": "Wanene ya kafa masarautar Zulu daga 1816 zuwa 1828?",
+    "raw_Hausa_answer": "Shaka Zulu",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.5
+    },
+    "record_id": "3513ece3fc3dc2c26952655e7c4ad4bd336f68aa9e011d37a0b5a9eec95a002f",
+    "reference_aliases": [
+      "Shaka kaSenzangakhona"
+    ],
+    "selected_evidence_id": "E1.1",
+    "selected_evidence_quote": "Shaka kaSenzangakhona ( 22 Satumba 1828), wanda aka fi sani da Shaka Zulu () da Sigidi kaSenzangakhona, shi ne wanda ya kafa Masarautar Zulu daga 1816 zuwa 1828. Ya kasance daya daga cikin sarakunan Zulu mafi rinjaye, wanda ke da alhakin sake tsara sojoji zuwa karfi mai ban mamaki ta hanyar jerin gyare-gyare masu yawa da tasiri.",
+    "selected_request_id": "eb371605db47e032e8de13feb7028e712483771fbf2d3ecc2126a9581474d35d",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_bc66dba25c18fdd7e7c8",
+        "original_chars": 684,
+        "provided_chars": 684,
+        "text": "Shaka kaSenzangakhona ( 22 Satumba 1828), wanda aka fi sani da Shaka Zulu () da Sigidi kaSenzangakhona, shi ne wanda ya kafa Masarautar Zulu daga 1816 zuwa 1828. Ya kasance daya daga cikin sarakunan Zulu mafi rinjaye, wanda ke da alhakin sake tsara sojoji zuwa karfi mai ban mamaki ta hanyar jerin gyare-gyare masu yawa da tasiri. An haifi Shaka a watan wata na \"uNtulikazi\" (Yuli) a shekara ta 1787 kusa da Melmoth na yanzu, KwaZulu-Natal Province, dan shugaban Zulu Senzangakhona. An ƙi shi a matsayin ɗansa mara aure, Shaka ya yi zaman yaro a cikin mazaunin mahaifiyarsa, inda aka fara shi a cikin \"ibutho lempi\" (rundunar yaki), yana aiki a matsayin mayaƙi a ƙarƙashin Dingiswayo.",
+        "title": "Shaka",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_f1ec8afe2a9de340c3e2",
+        "original_chars": 52,
+        "provided_chars": 52,
+        "text": "Ɗansa Tashfin ibn Ali ya gaji Ali a shekara ta 1143.",
+        "title": "Ali ibn Yusuf",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_3590a1ba071f08a8ed4e",
+        "original_chars": 263,
+        "provided_chars": 263,
+        "text": "Dokar da ta ce ba za a yi hakan ba. 8, wanda aka amince da shi wanda ya kasance mafi yawa a cikin yarjejeniyar amma ba da daɗewa ba bayan haka ga abin da ya zama kamar rikici, Janar Gowon ya sanar da ƙirƙirar jihohi 12 a ranar 27 ga Mayu, 1967, karya Jihar Gabas.",
+        "title": "1967 a Nijeriya",
+        "truncated": false
+      }
+    ],
+    "question_translation": "",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Shaka Zulu",
+      "answer_en": "Shaka Zulu",
+      "evidence_id": "E1.1"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "Shaka",
+    "abstain": false,
+    "arm": "G_R5_checked",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "retain_checked_initial",
+    "generated_tokens": 43,
+    "generation_calls": 1,
+    "generation_wall_s": 17.820842599998286,
+    "gold_doc_id": "p_bc66dba25c18fdd7e7c8",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "61de28e5f05dd3366f6dbd72cc84bba4bbf6eaaae92c817b412db103753614cd",
+    "key": "hau:dev:98",
+    "localization": {
+      "answer": "Shaka",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7012463999999454,
+        "hit_output_limit": false,
+        "input_sha256": "572e4bedbd26f186abcd570b7520a9fec98f34dfc396da9b39bd5c27145873f4",
+        "input_tokens": 4,
+        "output_tokens": 3,
+        "reference_labels_used": false,
+        "score": -0.5270452499389648,
+        "source": "Shaka",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "Doubts"
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7905778999993345,
+        "hit_output_limit": false,
+        "input_sha256": "572e4bedbd26f186abcd570b7520a9fec98f34dfc396da9b39bd5c27145873f4",
+        "input_tokens": 4,
+        "output_tokens": 2,
+        "reference_labels_used": false,
+        "score": -0.3815426826477051,
+        "source": "Shaka",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Shaka"
+      },
+      "method": "preserve_original_Hausa",
+      "reasons": [
+        "English_backtranslation_changed_content"
+      ],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "Shaka",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.6666666666666666
+    },
+    "origin": "v16_repaired_verifier",
+    "original_arm": "E_R5_MT",
+    "prompt_tokens": 866,
+    "provided_doc_ids": [
+      "p_bc66dba25c18fdd7e7c8",
+      "p_6e1aaa0e651cdb310df1",
+      "p_464ecd8bd730f0b70516"
+    ],
+    "question": "Wanene ya kafa masarautar Zulu daga 1816 zuwa 1828?",
+    "raw_Hausa_answer": "Shaka",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.6666666666666666
+    },
+    "record_id": "31fdd32e249bf4c69d08944c7f2d1593910cec8e5501dd148fdb4d34180084f2",
+    "reference_aliases": [
+      "Shaka kaSenzangakhona"
+    ],
+    "selected_evidence_id": "E1.1",
+    "selected_evidence_quote": "Shaka kaSenzangakhona ( – 22 September 1828), also known as Shaka Zulu () and Sigidi kaSenzangakhona, was the founder of the Zulu Kingdom from 1816 to 1828. He was one of the most influential monarchs of the Zulu, responsible for re-organizing the military into a formidable force via a series of wide-reaching and influential reforms.",
+    "selected_request_id": "61de28e5f05dd3366f6dbd72cc84bba4bbf6eaaae92c817b412db103753614cd",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_bc66dba25c18fdd7e7c8",
+        "original_chars": 692,
+        "provided_chars": 692,
+        "text": "Shaka kaSenzangakhona ( – 22 September 1828), also known as Shaka Zulu () and Sigidi kaSenzangakhona, was the founder of the Zulu Kingdom from 1816 to 1828. He was one of the most influential monarchs of the Zulu, responsible for re-organizing the military into a formidable force via a series of wide-reaching and influential reforms. Shaka was born in the lunar month of \"uNtulikazi\" (July) in the year of 1787 near present-day Melmoth, KwaZulu-Natal Province, the son of the Zulu chief Senzangakhona. Spurned as an illegitimate son, Shaka spent his childhood in his mother's settlements, where he was initiated into an \"ibutho lempi\" (fighting unit), serving as a warrior under Dingiswayo.",
+        "title": "Shaka",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_6e1aaa0e651cdb310df1",
+        "original_chars": 712,
+        "provided_chars": 712,
+        "text": "Google was founded on September 4, 1998, by Larry Page and Sergey Brin while they were PhD students at Stanford University in California. Together they own about 14% of its publicly listed shares and control 56% of the stockholder voting power through super-voting stock. The company went public via an initial public offering (IPO) in 2004. In 2015, Google was reorganized as a wholly owned subsidiary of Alphabet Inc. Google is Alphabet's largest subsidiary and is a holding company for Alphabet's Internet properties and interests. Sundar Pichai was appointed CEO of Google on October 24, 2015, replacing Larry Page, who became the CEO of Alphabet. On December 3, 2019, Pichai also became the CEO of Alphabet.",
+        "title": "Google",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_464ecd8bd730f0b70516",
+        "original_chars": 792,
+        "provided_chars": 792,
+        "text": "The competition was founded as the FA Carling Premiership on 20 February 1992 following the decision of clubs in the Football League First Division to break away from the Football League, founded in 1888, and take advantage of a lucrative television rights sale to Sky. From 2019 to 2020, the league's accumulated television rights deals were worth around £3.1 billion a year, with Sky and BT Group securing the domestic rights to broadcast 128 and 32 games respectively. The Premier League is a corporation where chief executive Richard Masters is responsible for its management, whilst the member clubs act as shareholders. Clubs were apportioned central payment revenues of £2.4 billion in 2016–17, with a further £343 million in solidarity payments to English Football League (EFL) clubs.",
+        "title": "Premier League",
+        "truncated": false
+      }
+    ],
+    "question_translation": "Who established the Zulu kingdom from 1816 to 1828?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Shaka",
+      "answer_en": "Shaka",
+      "evidence_id": "E1.1"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "Oil and natural gas",
+    "abstain": false,
+    "arm": "A_native",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 64,
+    "generation_calls": 1,
+    "generation_wall_s": 13.56663209999897,
+    "gold_doc_id": "p_38655b5588e971f1c225",
+    "gold_document_in_top3": null,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "79560fd781341e7252b25c39f62f0f5330e4d187f87960f832f9890a88f47338",
+    "key": "hau:dev:125",
+    "localization": {
+      "answer": "Mai mai daɗin ruwa da mai daɗin mai daɗin gari",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 1.3939442000009876,
+        "hit_output_limit": false,
+        "input_sha256": "61b4757107beabba1657f4d6cacb64c38b9e4142aca73f5e2c66eebaa0f153ea",
+        "input_tokens": 7,
+        "output_tokens": 3,
+        "reference_labels_used": false,
+        "score": -0.1598976105451584,
+        "source": "Man fetur da gas",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "Oil and gas"
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 1.6759305999985372,
+        "hit_output_limit": false,
+        "input_sha256": "855a2630cdf340bef10bd0f26f3ec2f5f357096e8e2a6dc5a6c84f7678337f80",
+        "input_tokens": 6,
+        "output_tokens": 5,
+        "reference_labels_used": false,
+        "score": -0.5735974907875061,
+        "source": "Oil and natural gas",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Man fetur da gas"
+      },
+      "method": "preserve_original_Hausa",
+      "reasons": [
+        "English_backtranslation_changed_content"
+      ],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "Mai mai daɗin ruwa da mai daɗin mai daɗin gari",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.14285714285714285
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "A_native",
+    "prompt_tokens": 169,
+    "provided_doc_ids": [],
+    "question": "Menene ginshikin tushen samun arzikin Qatar?",
+    "raw_Hausa_answer": "Mai mai daɗin ruwa da mai daɗin mai daɗin gari",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.14285714285714285
+    },
+    "record_id": "fd3eef9efdd74e1676fa3092829325d525ae9678fae9ddbfb7b2c5f909e5d583",
+    "reference_aliases": [
+      "man fetur da gas"
+    ],
+    "selected_evidence_id": "NO_RETRIEVAL",
+    "selected_evidence_quote": "",
+    "selected_request_id": "79560fd781341e7252b25c39f62f0f5330e4d187f87960f832f9890a88f47338",
+    "evidence": [],
+    "question_translation": "What is the foundation of Qatar's wealth?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Mai mai daɗin ruwa da mai daɗin mai daɗin gari",
+      "answer_en": "Oil and natural gas",
+      "question_translation": "What is the foundation of Qatar's wealth?"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "The source of Qatar's income is oil and gas.",
+    "abstain": false,
+    "arm": "B_monolingual",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 69,
+    "generation_calls": 1,
+    "generation_wall_s": 16.69269329999952,
+    "gold_doc_id": "p_38655b5588e971f1c225",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "eae454faaf2e552a1f3aa5eddeeef18022bb84c2fdf3c6d4efb9a965f1d91786",
+    "key": "hau:dev:125",
+    "localization": {
+      "answer": "Mai iskar gas sune ginshiƙan tattalin arzikin Qatar",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7012463999999454,
+        "hit_output_limit": false,
+        "input_sha256": "499066d4d43d65b5c3734cc807d369ae4c1bc9635ecaf5ad1b8b0ddabd509a53",
+        "input_tokens": 15,
+        "output_tokens": 12,
+        "reference_labels_used": false,
+        "score": -0.21985509991645813,
+        "source": "Tushen kudaden shiga na Qatar shine mai da gas.",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "Qatar's main source of income is oil and gas."
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7905778999993345,
+        "hit_output_limit": false,
+        "input_sha256": "6f63b478a4af3d4a68221f89269e8ccda12d20d2880863676f1e6f8d9d949c9a",
+        "input_tokens": 14,
+        "output_tokens": 13,
+        "reference_labels_used": false,
+        "score": -0.4517863690853119,
+        "source": "The source of Qatar's income is oil and gas.",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Tushen kudaden shiga na Qatar shine mai da gas."
+      },
+      "method": "preserve_original_Hausa",
+      "reasons": [
+        "English_backtranslation_changed_content"
+      ],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "Mai iskar gas sune ginshiƙan tattalin arzikin Qatar",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.16666666666666666
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "B_monolingual",
+    "prompt_tokens": 784,
+    "provided_doc_ids": [
+      "p_38655b5588e971f1c225",
+      "p_77b24feae74a3a5dcfb0",
+      "p_2ea3db48b8d416aca36b"
+    ],
+    "question": "Menene ginshikin tushen samun arzikin Qatar?",
+    "raw_Hausa_answer": "Mai iskar gas sune ginshiƙan tattalin arzikin Qatar",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.16666666666666666
+    },
+    "record_id": "6dec1abd981bacc18dfbb3255ac74df2a70dab66bff480eba6b553f2acb46b78",
+    "reference_aliases": [
+      "man fetur da gas"
+    ],
+    "selected_evidence_id": "E1.1",
+    "selected_evidence_quote": "Man fetur da iskar gas sune ginshiƙan tattalin arzikin Qatar kuma suna da sama da 70% na jimlar kudaden shiga na gwamnati, sama da 60% na GDP, da kusan 85% na kudaden shiga na fitarwa. Qatar tana da ajiyar gas na uku mafi girma a duniya kuma ita ce mai fitar da gas na biyu mafi girma a duniya.",
+    "selected_request_id": "eae454faaf2e552a1f3aa5eddeeef18022bb84c2fdf3c6d4efb9a965f1d91786",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_38655b5588e971f1c225",
+        "original_chars": 294,
+        "provided_chars": 294,
+        "text": "Man fetur da iskar gas sune ginshiƙan tattalin arzikin Qatar kuma suna da sama da 70% na jimlar kudaden shiga na gwamnati, sama da 60% na GDP, da kusan 85% na kudaden shiga na fitarwa. Qatar tana da ajiyar gas na uku mafi girma a duniya kuma ita ce mai fitar da gas na biyu mafi girma a duniya.",
+        "title": "Tattalin Arziki na Qatar",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_77b24feae74a3a5dcfb0",
+        "original_chars": 1020,
+        "provided_chars": 1020,
+        "text": "A cikin shekarun 1950 da 1960, karuwar kudaden shiga na man fetur ya kawo wadata, gudun hijira mai sauri, ci gaban zamantakewa mai mahimmanci, da kuma farkon tarihin zamani na kasar. Bayan Birtaniya ta sanar da manufar kawo karshen alaƙar da ke tsakaninta da Sheikdoms na Gulf na Fasiya a shekarar 1968, Qatar ta shiga cikin sauran jihohi takwas da ke ƙarƙashin kariya ta Birtaniya a cikin shirin kafa tarayyar daular Larabawa. A tsakiyar shekara ta 1971, sa'ad da ranar da yarjejeniyar da Birtaniya ta yi ta ƙare ta kusa, ƙasashen tara ba su riga sun amince da sharuɗɗan ƙungiyar ba. Saboda haka, Qatar ta ayyana 'yancinta a ranar 3 ga Satumba, 1971. A watan Yunin 1995, mataimakin emir Hamad bin Khalifa ya zama sabon emir bayan mahaifinsa Khalifa bin Hamad a cikin juyin mulki mara jini. Emir ya ba da izini ga 'yan jarida masu sassaucin ra'ayi da zaɓen gari a matsayin farkon zaɓen majalisa. An amince da sabon kundin tsarin mulki ta hanyar raba gardama a watan Afrilu na 2003 kuma ya fara aiki a watan Yuni na 2005.",
+        "title": "Tarihin Qatar",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_2ea3db48b8d416aca36b",
+        "original_chars": 121,
+        "provided_chars": 121,
+        "text": "An kirkiro Kada City don inganta ci gaban kwallon kafa a cikin jihar Kaduna. Sun yi bikin bude su a watan Fabrairun 2018.",
+        "title": "Kada City FC",
+        "truncated": false
+      }
+    ],
+    "question_translation": "",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Mai iskar gas sune ginshiƙan tattalin arzikin Qatar",
+      "answer_en": "The source of Qatar's income is oil and gas.",
+      "evidence_id": "E1.1"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "Petroleum and natural gas",
+    "abstain": false,
+    "arm": "G_R5_checked",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "retain_checked_initial",
+    "generated_tokens": 59,
+    "generation_calls": 1,
+    "generation_wall_s": 12.897458100000222,
+    "gold_doc_id": "p_38655b5588e971f1c225",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "a89c5975c095edfbae01e47284b35a5572fd3828920a27908f50ea262dbaea11",
+    "key": "hau:dev:125",
+    "localization": {
+      "answer": "Mai mai da gaske da shirye-shiryen mai gasai",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 1.3939442000009876,
+        "hit_output_limit": false,
+        "input_sha256": "f6c57f6f8c8ae177eb6719b8a5f0ae0d73a236b6a6df19a33350b0b7dfc8b24a",
+        "input_tokens": 9,
+        "output_tokens": 3,
+        "reference_labels_used": false,
+        "score": -0.1489671766757965,
+        "source": "Man fetur da iskar gas",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "Oil and gas"
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 1.6759305999985372,
+        "hit_output_limit": false,
+        "input_sha256": "610028bffaf2c424604082e7e2e2e2ab28453a7cd555c7092b62fb367118a8b0",
+        "input_tokens": 7,
+        "output_tokens": 7,
+        "reference_labels_used": false,
+        "score": -0.3810456693172455,
+        "source": "Petroleum and natural gas",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Man fetur da iskar gas"
+      },
+      "method": "preserve_original_Hausa",
+      "reasons": [
+        "English_backtranslation_changed_content"
+      ],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "Mai mai da gaske da shirye-shiryen mai gasai",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.15384615384615385
+    },
+    "origin": "v16_repaired_verifier",
+    "original_arm": "E_R5_MT",
+    "prompt_tokens": 668,
+    "provided_doc_ids": [
+      "p_38655b5588e971f1c225",
+      "p_77b24feae74a3a5dcfb0",
+      "p_7036fd94282db389fde8"
+    ],
+    "question": "Menene ginshikin tushen samun arzikin Qatar?",
+    "raw_Hausa_answer": "Mai mai da gaske da shirye-shiryen mai gasai",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.15384615384615385
+    },
+    "record_id": "4055d1bb588dd2bb8b0b8a7bc23d6cfbc5c923d377061ae97347eb6b607468e4",
+    "reference_aliases": [
+      "man fetur da gas"
+    ],
+    "selected_evidence_id": "E1.1",
+    "selected_evidence_quote": "Petroleum and natural gas are the cornerstones of Qatar's economy and account for more than 70% of total government revenue, more than 60% of gross domestic product, and roughly 85% of export earnings. Qatar has the world's third largest proven natural gas reserve and is the second-largest exporter of natural gas.",
+    "selected_request_id": "a89c5975c095edfbae01e47284b35a5572fd3828920a27908f50ea262dbaea11",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_38655b5588e971f1c225",
+        "original_chars": 315,
+        "provided_chars": 315,
+        "text": "Petroleum and natural gas are the cornerstones of Qatar's economy and account for more than 70% of total government revenue, more than 60% of gross domestic product, and roughly 85% of export earnings. Qatar has the world's third largest proven natural gas reserve and is the second-largest exporter of natural gas.",
+        "title": "Economy of Qatar",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_77b24feae74a3a5dcfb0",
+        "original_chars": 923,
+        "provided_chars": 923,
+        "text": "During the 1950s and 1960s, increasing oil revenues brought prosperity, rapid immigration, substantial social progress, and the beginnings of the country's modern history. After Britain announced a policy of ending the treaty relationships with the Persian Gulf sheikdoms in 1968, Qatar joined the other eight states then under British protection in a plan to form a federation of Arab emirates. By mid-1971, as the termination date of the British treaty relationship approached, the nine still had not agreed on terms of union. Accordingly, Qatar declared its independence on September 3, 1971. In June 1995, deputy emir Hamad bin Khalifa became the new emir after his father Khalifa bin Hamad in a bloodless coup. The emir permitted more liberal press and municipal elections as a precursor to parliamentary elections. A new constitution was approved via public referendum in April 2003 and came into effect in June 2005.",
+        "title": "History of Qatar",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_7036fd94282db389fde8",
+        "original_chars": 371,
+        "provided_chars": 371,
+        "text": "Qatar also became only the second country (not including Uruguay and Italy, hosts of the first two World Cups) to be awarded a FIFA World Cup despite having never qualified for a previous edition: Japan was awarded co-hosting rights of the 2002 World Cup in 1996 without ever having qualified for the finals, although they subsequently did qualify for the 1998 World Cup.",
+        "title": "2022 FIFA World Cup",
+        "truncated": false
+      }
+    ],
+    "question_translation": "What is the main source of Qatar's wealth?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Mai mai da gaske da shirye-shiryen mai gasai",
+      "answer_en": "Petroleum and natural gas",
+      "evidence_id": "E1.1"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "Yellow card",
+    "abstain": false,
+    "arm": "A_native",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 79,
+    "generation_calls": 1,
+    "generation_wall_s": 13.55656960000124,
+    "gold_doc_id": "p_0d06ee3de1f84285021f",
+    "gold_document_in_top3": null,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "f9abc2bb999660c2177db53fe0fb1fd3d24fadd05b091dde2de8f483948ba02d",
+    "key": "hau:dev:9",
+    "localization": {
+      "answer": "Katin rawaya",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 1.207124799999292,
+        "hit_output_limit": false,
+        "input_sha256": "a928e6ac85cea4707eef1e623fa24ba49bc6fd89487cdf8a8966eed432ec40d1",
+        "input_tokens": 6,
+        "output_tokens": 2,
+        "reference_labels_used": false,
+        "score": -0.3713967800140381,
+        "source": "Katin rawaya",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "Yellow card"
+      },
+      "changed": true,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 1.3695375000024796,
+        "hit_output_limit": false,
+        "input_sha256": "372073631817508e51e30bee3c411b5d01350990329105b4316676d5c22e9561",
+        "input_tokens": 4,
+        "output_tokens": 4,
+        "reference_labels_used": false,
+        "score": -0.5273847579956055,
+        "source": "Yellow card",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Katin rawaya"
+      },
+      "method": "fixed_NLLB_roundtrip_guard",
+      "reasons": [],
+      "translation_accepted": true
+    },
+    "localized_Hausa_answer": "Katin rawaya",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "A_native",
+    "prompt_tokens": 190,
+    "provided_doc_ids": [],
+    "question": "Wane launi na katin ke buƙatar ɗan wasan ƙwallon ƙafa ya daina wasa kuma ya bar filin nan da nan?",
+    "raw_Hausa_answer": "Katin da ya yi launi yana nufin katin da aka yi da launin guda uku (yellow card).",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "af8353523890f36fc622e14491bb128e508279f0abcec5c0a54eafde5f54bd71",
+    "reference_aliases": [
+      "jan kati"
+    ],
+    "selected_evidence_id": "NO_RETRIEVAL",
+    "selected_evidence_quote": "",
+    "selected_request_id": "f9abc2bb999660c2177db53fe0fb1fd3d24fadd05b091dde2de8f483948ba02d",
+    "evidence": [],
+    "question_translation": "What color is the card that a football player needs to stop playing and leave the field immediately?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Katin da ya yi launi yana nufin katin da aka yi da launin guda uku (yellow card).",
+      "answer_en": "Yellow card",
+      "question_translation": "What color is the card that a football player needs to stop playing and leave the field immediately?"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "No",
+    "abstain": false,
+    "arm": "B_monolingual",
+    "cohort": "new_Dev12",
+    "contract_valid": false,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 42,
+    "generation_calls": 1,
+    "generation_wall_s": 17.141189900001336,
+    "gold_doc_id": "p_0d06ee3de1f84285021f",
+    "gold_document_in_top3": false,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "828c3e4f4f82cc8aeae156c650ed386c87ca43e993147a9f4af73869d691e948",
+    "key": "hau:dev:9",
+    "localization": {
+      "answer": "A'a",
+      "changed": false,
+      "method": "fixed_boolean_form",
+      "reasons": [],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "A'a",
+    "localized_contract_valid": false,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "B_monolingual",
+    "prompt_tokens": 376,
+    "provided_doc_ids": [
+      "p_657d21cc96a7c21eb781",
+      "p_ec1a31867cd0af4846b9",
+      "p_f1ec8afe2a9de340c3e2"
+    ],
+    "question": "Wane launi na katin ke buƙatar ɗan wasan ƙwallon ƙafa ya daina wasa kuma ya bar filin nan da nan?",
+    "raw_Hausa_answer": "A'a",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "c189afd0591be15ba41df80b04aa5009804fa44312e7f683e98c1b40859192d5",
+    "reference_aliases": [
+      "jan kati"
+    ],
+    "selected_evidence_id": "ABSTAIN",
+    "selected_evidence_quote": "",
+    "selected_request_id": "828c3e4f4f82cc8aeae156c650ed386c87ca43e993147a9f4af73869d691e948",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_657d21cc96a7c21eb781",
+        "original_chars": 92,
+        "provided_chars": 92,
+        "text": "Wannan jerin jihohi ne na juyin mulki da kuma yunkurin juyin mulki, a cikin tsari na zamani.",
+        "title": "Jerin juyin mulki da yunkurin juyin mulki ta kowace ƙasa",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_ec1a31867cd0af4846b9",
+        "original_chars": 112,
+        "provided_chars": 112,
+        "text": "Sheikh Muhammad Nura Khalid mutum ne na iyali, ya auri mata hudu tare da yara ashirin da takwas da jikoki biyar.",
+        "title": "Sheikh Muhammad Nuru Khalid",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_f1ec8afe2a9de340c3e2",
+        "original_chars": 52,
+        "provided_chars": 52,
+        "text": "Ɗansa Tashfin ibn Ali ya gaji Ali a shekara ta 1143.",
+        "title": "Ali ibn Yusuf",
+        "truncated": false
+      }
+    ],
+    "question_translation": "",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "A'a",
+      "answer_en": "No",
+      "evidence_id": "ABSTAIN"
+    },
+    "effective_raw_contract_valid": false,
+    "effective_localized_contract_valid": false,
+    "contract_reasons": [
+      "citation_not_provided"
+    ],
+    "localized_contract_reasons": [
+      "citation_not_provided"
+    ]
+  },
+  {
+    "English_answer": "",
+    "abstain": true,
+    "arm": "G_R5_checked",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 1,
+    "decision": "abstain_no_checked_candidate",
+    "generated_tokens": 144,
+    "generation_calls": 2,
+    "generation_wall_s": 26.103900499998417,
+    "gold_doc_id": "p_0d06ee3de1f84285021f",
+    "gold_document_in_top3": false,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "94b540937f90bffcb30d912e8c020b7f3b3153835cd8283c3f5826fda248137f",
+    "key": "hau:dev:9",
+    "localization": {
+      "answer": "",
+      "changed": false,
+      "method": "abstention_or_empty",
+      "reasons": [],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "v16_repaired_verifier",
+    "original_arm": "E_R5_MT",
+    "prompt_tokens": 1299,
+    "provided_doc_ids": [
+      "p_faa8ef4067c667c088ea",
+      "p_c7afa50681e943c6f81c",
+      "p_ec15ddee6107e1f24543"
+    ],
+    "question": "Wane launi na katin ke buƙatar ɗan wasan ƙwallon ƙafa ya daina wasa kuma ya bar filin nan da nan?",
+    "raw_Hausa_answer": "",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "79c41ba19105a602ff527596ffd2ca6ad489faf3233d9dbc84acb4591c7314c5",
+    "reference_aliases": [
+      "jan kati"
+    ],
+    "selected_evidence_id": "ABSTAIN",
+    "selected_evidence_quote": "",
+    "selected_request_id": null,
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_faa8ef4067c667c088ea",
+        "original_chars": 957,
+        "provided_chars": 957,
+        "text": "Embalming is the art and science of preserving human remains by treating them (in its modern form with chemicals) to forestall decomposition. This is usually to make the deceased suitable for public or private viewing as part of the funeral ceremony or keep them preserved for medical purposes in an anatomical laboratory. The three goals of embalming are sanitization, presentation, and preservation, with restoration being an important additional factor in some instances. Performed successfully, embalming can help preserve the body for a duration of many years. Embalming has a very long and cross-cultural history, with many cultures giving the embalming processes a greater religious meaning. Animal remains can also be embalmed by similar methods, but embalming is distinct from taxidermy. Embalming preserves the body intact, whereas taxidermy is the recreation of an animal's form often using only the creature's skin mounted on an anatomical form.",
+        "title": "Embalming",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_c7afa50681e943c6f81c",
+        "original_chars": 363,
+        "provided_chars": 363,
+        "text": "There are four types of defenders: centre-back, sweeper, full-back, and wing-back. The centre-back and full-back positions are essential in most modern formations. The sweeper and wing-back roles are more specialized for certain formations depending on the manager’s choice of play and adaptation. Centre backs are known for their ability to win duels in the air.",
+        "title": "Defender (association football)",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_ec15ddee6107e1f24543",
+        "original_chars": 80,
+        "provided_chars": 80,
+        "text": "Alcohol laws of Turkey regulate the sale and consumption of alcoholic beverages.",
+        "title": "Alcohol laws of Turkey",
+        "truncated": false
+      }
+    ],
+    "question_translation": "What color card requires a footballer to stop playing and leave the field immediately?",
+    "canonical_response": {
+      "abstain": true,
+      "answer": "",
+      "answer_en": "",
+      "evidence_id": "ABSTAIN"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "French",
+    "abstain": false,
+    "arm": "A_native",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 48,
+    "generation_calls": 1,
+    "generation_wall_s": 13.083466900003259,
+    "gold_doc_id": "p_683bd0ef88fa0bb88add",
+    "gold_document_in_top3": null,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "e2f80dc2956b933f4b16c162ee9f1e916108fbbaaff10986efc822fba9ae2726",
+    "key": "hau:dev:25",
+    "localization": {
+      "answer": "Faransanci",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 1.3939442000009876,
+        "hit_output_limit": false,
+        "input_sha256": "656387224bb315480818b5428b7302223231607312627acc2f1d937f305c4400",
+        "input_tokens": 5,
+        "output_tokens": 1,
+        "reference_labels_used": false,
+        "score": -0.12250169366598129,
+        "source": "Faransanci",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "French"
+      },
+      "changed": true,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 1.6759305999985372,
+        "hit_output_limit": false,
+        "input_sha256": "092033938ca2debb340be95266c500b7ee4739facaf97f9a059b190a19cee0f5",
+        "input_tokens": 3,
+        "output_tokens": 3,
+        "reference_labels_used": false,
+        "score": -0.2718837857246399,
+        "source": "French",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Faransanci"
+      },
+      "method": "fixed_NLLB_roundtrip_guard",
+      "reasons": [],
+      "translation_accepted": true
+    },
+    "localized_Hausa_answer": "Faransanci",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.5
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "A_native",
+    "prompt_tokens": 169,
+    "provided_doc_ids": [],
+    "question": "Wane yare ne mafi suna a ƙasar Kamaru?",
+    "raw_Hausa_answer": "Frenci",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "de080b708183a717926382d5c02ebd21f8dab12dfc23908a8f9528224a8f73eb",
+    "reference_aliases": [
+      "Faransanci da turanci"
+    ],
+    "selected_evidence_id": "NO_RETRIEVAL",
+    "selected_evidence_quote": "",
+    "selected_request_id": "e2f80dc2956b933f4b16c162ee9f1e916108fbbaaff10986efc822fba9ae2726",
+    "evidence": [],
+    "question_translation": "What is the most spoken language in the country of Cameroon?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Frenci",
+      "answer_en": "French",
+      "question_translation": "What is the most spoken language in the country of Cameroon?"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "French and English",
+    "abstain": false,
+    "arm": "B_monolingual",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 49,
+    "generation_calls": 1,
+    "generation_wall_s": 12.462756699998863,
+    "gold_doc_id": "p_683bd0ef88fa0bb88add",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "aa5b7c2881ad28ae2d9588e9e7600328373498697c1d93360252adaf0d5ca861",
+    "key": "hau:dev:25",
+    "localization": {
+      "answer": "Faransanci da Ingilishi",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 1.207124799999292,
+        "hit_output_limit": false,
+        "input_sha256": "f2d3265483e19b3b6869895c84c66cd207066388b299eedbd7059144b553a699",
+        "input_tokens": 8,
+        "output_tokens": 3,
+        "reference_labels_used": false,
+        "score": -0.08361110836267471,
+        "source": "Faransanci da Ingilishi",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "French and English"
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 1.3695375000024796,
+        "hit_output_limit": false,
+        "input_sha256": "d3ddf9b93ee13de192d97a4f5ed80529447b66a2c27791125ba44671af361056",
+        "input_tokens": 5,
+        "output_tokens": 6,
+        "reference_labels_used": false,
+        "score": -0.16755962371826172,
+        "source": "French and English",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Faransanci da Ingilishi"
+      },
+      "method": "fixed_NLLB_roundtrip_guard",
+      "reasons": [],
+      "translation_accepted": true
+    },
+    "localized_Hausa_answer": "Faransanci da Ingilishi",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.6666666666666666
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "B_monolingual",
+    "prompt_tokens": 1135,
+    "provided_doc_ids": [
+      "p_683bd0ef88fa0bb88add",
+      "p_a8f5de49c2d9069d0bff",
+      "p_92675a3c000ecab4a122"
+    ],
+    "question": "Wane yare ne mafi suna a ƙasar Kamaru?",
+    "raw_Hausa_answer": "Faransanci da Ingilishi",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.6666666666666666
+    },
+    "record_id": "8f0d7890bb581fdf94b5c5ab34c78dda45769659d4d5a216c3d2b655d258e095",
+    "reference_aliases": [
+      "Faransanci da turanci"
+    ],
+    "selected_evidence_id": "E1.2",
+    "selected_evidence_quote": "Faransanci da Ingilishi harsuna ne na hukuma, gādon mulkin mallaka na Kamaru a matsayin mulkin mallaka na Faransa da Ingila daga 1916 zuwa 1960. Kashi takwas daga cikin yankuna goma na Kamaru suna magana da harshen Faransanci, suna wakiltar kashi 83% na yawan ƙasar, kuma biyu suna magana da harshen Ingilishi, suna wakiltar 17%.",
+    "selected_request_id": "aa5b7c2881ad28ae2d9588e9e7600328373498697c1d93360252adaf0d5ca861",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_683bd0ef88fa0bb88add",
+        "original_chars": 1001,
+        "provided_chars": 1001,
+        "text": "A ƙasar Kamaru akwai harsuna akalla 250. Duk da haka, wasu labaran sun nuna cewa akwai harsuna wajen 600. Waɗannan sun haɗa da harsunan Afirka na Asiya 55, harsunan Nilo-Saharan biyu, harsunan Ubangi guda huɗu, da harsunan NigerCongo 169. Wannan rukuni na ƙarshe ya ƙunshi yare ɗaya na Senegambian (Fulfulde), harsunan Adamawa 28, da harsunan Benue Congo 142 (130 daga cikinsu harsunan Bantu ne). Faransanci da Ingilishi harsuna ne na hukuma, gādon mulkin mallaka na Kamaru a matsayin mulkin mallaka na Faransa da Ingila daga 1916 zuwa 1960. Kashi takwas daga cikin yankuna goma na Kamaru suna magana da harshen Faransanci, suna wakiltar kashi 83% na yawan ƙasar, kuma biyu suna magana da harshen Ingilishi, suna wakiltar 17%. Yawan mutanen da ke magana da harshen Ingilishi a kasar suna ci gaba da koma baya, sun ragu daga 21% a shekara ta 1976 zuwa 20% a shekara ta 1987 da kuma zuwa 17% a shekara ta 2005, kuma an kiyasta su a 16% a shekara ta 2015 (wanda za a yi ƙidaya ta huɗu a shekara ta 2015).",
+        "title": "Harsunan ƙasar Kamaru",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_a8f5de49c2d9069d0bff",
+        "original_chars": 902,
+        "provided_chars": 902,
+        "text": "Mali[lower-alpha 1] (/ˈmɑːli/ (ji); Faransanci pronunciation: [mali]), a hukumance Jamhuriyar Mali,[lower-alpha 2] ƙasa ce da ba ta da iyaka a yammacin Afirka. Mali ita ce ƙasa ta takwas mafi girma a Afirka, tare da yanki na fiye da kilomita 1,240,000 (480,000 sq mi). Yawan mutanen Mali miliyan 21.9. An kiyasta cewa 67% na yawanta suna karkashin shekaru 25 a shekarar 2017. Babban birninta kuma birni mafi girma shi ne Bamako. Jihar Mali mai mulkin mallaka ta ƙunshi yankuna takwas kuma iyakokinta a arewa sun kai zurfin tsakiyar hamadar Sahara. Yankin kudancin ƙasar yana cikin savannah na Sudan, inda yawancin mazauna ke zaune, kuma kogin Niger da Senegal suna wucewa. Tattalin arzikin kasar yana kan noma da hakar ma'adinai. Daya daga cikin manyan albarkatun ƙasa na Mali shine zinariya, kuma ƙasar ita ce ta uku mafi girma a samar da zinariya a nahiyar Afirka. Har ila yau, tana fitar da gishiri.",
+        "title": "Mali",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_92675a3c000ecab4a122",
+        "original_chars": 428,
+        "provided_chars": 428,
+        "text": "Bilma birni ne da kuma gari a arewa maso gabashin Nijar tare da, a kididdigar shekarar 2012, yawan jama'a ya kai 4,016. An kare ta daga dunes na hamada a ƙarƙashin Kaouar Cliffs kuma ita ce birni mafi girma a gefen dutsen Kaouar. An san shi da lambun sa, don samar da gishiri da natron ta hanyar tafkuna masu ɓarna, gonar datti, da kuma matsayin makoma na ɗaya daga cikin hanyoyi na ƙarshe na safar Sahara (Azalai, daga Agadez).",
+        "title": "Bilma",
+        "truncated": false
+      }
+    ],
+    "question_translation": "",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Faransanci da Ingilishi",
+      "answer_en": "French and English",
+      "evidence_id": "E1.2"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "French and English are official languages",
+    "abstain": false,
+    "arm": "G_R5_checked",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "retain_checked_initial",
+    "generated_tokens": 63,
+    "generation_calls": 1,
+    "generation_wall_s": 13.172619200002373,
+    "gold_doc_id": "p_683bd0ef88fa0bb88add",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "1cca388658d8433915daeade1d7d7e9f6653ec51f19319a8f854e0104c709258",
+    "key": "hau:dev:25",
+    "localization": {
+      "answer": "Frensiya da Angliyya sun zama harsunan hukuma",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 1.207124799999292,
+        "hit_output_limit": false,
+        "input_sha256": "83a7769076855d77ff2bcffbd0430e31e9cb635872238fa0aa214ec571370237",
+        "input_tokens": 15,
+        "output_tokens": 7,
+        "reference_labels_used": false,
+        "score": -0.21045970916748047,
+        "source": "Faransanci da Ingilishi harsuna ne na hukuma",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "French and English are the official languages"
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 1.3695375000024796,
+        "hit_output_limit": false,
+        "input_sha256": "bc9f41d8f15697dae56d2daa11794b8d5686e34b09b8aaec29863a1395292cc5",
+        "input_tokens": 8,
+        "output_tokens": 13,
+        "reference_labels_used": false,
+        "score": -0.18197853863239288,
+        "source": "French and English are official languages",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Faransanci da Ingilishi harsuna ne na hukuma"
+      },
+      "method": "preserve_original_Hausa",
+      "reasons": [
+        "English_backtranslation_changed_content"
+      ],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "Frensiya da Angliyya sun zama harsunan hukuma",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.2
+    },
+    "origin": "v16_repaired_verifier",
+    "original_arm": "E_R5_MT",
+    "prompt_tokens": 901,
+    "provided_doc_ids": [
+      "p_683bd0ef88fa0bb88add",
+      "p_f77ee83930d8a199e408",
+      "p_25935434162707dbf268"
+    ],
+    "question": "Wane yare ne mafi suna a ƙasar Kamaru?",
+    "raw_Hausa_answer": "Frensiya da Angliyya sun zama harsunan hukuma",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.2
+    },
+    "record_id": "995c6aa645867675840319d1c19c205ec562335dfb0bdbef79b21bb27816e626",
+    "reference_aliases": [
+      "Faransanci da turanci"
+    ],
+    "selected_evidence_id": "E1.2",
+    "selected_evidence_quote": "French and English are official languages, a heritage of Cameroon's colonial past as a colony of both France and the United Kingdom from 1916 to 1960. Eight out of the ten regions of Cameroon are primarily francophone, representing 83% of the country's population, and two are anglophone, representing 17%.",
+    "selected_request_id": "1cca388658d8433915daeade1d7d7e9f6653ec51f19319a8f854e0104c709258",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_683bd0ef88fa0bb88add",
+        "original_chars": 898,
+        "provided_chars": 898,
+        "text": "Cameroon is home to at least 250 languages. However, some accounts report around 600 languages. These include 55 Afro-Asiatic languages, two Nilo-Saharan languages, four Ubangian languages, and 169 Niger–Congo languages. This latter group comprises one Senegambian language (Fulfulde), 28 Adamawa languages, and 142 Benue–Congo languages (130 of which are Bantu languages).\nFrench and English are official languages, a heritage of Cameroon's colonial past as a colony of both France and the United Kingdom from 1916 to 1960. Eight out of the ten regions of Cameroon are primarily francophone, representing 83% of the country's population, and two are anglophone, representing 17%. The anglophone proportion of the country is in constant regression, having decreased from 21% in 1976 to 20% in 1987 and to 17% in 2005, and is estimated at 16% in 2015 (whose fourth census should take place in 2015).",
+        "title": "Languages of Cameroon",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_f77ee83930d8a199e408",
+        "original_chars": 423,
+        "provided_chars": 423,
+        "text": "Mount Kilimanjaro (/ˌkɪlɪmənˈdʒɑːroʊ/) is a dormant volcano in United Republic of Tanzania. It has three volcanic cones: Kibo, Mawenzi, and Shira. It is the highest mountain in Africa and the highest single free-standing mountain above sea level in the world: 5,895 metres (19,341 ft) above sea level and about 4,900 metres (16,100 ft) above its plateau base. It is the highest volcano in Africa and the Eastern Hemisphere.",
+        "title": "Mount Kilimanjaro",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_25935434162707dbf268",
+        "original_chars": 917,
+        "provided_chars": 917,
+        "text": "K2, at above sea level, is the second-highest mountain on Earth, after Mount Everest (at ). It lies in the Karakoram range, partially in the Gilgit-Baltistan region of Pakistan-administered Kashmir and partially in a China-administered territory of the Kashmir region included in the Taxkorgan Tajik Autonomous County of Xinjiang. K2 also became popularly known as the \"Savage Mountain\" after George Bell—a climber on the 1953 American expedition—told reporters, \"It's a savage mountain that tries to kill you.\" Of the five highest mountains in the world, K2 is the deadliest; approximately one person dies on the mountain for every four who reach the summit. Also occasionally known as \"Mount Godwin-Austen\", other nicknames for K2 are \"The King of Mountains\" and \"The Mountaineers' Mountain\", as well as \"The Mountain of Mountains\" after prominent Italian climber Reinhold Messner titled his book about K2 the same.",
+        "title": "K2",
+        "truncated": false
+      }
+    ],
+    "question_translation": "What is the most widely spoken language in Cameroon?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Frensiya da Angliyya sun zama harsunan hukuma",
+      "answer_en": "French and English are official languages",
+      "evidence_id": "E1.2"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "World Bank",
+    "abstain": false,
+    "arm": "A_native",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 44,
+    "generation_calls": 1,
+    "generation_wall_s": 12.836050899997645,
+    "gold_doc_id": "p_43d3496e4cdb9013a525",
+    "gold_document_in_top3": null,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "afa34466841fa2b69629b460c1fa688c218a33d82359266d1311160f749a6c5b",
+    "key": "hau:dev:189",
+    "localization": {
+      "answer": "World Bank",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7012463999999454,
+        "hit_output_limit": false,
+        "input_sha256": "0a8a996870c324f60e2ecf684e25e15ddb15d643895acb2534f52bfac33d2d63",
+        "input_tokens": 5,
+        "output_tokens": 3,
+        "reference_labels_used": false,
+        "score": -0.20639380812644958,
+        "source": "Bankin Duniya",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "The World Bank"
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7905778999993345,
+        "hit_output_limit": false,
+        "input_sha256": "3370870987839445006d2e66b22d16c8a5ff2e5625b35d8130215c369ea19e35",
+        "input_tokens": 4,
+        "output_tokens": 3,
+        "reference_labels_used": false,
+        "score": -0.25853174924850464,
+        "source": "World Bank",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Bankin Duniya"
+      },
+      "method": "preserve_original_Hausa",
+      "reasons": [
+        "English_backtranslation_changed_content"
+      ],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "World Bank",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "A_native",
+    "prompt_tokens": 171,
+    "provided_doc_ids": [],
+    "question": "Wace kungiya ce ta lashe kofin duniya na farko?",
+    "raw_Hausa_answer": "World Bank",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "9f7232365c19854dad4fb979d39873a983b2600124717ff15f9cdb13d885ca66",
+    "reference_aliases": [
+      "Uruguay"
+    ],
+    "selected_evidence_id": "NO_RETRIEVAL",
+    "selected_evidence_quote": "",
+    "selected_request_id": "afa34466841fa2b69629b460c1fa688c218a33d82359266d1311160f749a6c5b",
+    "evidence": [],
+    "question_translation": "Which organization has the first world bank?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "World Bank",
+      "answer_en": "World Bank",
+      "question_translation": "Which organization has the first world bank?"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "Argentina",
+    "abstain": false,
+    "arm": "B_monolingual",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 41,
+    "generation_calls": 1,
+    "generation_wall_s": 12.3190949000018,
+    "gold_doc_id": "p_43d3496e4cdb9013a525",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "c63945a79ee86bd92899bb548d4569c1f42780547157d64f9f6ed19f1e6c91fc",
+    "key": "hau:dev:189",
+    "localization": {
+      "answer": "Argentina",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7012463999999454,
+        "hit_output_limit": false,
+        "input_sha256": "cb25c00a6c0620f124dd389d69b3058648908bb09504929422beffe196c3b152",
+        "input_tokens": 3,
+        "output_tokens": 1,
+        "reference_labels_used": false,
+        "score": -0.42024898529052734,
+        "source": "Argentina",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "Argentina"
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7905778999993345,
+        "hit_output_limit": false,
+        "input_sha256": "cb25c00a6c0620f124dd389d69b3058648908bb09504929422beffe196c3b152",
+        "input_tokens": 3,
+        "output_tokens": 1,
+        "reference_labels_used": false,
+        "score": -0.4478635787963867,
+        "source": "Argentina",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Argentina"
+      },
+      "method": "fixed_NLLB_roundtrip_guard",
+      "reasons": [],
+      "translation_accepted": true
+    },
+    "localized_Hausa_answer": "Argentina",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "B_monolingual",
+    "prompt_tokens": 536,
+    "provided_doc_ids": [
+      "p_f1ec8afe2a9de340c3e2",
+      "p_d76c267be27e1d5f05f8",
+      "p_43d3496e4cdb9013a525"
+    ],
+    "question": "Wace kungiya ce ta lashe kofin duniya na farko?",
+    "raw_Hausa_answer": "Argentina",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "ba64e6455d360749da54e8a2e77af707cc346aea1722086b36b63590e5d8f0f1",
+    "reference_aliases": [
+      "Uruguay"
+    ],
+    "selected_evidence_id": "E3.1",
+    "selected_evidence_quote": "Argentina, Uruguay, Amurka da Yugoslavia kowannensu ya lashe kungiyoyin su don samun damar shiga wasan karshe. A wasan karshe, masu masaukin baki da kuma wadanda suka fi so kafin gasar Uruguay sun doke Argentina 42 a gaban taron mutane 68,346 don zama kasa ta farko da ta lashe gasar cin kofin duniya.",
+    "selected_request_id": "c63945a79ee86bd92899bb548d4569c1f42780547157d64f9f6ed19f1e6c91fc",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_f1ec8afe2a9de340c3e2",
+        "original_chars": 52,
+        "provided_chars": 52,
+        "text": "Ɗansa Tashfin ibn Ali ya gaji Ali a shekara ta 1143.",
+        "title": "Ali ibn Yusuf",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_d76c267be27e1d5f05f8",
+        "original_chars": 420,
+        "provided_chars": 420,
+        "text": "Wannan rikodin ne na sakamakon Koriya ta Kudu a gasar cin kofin duniya ta FIFA. Koriya ta Kudu ta bayyana a gasar cin kofin duniya na FIFA a lokuta goma. Ƙungiyar ta fara fitowa a 1954, kuma ta bayyana a kowane bugu tun daga 1986. Koriya ta Kudu ta fi yin nasara a duniya ita ce ta hudu a gasar ta 2002, wadda suka yi tare da Japan, ta haka ne suka zama tawagar farko a waje da Turai da Amurka da ta kai ga wasan karshe.",
+        "title": "Koriya ta Kudu a gasar cin kofin duniya ta FIFA",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_43d3496e4cdb9013a525",
+        "original_chars": 301,
+        "provided_chars": 301,
+        "text": "Argentina, Uruguay, Amurka da Yugoslavia kowannensu ya lashe kungiyoyin su don samun damar shiga wasan karshe. A wasan karshe, masu masaukin baki da kuma wadanda suka fi so kafin gasar Uruguay sun doke Argentina 42 a gaban taron mutane 68,346 don zama kasa ta farko da ta lashe gasar cin kofin duniya.",
+        "title": "1930 gasar cin kofin duniya ta FIFA",
+        "truncated": false
+      }
+    ],
+    "question_translation": "",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Argentina",
+      "answer_en": "Argentina",
+      "evidence_id": "E3.1"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "",
+    "abstain": true,
+    "arm": "G_R5_checked",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 1,
+    "decision": "abstain_no_checked_candidate",
+    "generated_tokens": 84,
+    "generation_calls": 2,
+    "generation_wall_s": 26.021715399998357,
+    "gold_doc_id": "p_43d3496e4cdb9013a525",
+    "gold_document_in_top3": false,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "2e904d055a1a72806c9d11d13b02aa89658a971e2a5c8c7f3a5fab2b3b993533",
+    "key": "hau:dev:189",
+    "localization": {
+      "answer": "",
+      "changed": false,
+      "method": "abstention_or_empty",
+      "reasons": [],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "v16_repaired_verifier",
+    "original_arm": "E_R5_MT",
+    "prompt_tokens": 1864,
+    "provided_doc_ids": [
+      "p_0c336e529fe38eb7039b",
+      "p_41c3a8fd5615a03fa69c",
+      "p_d4c7d957c0368bfc7605"
+    ],
+    "question": "Wace kungiya ce ta lashe kofin duniya na farko?",
+    "raw_Hausa_answer": "",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "940f80626d6dd83f8cca07ee89bae6bc589f7847e4f4a7418001535fca0dd524",
+    "reference_aliases": [
+      "Uruguay"
+    ],
+    "selected_evidence_id": "ABSTAIN",
+    "selected_evidence_quote": "",
+    "selected_request_id": null,
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_0c336e529fe38eb7039b",
+        "original_chars": 467,
+        "provided_chars": 467,
+        "text": "The history of the Great Wall of China began when fortifications built by various states during the Spring and Autumn (771–476 BC) and Warring States periods (475–221 BC) were connected by the first emperor of China, Qin Shi Huang, to protect his newly founded Qin dynasty (221–206 BC) against incursions by nomads from Inner Asia. The walls were built of rammed earth, constructed using forced labour, and by 212 BC ran from Gansu to the coast of southern Manchuria.",
+        "title": "History of the Great Wall of China",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_41c3a8fd5615a03fa69c",
+        "original_chars": 557,
+        "provided_chars": 557,
+        "text": "Early Christian views of God were expressed in the Pauline epistles and the early Christian creeds, which proclaimed one God and the divinity of Jesus.[lower-alpha 1] Although some early sects of Christianity, such as the Jewish-Christian Ebionites, protested against the apotheosis of Jesus, the concept of Jesus being one with God was accepted by the majority of Gentile Christians. This formed one aspect of the split of early Christianity and Judaism, as Gentile Christian views of God began to diverge from the traditional Jewish teachings of the time.",
+        "title": "God in Christianity",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_d4c7d957c0368bfc7605",
+        "original_chars": 1605,
+        "provided_chars": 1605,
+        "text": "Botany, also called , plant biology or phytology, is the science of plant life and a branch of biology. A botanist, plant scientist or phytologist is a scientist who specialises in this field. The term \"botany\" comes from the Ancient Greek word (\"botanē\") meaning \"pasture\", \"herbs\" \"grass\", or \"fodder\"; is in turn derived from (), \"to feed\" or \"to graze\". Traditionally, botany has also included the study of fungi and algae by mycologists and phycologists respectively, with the study of these three groups of organisms remaining within the sphere of interest of the International Botanical Congress. Nowadays, botanists (in the strict sense) study approximately 410,000 species of land plants of which some 391,000 species are vascular plants (including approximately 369,000 species of flowering plants), and approximately 20,000 are bryophytes. Botany originated in prehistory as herbalism with the efforts of early humans to identify – and later cultivate – edible, medicinal and poisonous plants, making it one of the oldest branches of science. Medieval physic gardens, often attached to monasteries, contained plants of medical importance. They were forerunners of the first botanical gardens attached to universities, founded from the 1540s onwards. One of the earliest was the Padua botanical garden. These gardens facilitated the academic study of plants. Efforts to catalogue and describe their collections were the beginnings of plant taxonomy, and led in 1753 to the binomial system of nomenclature of Carl Linnaeus that remains in use to this day for the naming of all biological species.",
+        "title": "Botany",
+        "truncated": false
+      }
+    ],
+    "question_translation": "Which team won the first World Cup?",
+    "canonical_response": {
+      "abstain": true,
+      "answer": "",
+      "answer_en": "",
+      "evidence_id": "ABSTAIN"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "2000",
+    "abstain": false,
+    "arm": "A_native",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 50,
+    "generation_calls": 1,
+    "generation_wall_s": 12.577645399996982,
+    "gold_doc_id": "p_4e1bc4228704a04ff380",
+    "gold_document_in_top3": null,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "4c72ff92a6291f263643e81ab80735044bbafea6e419d39cd2d21e9c5f063c54",
+    "key": "hau:dev:206",
+    "localization": {
+      "answer": "2000",
+      "changed": false,
+      "method": "copy_numeric_form",
+      "reasons": [],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "2000",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "A_native",
+    "prompt_tokens": 166,
+    "provided_doc_ids": [],
+    "question": "A wace shekara Priyanka Chopra ta fara fim?",
+    "raw_Hausa_answer": "2000",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "c984f3a39f477718019be09f34947788f7440b116ba994ae3744a95822084765",
+    "reference_aliases": [
+      "2002"
+    ],
+    "selected_evidence_id": "NO_RETRIEVAL",
+    "selected_evidence_quote": "",
+    "selected_request_id": "4c72ff92a6291f263643e81ab80735044bbafea6e419d39cd2d21e9c5f063c54",
+    "evidence": [],
+    "question_translation": "In which year did Priyanka Chopra start acting?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "2000",
+      "answer_en": "2000",
+      "question_translation": "In which year did Priyanka Chopra start acting?"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "2002",
+    "abstain": false,
+    "arm": "B_monolingual",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 47,
+    "generation_calls": 1,
+    "generation_wall_s": 12.492329400000017,
+    "gold_doc_id": "p_4e1bc4228704a04ff380",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "4a94562ca6d1b6243b62dd9434494cef4adbc591672930a35a78026fd5663116",
+    "key": "hau:dev:206",
+    "localization": {
+      "answer": "2002",
+      "changed": false,
+      "method": "copy_numeric_form",
+      "reasons": [],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "2002",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 1,
+      "signed_numeric_em": 1,
+      "token_f1": 1
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "B_monolingual",
+    "prompt_tokens": 637,
+    "provided_doc_ids": [
+      "p_4e1bc4228704a04ff380",
+      "p_1f795e9bcbb06f8c11bd",
+      "p_873da738be3a4b7f8c14"
+    ],
+    "question": "A wace shekara Priyanka Chopra ta fara fim?",
+    "raw_Hausa_answer": "2002",
+    "raw_metrics": {
+      "em": 1,
+      "signed_numeric_em": 1,
+      "token_f1": 1
+    },
+    "record_id": "f29661a3b5d5a259a0c91c23dac3117ddc101a667174e46f7074b27c03e4c913",
+    "reference_aliases": [
+      "2002"
+    ],
+    "selected_evidence_id": "E1.1",
+    "selected_evidence_quote": "Ko da yake Chopra da farko ya yi sha'awar yin nazarin aikin injiniya, ta yarda da tayin shiga masana'antar fim ta Indiya, damar da ta samu sakamakon nasarar da ta samu. Ta fara wasan kwaikwayo a fim din Tamil Thamizhan (2002). Daga nan sai ta yi wasan farko a Bollywood a cikin Jarumi: Labarin Soyayya na Spy (2003).",
+    "selected_request_id": "4a94562ca6d1b6243b62dd9434494cef4adbc591672930a35a78026fd5663116",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_4e1bc4228704a04ff380",
+        "original_chars": 663,
+        "provided_chars": 663,
+        "text": "Ko da yake Chopra da farko ya yi sha'awar yin nazarin aikin injiniya, ta yarda da tayin shiga masana'antar fim ta Indiya, damar da ta samu sakamakon nasarar da ta samu. Ta fara wasan kwaikwayo a fim din Tamil Thamizhan (2002). Daga nan sai ta yi wasan farko a Bollywood a cikin Jarumi: Labarin Soyayya na Spy (2003). Ta taka rawar gani a cikin fim din Andaaz (2003) da Mujhse Shaadi Karogi (2004) kuma ta sami yabo daga masu sukar don rawar da ta taka a cikin fim din Aitraaz na 2004. Chopra ya kafa kanta tare da rawar gani a cikin manyan samarwa Krrish da Don (duka 2006), kuma daga baya ta sake maimaita rawar da take takawa a cikin abubuwan da suka biyo baya.",
+        "title": "Priyanka Chopra",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_1f795e9bcbb06f8c11bd",
+        "original_chars": 167,
+        "provided_chars": 167,
+        "text": "Mai wasan kwaikwayo ya shiga cikin masana'antar fim ta Kannywood a cikin shekara guda (1999) kuma ya fara fitowa a cikin fim [SIRADI] wanda ya zama fim dinsa na farko.",
+        "title": "Lawan Ahmad",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_873da738be3a4b7f8c14",
+        "original_chars": 362,
+        "provided_chars": 362,
+        "text": "Kirat ta fara fitowa a cikin Dongodi Pelli, wani fim na Telugu. Daga nan Saran ya sanya mata hannu don babban fim dinta na farko, Vattaram, bayan Anushka Shetty ya janye daga aikin. Vattaram kuma yana dauke da Arya da Napoleon. Vattaram ya ba da labarin ƙaunar mai sayar da makamai. Arya ya bayyana sha'awar sake yin aiki tare da Kirat a nan gaba bayan Vattaram.",
+        "title": "Kirat Bhattal",
+        "truncated": false
+      }
+    ],
+    "question_translation": "",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "2002",
+      "answer_en": "2002",
+      "evidence_id": "E1.1"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "2002",
+    "abstain": false,
+    "arm": "G_R5_checked",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "retain_checked_initial",
+    "generated_tokens": 49,
+    "generation_calls": 1,
+    "generation_wall_s": 13.240645000001678,
+    "gold_doc_id": "p_4e1bc4228704a04ff380",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "0a426821847eefb388fe7fbe96d143c01c56ca812cf04cefbd4e51fc4ffaceb7",
+    "key": "hau:dev:206",
+    "localization": {
+      "answer": "2002",
+      "changed": false,
+      "method": "copy_numeric_form",
+      "reasons": [],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "2002",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 1,
+      "signed_numeric_em": 1,
+      "token_f1": 1
+    },
+    "origin": "v16_repaired_verifier",
+    "original_arm": "E_R5_MT",
+    "prompt_tokens": 700,
+    "provided_doc_ids": [
+      "p_4e1bc4228704a04ff380",
+      "p_61378c23d5c890c9213e",
+      "p_1f795e9bcbb06f8c11bd"
+    ],
+    "question": "A wace shekara Priyanka Chopra ta fara fim?",
+    "raw_Hausa_answer": "2002",
+    "raw_metrics": {
+      "em": 1,
+      "signed_numeric_em": 1,
+      "token_f1": 1
+    },
+    "record_id": "03b553f0377bf6f41c702427a62c467e50673b7aa6fc96e65b9f4f4d0daf8271",
+    "reference_aliases": [
+      "2002"
+    ],
+    "selected_evidence_id": "E1.1",
+    "selected_evidence_quote": "Although Chopra initially aspired to study aeronautical engineering, she accepted offers to join the Indian film industry, opportunities which arose as a result of her pageant wins. She made her acting debut in the Tamil film Thamizhan (2002). She then made her Bollywood debut in The Hero: Love Story of a Spy (2003).",
+    "selected_request_id": "0a426821847eefb388fe7fbe96d143c01c56ca812cf04cefbd4e51fc4ffaceb7",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_4e1bc4228704a04ff380",
+        "original_chars": 654,
+        "provided_chars": 654,
+        "text": "Although Chopra initially aspired to study aeronautical engineering, she accepted offers to join the Indian film industry, opportunities which arose as a result of her pageant wins. She made her acting debut in the Tamil film Thamizhan (2002). She then made her Bollywood debut in The Hero: Love Story of a Spy (2003). She played the leading lady in the box-office hits Andaaz (2003) and Mujhse Shaadi Karogi (2004) and received critical acclaim for her breakout role in the 2004 thriller Aitraaz. Chopra established herself with starring roles in the top-grossing productions Krrish and Don (both 2006), and she later reprised her role in their sequels.",
+        "title": "Priyanka Chopra",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_61378c23d5c890c9213e",
+        "original_chars": 857,
+        "provided_chars": 857,
+        "text": "Home Alone premiered in Chicago on November 10, 1990, and was theatrically released in the United States on November 16, and it received positive reviews, with praise for its cast, humor, and music. Home Alone grossed $476.7 million worldwide, becoming the highest-grossing live-action comedy until the release of The Hangover Part II (2011), and made Culkin a child star. Moreover, it was the second-highest-grossing film of 1990, behind Ghost. It was nominated for the Golden Globe Award for Best Motion Picture – Musical or Comedy, and Best Actor in a Motion Picture – Musical or Comedy for Culkin, and for the Academy Award for Best Original Score for John Williams, and Best Original Song for \"Somewhere in My Memory\". Home Alone has since been considered one of the best Christmas films. A sequel, Home Alone 2: Lost in New York, was released in 1992.",
+        "title": "Home Alone",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_1f795e9bcbb06f8c11bd",
+        "original_chars": 155,
+        "provided_chars": 155,
+        "text": "The actor has enrolled into the Kannywood Film Industry in a year (1999) and he started appearing in a movie [SIRADI] which happened to be his first Movie.",
+        "title": "Lawan Ahmad",
+        "truncated": false
+      }
+    ],
+    "question_translation": "In what year did Priyanka Chopra make her film debut?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "2002",
+      "answer_en": "2002",
+      "evidence_id": "E1.1"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "Lagos",
+    "abstain": false,
+    "arm": "A_native",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 48,
+    "generation_calls": 1,
+    "generation_wall_s": 12.944037299999763,
+    "gold_doc_id": "p_b08b0381b78e08630536",
+    "gold_document_in_top3": null,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "b3619ef28863b8aecba648c66faffa5634507551379d5ce9cbb8feb6ef9f79fd",
+    "key": "hau:dev:200",
+    "localization": {
+      "answer": "Legas",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 1.3939442000009876,
+        "hit_output_limit": false,
+        "input_sha256": "ccc82f72899b10d9342ea5df73e252975dc73fe5f7e3c5f677d413e029599758",
+        "input_tokens": 4,
+        "output_tokens": 1,
+        "reference_labels_used": false,
+        "score": -0.18584759533405304,
+        "source": "Legas",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "Lagos"
+      },
+      "changed": true,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 1.6759305999985372,
+        "hit_output_limit": false,
+        "input_sha256": "f82b80f700d9f53dad3786b1bfc7aab239c7f7b43fc7298409cef933784cab73",
+        "input_tokens": 3,
+        "output_tokens": 2,
+        "reference_labels_used": false,
+        "score": -0.6349892616271973,
+        "source": "Lagos",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Legas"
+      },
+      "method": "fixed_NLLB_roundtrip_guard",
+      "reasons": [],
+      "translation_accepted": true
+    },
+    "localized_Hausa_answer": "Legas",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 1,
+      "signed_numeric_em": 1,
+      "token_f1": 1
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "A_native",
+    "prompt_tokens": 175,
+    "provided_doc_ids": [],
+    "question": "Wani birni ne a Najeria ya fara zama babban birni a Najeria?",
+    "raw_Hausa_answer": "Lagos",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "7f25004fef2861311a60db27e698b77f62f0bf8dc25ba04767cc8138a8f5f11f",
+    "reference_aliases": [
+      "Legas"
+    ],
+    "selected_evidence_id": "NO_RETRIEVAL",
+    "selected_evidence_quote": "",
+    "selected_request_id": "b3619ef28863b8aecba648c66faffa5634507551379d5ce9cbb8feb6ef9f79fd",
+    "evidence": [],
+    "question_translation": "What city in Nigeria became the largest city in Nigeria?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Lagos",
+      "answer_en": "Lagos",
+      "question_translation": "What city in Nigeria became the largest city in Nigeria?"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "Abuja",
+    "abstain": false,
+    "arm": "B_monolingual",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 43,
+    "generation_calls": 1,
+    "generation_wall_s": 15.555603900000278,
+    "gold_doc_id": "p_b08b0381b78e08630536",
+    "gold_document_in_top3": false,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "08462688186ccf112c566597e36b048ed5398aa287ca4bacf6171cfa2c3dea4c",
+    "key": "hau:dev:200",
+    "localization": {
+      "answer": "Abuja",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7012463999999454,
+        "hit_output_limit": false,
+        "input_sha256": "525d22af56a422d6c69bc98302ad2d5784cd5f8690db6152fd7a51de8d554cec",
+        "input_tokens": 4,
+        "output_tokens": 2,
+        "reference_labels_used": false,
+        "score": -0.1935737133026123,
+        "source": "Abuja",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "Abuja"
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7905778999993345,
+        "hit_output_limit": false,
+        "input_sha256": "525d22af56a422d6c69bc98302ad2d5784cd5f8690db6152fd7a51de8d554cec",
+        "input_tokens": 4,
+        "output_tokens": 2,
+        "reference_labels_used": false,
+        "score": -0.12906551361083984,
+        "source": "Abuja",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Abuja"
+      },
+      "method": "fixed_NLLB_roundtrip_guard",
+      "reasons": [],
+      "translation_accepted": true
+    },
+    "localized_Hausa_answer": "Abuja",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "B_monolingual",
+    "prompt_tokens": 1142,
+    "provided_doc_ids": [
+      "p_0ebbd45c51de57957546",
+      "p_0eaae8d8033ae5e27f96",
+      "p_b64fa6ea03947dadb435"
+    ],
+    "question": "Wani birni ne a Najeria ya fara zama babban birni a Najeria?",
+    "raw_Hausa_answer": "Abuja",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "edc440dc7b95d057ca9aaf0445e30effe0c7643522b352fb4d9ff2f7e228a06b",
+    "reference_aliases": [
+      "Legas"
+    ],
+    "selected_evidence_id": "E1.3",
+    "selected_evidence_quote": "Shirye-shirye. An tsara Cibiyar Kasuwanci ta Abuja ta hanyar masanin gine-gine na Jafananci Kenzo Tange. Ya maye gurbin Lagos, birni mafi yawan jama'a a kasar, a matsayin babban birnin a ranar 12 ga Disamba, 1991.",
+    "selected_request_id": "08462688186ccf112c566597e36b048ed5398aa287ca4bacf6171cfa2c3dea4c",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_0ebbd45c51de57957546",
+        "original_chars": 776,
+        "provided_chars": 776,
+        "text": "Abuja (/əˈbuːdʒə/) ita ce babban birnin Najeriya kuma birni na takwas mafi yawan jama'a. Ana zaune a tsakiyar ƙasar a cikin Yankin Babban Birni na Tarayya, birni ne da aka tsara wanda aka gina shi galibi a cikin shekarun 1980 bisa ga babban shirin da International Planning Associates (IPA), ƙungiyar kamfanoni uku na tsare-tsare da gine-gine na Amurka waɗanda suka ƙunshi Wallace, Roberts, McHarg & Todd (WRMT  ƙungiyar gine-ginen) a matsayin jagora, Archisystems International (daya daga cikin kamfanonin Howard Hughes Corporation), da kuma Kamfanin Bincike na Shirye-shirye. An tsara Cibiyar Kasuwanci ta Abuja ta hanyar masanin gine-gine na Jafananci Kenzo Tange. Ya maye gurbin Lagos, birni mafi yawan jama'a a kasar, a matsayin babban birnin a ranar 12 ga Disamba, 1991.",
+        "title": "Abuja",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_0eaae8d8033ae5e27f96",
+        "original_chars": 767,
+        "provided_chars": 767,
+        "text": "Riyadh (Arabic: الرياض, romanized: 'ar-Riyāḍ, lit.: 'The Gardens' [ar.riˈjaːd] Najdi furci: [er.rɪˈjɑːð]), wanda a baya aka sani da Hajr al-Yamamah, babban birni ne kuma birni mafi girma a Saudi Arabia. Yana daya daga cikin biranen mafi girma a cikin tsibirin Arabiya, kuma yana cikin tsakiyar hamadar an-Nafud, a gabashin yankin Najd, birni yana zaune a matsakaici mita 600 (2,000 ft) sama da matakin teku, kuma yana karɓar kusan 'yan yawon buɗe ido miliyan 5 a kowace shekara, yana mai da shi birni na arba'in da tara mafi yawan ziyarta a duniya da na shida a Gabas ta Tsakiya. Riyadh tana da yawan mutane miliyan 7.6 a shekarar 2019, yana mai da ita birni mafi yawan jama'a a Saudiyya, na 3 mafi yawan jama'a a Gabas ta Tsakiya, da na 38 mafi yawan jama'a a Asiya.",
+        "title": "Riyadh",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_b64fa6ea03947dadb435",
+        "original_chars": 841,
+        "provided_chars": 841,
+        "text": "Najeriya tarayya ce ta jihohi 36 da babban birnin tarayya 1. Kowane ɗayan jihohi 36 ƙungiya ce ta siyasa mai zaman kanta wacce ke raba iko tare da gwamnatin tarayya kamar yadda aka lissafa a ƙarƙashin Tsarin Mulki na Tarayyar Tarayyar Najeriya. Ƙasar Babban Birni ta Tarayya (FCT), ita ce babban birnin ƙasar Najeriya, kuma a cikin wannan yankin ne babban birnin Abuja yake. FCT ba jihar bane amma jami'an da aka zaba ne ke gudanar da su wanda gwamnatin tarayya ke kula da su. Kowace jiha an raba ta zuwa yankunan karamar hukuma (LGA). Akwai kananan hukumomi 774 a Najeriya. A karkashin kundin tsarin mulki, jihohi 36 suna da daidaituwa amma ba su da iko saboda ikon mallakar jihar tarayya. Majalisar Dinkin Duniya za ta iya gyara kundin tsarin mulki, amma dole ne kashi biyu bisa uku na jihohi 36 na tarayya su amince da kowane gyare-gyare.",
+        "title": "Jihohin Najeriya",
+        "truncated": false
+      }
+    ],
+    "question_translation": "",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Abuja",
+      "answer_en": "Abuja",
+      "evidence_id": "E1.3"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "",
+    "abstain": true,
+    "arm": "G_R5_checked",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 1,
+    "decision": "abstain_no_checked_candidate",
+    "generated_tokens": 85,
+    "generation_calls": 2,
+    "generation_wall_s": 24.82958040000085,
+    "gold_doc_id": "p_b08b0381b78e08630536",
+    "gold_document_in_top3": false,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "f3d3055b940a09a456a18fd3baeaee2b79938b2bdf1620758860ad52ec5d3b35",
+    "key": "hau:dev:200",
+    "localization": {
+      "answer": "",
+      "changed": false,
+      "method": "abstention_or_empty",
+      "reasons": [],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "v16_repaired_verifier",
+    "original_arm": "E_R5_MT",
+    "prompt_tokens": 1186,
+    "provided_doc_ids": [
+      "p_0a8afd2a939d5e07430c",
+      "p_c19c7b54b53a6280bf90",
+      "p_8aa1d4e4f8616f7477d3"
+    ],
+    "question": "Wani birni ne a Najeria ya fara zama babban birni a Najeria?",
+    "raw_Hausa_answer": "",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "c134f4e38c72e344b36a512b4e489c5776d17715878dbcf806d94b42ea001d41",
+    "reference_aliases": [
+      "Legas"
+    ],
+    "selected_evidence_id": "ABSTAIN",
+    "selected_evidence_quote": "",
+    "selected_request_id": null,
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_0a8afd2a939d5e07430c",
+        "original_chars": 118,
+        "provided_chars": 118,
+        "text": "The history of pizza begins in antiquity, as various ancient cultures produced basic flatbreads with several toppings.",
+        "title": "History of pizza",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_c19c7b54b53a6280bf90",
+        "original_chars": 778,
+        "provided_chars": 778,
+        "text": "Yankari National Park is a large wildlife park located in the south-central part of Bauchi State, in northeastern Nigeria.  It covers an area of about 2,244 square kilometres (866 sq mi) and is home to several natural warm water springs, as well as a wide variety of flora and fauna. Its location in the heartland of the West African savanna makes it a unique way for tourists and holidaymakers to watch wildlife in its natural habitat. Yankari was created as a game reserve in 1956, but later designated Nigeria's biggest national park in 1991. It is the most popular destination for tourists in Nigeria and, as such, plays a crucial role in the development and promotion of tourism and ecotourism in Nigeria. It is also one of the most popular eco-destinations in West Africa.",
+        "title": "Yankari National Park",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_8aa1d4e4f8616f7477d3",
+        "original_chars": 256,
+        "provided_chars": 256,
+        "text": "The Weekly Trust was established in March 1998 and the Daily Trust was launched in January 2001. The two papers are the largest circulating newspapers in Northern Nigeria.\nThe group of newspapers ranks among the top seven in Nigeria in advertising revenue.",
+        "title": "Media Trust",
+        "truncated": false
+      }
+    ],
+    "question_translation": "Was it a city in Nigeria that became the first capital of Nigeria?",
+    "canonical_response": {
+      "abstain": true,
+      "answer": "",
+      "answer_en": "",
+      "evidence_id": "ABSTAIN"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "Rutgers University",
+    "abstain": false,
+    "arm": "A_native",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 46,
+    "generation_calls": 1,
+    "generation_wall_s": 11.727217499999824,
+    "gold_doc_id": "p_dc120d7257a6cfa3e184",
+    "gold_document_in_top3": null,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "efabcc8a299d33c8eff99e9d722f1c54f657f6b35ce5cfecc2ca0c57319b2aa4",
+    "key": "hau:dev:145",
+    "localization": {
+      "answer": "Jami'ar Rutgers",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7012463999999454,
+        "hit_output_limit": false,
+        "input_sha256": "b1335c2d8643a07462d63584726fc98e7e7e33bd10d0a63e4e0fb674e29b0c45",
+        "input_tokens": 7,
+        "output_tokens": 3,
+        "reference_labels_used": false,
+        "score": -0.5656927227973938,
+        "source": "Jami'ar Rutgers",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "Rutgers University"
+      },
+      "changed": true,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7905778999993345,
+        "hit_output_limit": false,
+        "input_sha256": "605850a321966a53d849c9d6a96d46836934ca9f3d5c68425ff412b174e043fc",
+        "input_tokens": 5,
+        "output_tokens": 5,
+        "reference_labels_used": false,
+        "score": -0.08396489173173904,
+        "source": "Rutgers University",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Jami'ar Rutgers"
+      },
+      "method": "fixed_NLLB_roundtrip_guard",
+      "reasons": [],
+      "translation_accepted": true
+    },
+    "localized_Hausa_answer": "Jami'ar Rutgers",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "A_native",
+    "prompt_tokens": 165,
+    "provided_doc_ids": [],
+    "question": "Wace jami'a Donald Trump gama?",
+    "raw_Hausa_answer": "Rutgers University",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.2222222222222222
+    },
+    "record_id": "362bd47c59a60116f8229ca6ccdb4050acd626200488aad0efc4a8dbfd028825",
+    "reference_aliases": [
+      "Wharton School of the University of Pennsylvania"
+    ],
+    "selected_evidence_id": "NO_RETRIEVAL",
+    "selected_evidence_quote": "",
+    "selected_request_id": "efabcc8a299d33c8eff99e9d722f1c54f657f6b35ce5cfecc2ca0c57319b2aa4",
+    "evidence": [],
+    "question_translation": "Which university did Donald Trump graduate from?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Rutgers University",
+      "answer_en": "Rutgers University",
+      "question_translation": "Which university did Donald Trump graduate from?"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "Wharton School",
+    "abstain": false,
+    "arm": "B_monolingual",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 54,
+    "generation_calls": 1,
+    "generation_wall_s": 13.38648269999976,
+    "gold_doc_id": "p_dc120d7257a6cfa3e184",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "16b46819a176ac21ef530f13ddb2b19f5a3c7de8c0240c4583b9ea0de626338b",
+    "key": "hau:dev:145",
+    "localization": {
+      "answer": "Makarantar Wharton",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7012463999999454,
+        "hit_output_limit": false,
+        "input_sha256": "b078f7779bba81f91c14326b12b212768f9140b15a4527a56a01394085569269",
+        "input_tokens": 7,
+        "output_tokens": 4,
+        "reference_labels_used": false,
+        "score": -0.11079565435647964,
+        "source": "Makarantar Wharton",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "Wharton School"
+      },
+      "changed": true,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 0.7905778999993345,
+        "hit_output_limit": false,
+        "input_sha256": "cb33678f1cd5f7ae54c9d922bf9debfbe8ebad6c33a8fb1f32c94457b690cb74",
+        "input_tokens": 6,
+        "output_tokens": 5,
+        "reference_labels_used": false,
+        "score": -0.08494758605957031,
+        "source": "Wharton School",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Makarantar Wharton"
+      },
+      "method": "fixed_NLLB_roundtrip_guard",
+      "reasons": [],
+      "translation_accepted": true
+    },
+    "localized_Hausa_answer": "Makarantar Wharton",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.2222222222222222
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "B_monolingual",
+    "prompt_tokens": 1127,
+    "provided_doc_ids": [
+      "p_3c2bb7f263c4ac207eba",
+      "p_973994a72303b76b53cd",
+      "p_dc120d7257a6cfa3e184"
+    ],
+    "question": "Wace jami'a Donald Trump gama?",
+    "raw_Hausa_answer": "Makarantar Wharton na Jami'ar Pennsylvania",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.3076923076923077
+    },
+    "record_id": "fa62b79535aa00de888b37dc7810b48f539a7ff2ca07b9d24ed35127c11adb25",
+    "reference_aliases": [
+      "Wharton School of the University of Pennsylvania"
+    ],
+    "selected_evidence_id": "E1.3",
+    "selected_evidence_quote": "Shekaru biyu daga baya, ya koma Makarantar Wharton na Jami'ar Pennsylvania, ya kammala karatu a watan Mayu na 1968 tare da BS. a fannin tattalin arziki. A shekara ta 2015, lauyan Trump Michael Cohen ya yi barazanar daukar matakan shari'a ga kwalejojin Trump, makarantar sakandare, da kuma hukumar kwalejoji idan sun saki bayanan karatun Trump.",
+    "selected_request_id": "16b46819a176ac21ef530f13ddb2b19f5a3c7de8c0240c4583b9ea0de626338b",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_3c2bb7f263c4ac207eba",
+        "original_chars": 1012,
+        "provided_chars": 1012,
+        "text": "An haifi Donald John Trump a ranar 14 ga Yuni, 1946, a asibitin Jamaica a gundumar Queens a Birnin New York, yaro na huɗu na Fred Trump, mai haɓaka dukiya wanda aka haifa a Bronx wanda iyayensa 'yan gudun hijira ne na Jamus, da Mary Anne MacLeod Trump, mai ƙaura daga Scotland. Trump ya girma tare da tsofaffin 'yan'uwansa Maryanne, Fred Jr., da Elizabeth, da ƙaramin ɗan'uwansa Robert a unguwar Jamaica Estates na Queens, kuma ya halarci makarantar Kew-Forest mai zaman kanta daga kindergarten har zuwa aji na bakwai. Lokacin da yake da shekaru 13, ya shiga makarantar soja ta New York, makarantar sakandare ta sirri, kuma a shekara ta 1964, ya shiga Jami'ar Fordham. Shekaru biyu daga baya, ya koma Makarantar Wharton na Jami'ar Pennsylvania, ya kammala karatu a watan Mayu na 1968 tare da BS. a fannin tattalin arziki. A shekara ta 2015, lauyan Trump Michael Cohen ya yi barazanar daukar matakan shari'a ga kwalejojin Trump, makarantar sakandare, da kuma hukumar kwalejoji idan sun saki bayanan karatun Trump.",
+        "title": "Donald Trump",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_973994a72303b76b53cd",
+        "original_chars": 829,
+        "provided_chars": 829,
+        "text": "Donald John Trump (an haife shi a ranar 14 ga Yuni, 1946) dan siyasa ne na Amurka, mai watsa labarai, kuma dan kasuwa wanda ya yi aiki a matsayin shugaban Amurka na 45 daga 2017 zuwa 2021. Trump ya sauke karatu daga Makarantar Wharton na Jami'ar Pennsylvania tare da digiri na farko a shekarar 1968. Ya zama shugaban kasuwancin ƙasa na mahaifinsa Fred Trump a 1971 kuma ya sake masa suna The Trump Organization. Trump ya fadada ayyukan kamfanin zuwa gina da kuma gyara gine-ginen sama, otal-otal, gidajen caca, da filin wasan golf. Daga bisani ya fara ayyukan gefe, galibi ta hanyar ba da lasisi ga sunansa. Daga 2004 zuwa 2015, ya kasance mai samarwa da kuma gabatar da jerin talabijin na gaskiya \"The Apprentice\". Trump da kamfanoninsa sun shiga cikin shari'o'i sama da 4,000 na jihohi da na tarayya, ciki har da gurɓata shida.",
+        "title": "Donald Trump",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_dc120d7257a6cfa3e184",
+        "original_chars": 642,
+        "provided_chars": 642,
+        "text": "Trump ya sauke karatu daga Makarantar Wharton na Jami'ar Pennsylvania tare da digiri na farko a shekarar 1968. Ya zama shugaban kasuwancin ƙasa na mahaifinsa Fred Trump a 1971 kuma ya sake masa suna The Trump Organization. Trump ya fadada ayyukan kamfanin zuwa gina da kuma gyara gine-ginen sama, otal-otal, gidajen caca, da filin wasan golf. Daga bisani ya fara ayyukan gefe, galibi ta hanyar ba da lasisi ga sunansa. Daga 2004 zuwa 2015, ya kasance mai samarwa da kuma watsa shirye-shiryen talabijin na gaskiya The Apprentice. Trump da kamfanoninsa sun shiga cikin shari'o'i sama da 4,000 na jihohi da na tarayya, ciki har da gurɓata shida.",
+        "title": "Donald Trump",
+        "truncated": false
+      }
+    ],
+    "question_translation": "",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Makarantar Wharton na Jami'ar Pennsylvania",
+      "answer_en": "Wharton School",
+      "evidence_id": "E1.3"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "",
+    "abstain": true,
+    "arm": "G_R5_checked",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 1,
+    "decision": "abstain_no_checked_candidate",
+    "generated_tokens": 108,
+    "generation_calls": 2,
+    "generation_wall_s": 27.274995999996463,
+    "gold_doc_id": "p_dc120d7257a6cfa3e184",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "36d14384bb2a8c53d01578b5047c5497b5c9941dedb51fee07eac69e02816b45",
+    "key": "hau:dev:145",
+    "localization": {
+      "answer": "",
+      "changed": false,
+      "method": "abstention_or_empty",
+      "reasons": [],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "v16_repaired_verifier",
+    "original_arm": "E_R5_MT",
+    "prompt_tokens": 1776,
+    "provided_doc_ids": [
+      "p_3c2bb7f263c4ac207eba",
+      "p_973994a72303b76b53cd",
+      "p_dc120d7257a6cfa3e184"
+    ],
+    "question": "Wace jami'a Donald Trump gama?",
+    "raw_Hausa_answer": "",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "424eb1e3591d93ce72a49f43c44cc6eb8e5aca24f13ccfbc8df1e09cdf032ed5",
+    "reference_aliases": [
+      "Wharton School of the University of Pennsylvania"
+    ],
+    "selected_evidence_id": "ABSTAIN",
+    "selected_evidence_quote": "",
+    "selected_request_id": null,
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_3c2bb7f263c4ac207eba",
+        "original_chars": 933,
+        "provided_chars": 933,
+        "text": "Donald John Trump was born on June 14, 1946, at Jamaica Hospital in the borough of Queens in New York City, the fourth child of Fred Trump, a Bronx-born real estate developer whose parents were German immigrants, and Mary Anne MacLeod Trump, an immigrant from Scotland. Trump grew up with older siblings Maryanne, Fred Jr., and Elizabeth, and younger brother Robert in the Jamaica Estates neighborhood of Queens, and attended the private Kew-Forest School from kindergarten through seventh grade. At age 13, he was enrolled at the New York Military Academy, a private boarding school, and in 1964, he enrolled at Fordham University. Two years later, he transferred to the Wharton School of the University of Pennsylvania, graduating in May 1968 with a B.S. in economics. In 2015, Trump's lawyer Michael Cohen threatened Trump's colleges, high school, and the College Board with legal action if they released Trump's academic records.",
+        "title": "Donald Trump",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_973994a72303b76b53cd",
+        "original_chars": 790,
+        "provided_chars": 790,
+        "text": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who served as the 45th president of the United States from 2017 to 2021. Trump graduated from the Wharton School of the University of Pennsylvania with a bachelor's degree in 1968. He became president of his father Fred Trump's real estate business in 1971 and renamed it The Trump Organization. Trump expanded the company's operations to building and renovating skyscrapers, hotels, casinos, and golf courses. He later started side ventures, mostly by licensing his name. From 2004 to 2015, he co-produced and hosted the reality television series \"The Apprentice\". Trump and his businesses have been involved in more than 4,000 state and federal legal actions, including six bankruptcies.",
+        "title": "Donald Trump",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_dc120d7257a6cfa3e184",
+        "original_chars": 614,
+        "provided_chars": 614,
+        "text": "Trump graduated from the Wharton School of the University of Pennsylvania with a bachelor's degree in 1968. He became president of his father Fred Trump's real estate business in 1971 and renamed it The Trump Organization. Trump expanded the company's operations to building and renovating skyscrapers, hotels, casinos, and golf courses. He later started side ventures, mostly by licensing his name. From 2004 to 2015, he co-produced and hosted the reality television series The Apprentice. Trump and his businesses have been involved in more than 4,000 state and federal legal actions, including six bankruptcies.",
+        "title": "Donald Trump",
+        "truncated": false
+      }
+    ],
+    "question_translation": "What university did Donald Trump graduate from?",
+    "canonical_response": {
+      "abstain": true,
+      "answer": "",
+      "answer_en": "",
+      "evidence_id": "ABSTAIN"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "1415",
+    "abstain": false,
+    "arm": "A_native",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 50,
+    "generation_calls": 1,
+    "generation_wall_s": 13.09600169999976,
+    "gold_doc_id": "p_1081e1fcfbb2a3d3b9b5",
+    "gold_document_in_top3": null,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "4843636b238476ae9dfcdcd5ba799648e17c1ab9768ec70db5dec1f232c6fb24",
+    "key": "hau:dev:110",
+    "localization": {
+      "answer": "1415",
+      "changed": false,
+      "method": "copy_numeric_form",
+      "reasons": [],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "1415",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "A_native",
+    "prompt_tokens": 166,
+    "provided_doc_ids": [],
+    "question": "A wace shekara turawa suka zo Afrika?",
+    "raw_Hausa_answer": "1415",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "0dccc5547f20579123a1514a5d2a56bd803c7ddd7c3769b6ee38db548561bd1c",
+    "reference_aliases": [
+      "ƙarni na 15"
+    ],
+    "selected_evidence_id": "NO_RETRIEVAL",
+    "selected_evidence_quote": "",
+    "selected_request_id": "4843636b238476ae9dfcdcd5ba799648e17c1ab9768ec70db5dec1f232c6fb24",
+    "evidence": [],
+    "question_translation": "In which year did the Portuguese come to Africa?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "1415",
+      "answer_en": "1415",
+      "question_translation": "In which year did the Portuguese come to Africa?"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "1955",
+    "abstain": false,
+    "arm": "B_monolingual",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 49,
+    "generation_calls": 1,
+    "generation_wall_s": 13.824871699998766,
+    "gold_doc_id": "p_1081e1fcfbb2a3d3b9b5",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "bbbde8f8f950c3f73250b58722f2040aa648833ac5a1ee3ae395f3881852043f",
+    "key": "hau:dev:110",
+    "localization": {
+      "answer": "1955",
+      "changed": false,
+      "method": "copy_numeric_form",
+      "reasons": [],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "1955",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "B_monolingual",
+    "prompt_tokens": 1175,
+    "provided_doc_ids": [
+      "p_e9d49cb324d1dff68e2e",
+      "p_1081e1fcfbb2a3d3b9b5",
+      "p_99e650e70d9531e1e327"
+    ],
+    "question": "A wace shekara turawa suka zo Afrika?",
+    "raw_Hausa_answer": "1955",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "6d59268c02f546952f0d127c77a29b9b0c0b0d0144cfce8d755e13140886c0a8",
+    "reference_aliases": [
+      "ƙarni na 15"
+    ],
+    "selected_evidence_id": "E1.1",
+    "selected_evidence_quote": "Gasar Gasar Gabas da Afirka ta Tsakiya gasar wasanni ce ta shekara-shekara tsakanin ƙasashen Gabas da Afirka ta Tsakiya. An kafa gasar ne a matsayin Zakarun Afirka ta Gabas a shekarar 1955, bisa ga wasannin wasanni na kasa da kasa tsakanin Kenya da Uganda (wanda aka fara gudanarwa a shekara ta 1934), wanda da kansu suka fadada zuwa Tanganyika a shekarar 1952.",
+    "selected_request_id": "bbbde8f8f950c3f73250b58722f2040aa648833ac5a1ee3ae395f3881852043f",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_e9d49cb324d1dff68e2e",
+        "original_chars": 1000,
+        "provided_chars": 1000,
+        "text": "Gasar Gasar Gabas da Afirka ta Tsakiya gasar wasanni ce ta shekara-shekara tsakanin ƙasashen Gabas da Afirka ta Tsakiya. An kafa gasar ne a matsayin Zakarun Afirka ta Gabas a shekarar 1955, bisa ga wasannin wasanni na kasa da kasa tsakanin Kenya da Uganda (wanda aka fara gudanarwa a shekara ta 1934), wanda da kansu suka fadada zuwa Tanganyika a shekarar 1952. Gasar ta kasance tsakanin waɗannan ƙasashe (tare da Tanzania ta maye gurbin Tanganyika bayan da ta haɗu da Zanzibar) har zuwa 1969, a wannan lokacin an gayyaci Zambia makwabcin kudancin Tanzania. Ba da daɗewa ba Zambia ta zama mai karɓar bakuncin ƙasa ta farko a waje da ƙasashe uku da suka kafa, inda aka gudanar da gasar ta 1971 a babban birninta Lusaka. Ƙarin ƙasashe sun shiga cikin shekarun 1970, ciki har da Habasha, Somalia, kuma an sake faɗaɗa wannan a cikin shekarun 1980 (ciki har da Djibouti, Misira, Zimbabwe, Mozambique). Somaliya ta karbi bakuncin 1977 edition kuma babban birnin Masar Cairo ya kasance wurin a 1982 da 1985.",
+        "title": "Zakarun Gabas da Afirka ta Tsakiya",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_1081e1fcfbb2a3d3b9b5",
+        "original_chars": 782,
+        "provided_chars": 782,
+        "text": "Binciken Turai na Afirka ta kudu da Sahara ya fara ne da Zamanin Ganowa a karni na 15, wanda Mulkin Portugal ya fara karkashin Henry the Navigator. Bartolomeu Dias ya fara isa Cape of Good Hope a ranar 12 ga Maris, 1488, yana buɗe muhimmin hanyar ruwa zuwa Indiya da Gabas ta Tsakiya, amma binciken Turai na Afirka kanta ya kasance mai iyakance sosai a cikin ƙarni na 16 da 17. Ƙasashen Turai sun gamsu da kafa wuraren kasuwanci a gabar tekun yayin da suke bincike da kuma mulkin mallaka a Sabuwar Duniya. Saboda haka, binciken Turai na cikin Afirka ya fi yawa ga 'yan kasuwar bayi na musulmi, waɗanda suka yi aiki tare da cin nasarar musulmi na Sudan sun kafa cibiyoyin sadarwa masu nisa kuma sun tallafa wa tattalin arzikin masarautun Sahelian da yawa a cikin ƙarni na 15 zuwa 18.",
+        "title": "Binciken Turai na Afirka",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_99e650e70d9531e1e327",
+        "original_chars": 634,
+        "provided_chars": 634,
+        "text": "Yammacin Afirka (ko Yammacin Afirka) shine yankin yammacin Afirka. Majalisar Dinkin Duniya ta ayyana Yammacin Afirka a matsayin ƙasashe 16 na Benin, Burkina Faso, Cape Verde, Gambia, Ghana, Guinea, Guinea-Bissau, Ivory Coast, Liberia, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone, da Togo, da kuma Saint Helena, Ascension da Tristan da Cunha (Ƙasar Ƙasar Ingila). An kiyasta yawan mutanen Yammacin Afirka kusan mutane miliyan 419 a shekara ta 2021, kuma a shekara ta 2017, mutane 381,981,000 ne, daga cikinsu 189,672,000 mata ne kuma 192,309,000 maza. Yankin yana daya daga cikin yankunan da suka fi girma a nahiyar Afirka.",
+        "title": "Yammacin Afirka",
+        "truncated": false
+      }
+    ],
+    "question_translation": "",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "1955",
+      "answer_en": "1955",
+      "evidence_id": "E1.1"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "",
+    "abstain": true,
+    "arm": "G_R5_checked",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 1,
+    "decision": "abstain_no_checked_candidate",
+    "generated_tokens": 100,
+    "generation_calls": 2,
+    "generation_wall_s": 25.76445340000282,
+    "gold_doc_id": "p_1081e1fcfbb2a3d3b9b5",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "8d84fb7e82f7b8c952d91fe6d57a91bc70fd453361b1d340f01b13a203d338ad",
+    "key": "hau:dev:110",
+    "localization": {
+      "answer": "",
+      "changed": false,
+      "method": "abstention_or_empty",
+      "reasons": [],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "v16_repaired_verifier",
+    "original_arm": "E_R5_MT",
+    "prompt_tokens": 2102,
+    "provided_doc_ids": [
+      "p_1081e1fcfbb2a3d3b9b5",
+      "p_f63b8e371037a0fbe88c",
+      "p_99e650e70d9531e1e327"
+    ],
+    "question": "A wace shekara turawa suka zo Afrika?",
+    "raw_Hausa_answer": "",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "adc76f33f12d6bf7804dc8e90a534535edd5479860b5631cded881cffc1097ef",
+    "reference_aliases": [
+      "ƙarni na 15"
+    ],
+    "selected_evidence_id": "ABSTAIN",
+    "selected_evidence_quote": "",
+    "selected_request_id": null,
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_1081e1fcfbb2a3d3b9b5",
+        "original_chars": 810,
+        "provided_chars": 810,
+        "text": "European exploration of Sub-Saharan Africa begins with the Age of Discovery in the 15th century, pioneered by the Kingdom of Portugal under Henry the Navigator. The Cape of Good Hope was first reached by Bartolomeu Dias on 12 March 1488, opening the important sea route to India and the Far East, but European exploration of Africa itself remained very limited during the 16th and 17th centuries. The European powers were content to establish trading posts along the coast while they were actively exploring and colonizing the New World. European exploration of the interior of Africa was thus mostly left to the Muslim slave traders, who in tandem with the Muslim conquest of Sudan established far-reaching networks and supported the economy of a number of Sahelian kingdoms during the 15th to 18th centuries.",
+        "title": "European exploration of Africa",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_f63b8e371037a0fbe88c",
+        "original_chars": 1560,
+        "provided_chars": 1560,
+        "text": "Africa is the world's second-largest and second-most populous continent, after Asia in both cases. At about 30.3 million km2 (11.7 million square miles) including adjacent islands, it covers 6% of Earth's total surface area and 20% of its land area. With billion people as of , it accounts for about 16% of the world's human population. Africa's population is the youngest amongst all the continents; the median age in 2012 was 19.7, when the worldwide median age was 30.4. Despite a wide range of natural resources, Africa is the least wealthy continent per capita, in part due to geographic impediments, legacies of European colonization in Africa and the Cold War, predatory/neo-colonialistic activities by Western nations and China, and undemocratic rule and deleterious policies. Despite this low concentration of wealth, recent economic expansion and the large and young population make Africa an important economic market in the broader global context. The continent is surrounded by the Mediterranean Sea to the north, the Isthmus of Suez and the Red Sea to the northeast, the Indian Ocean to the southeast and the Atlantic Ocean to the west. The continent includes Madagascar and various archipelagos. It contains 54 fully recognised sovereign states (countries), eight territories and two \"de facto\" independent states with limited or no recognition. Algeria is Africa's largest country by area, and Nigeria is its largest by population. African nations cooperate through the establishment of the African Union, which is headquartered in Addis Ababa.",
+        "title": "Africa",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_99e650e70d9531e1e327",
+        "original_chars": 658,
+        "provided_chars": 658,
+        "text": "West Africa (or Western Africa) is the westernmost region of Africa. The United Nations defines Western Africa as the 16 countries of Benin, Burkina Faso, Cape Verde, The Gambia, Ghana, Guinea, Guinea-Bissau, Ivory Coast, Liberia, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone, and Togo, as well as Saint Helena, Ascension and Tristan da Cunha (United Kingdom Overseas Territory). The population of West Africa is estimated at about 419 million people as of 2021, and at 381,981,000 as of 2017, of which 189,672,000 are female and 192,309,000 male. The region is demographically and economically one of the fastest growing on the African continent.",
+        "title": "West Africa",
+        "truncated": false
+      }
+    ],
+    "question_translation": "In what year did Europeans arrive in Africa?",
+    "canonical_response": {
+      "abstain": true,
+      "answer": "",
+      "answer_en": "",
+      "evidence_id": "ABSTAIN"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "Chief of Army Staff",
+    "abstain": false,
+    "arm": "A_native",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 50,
+    "generation_calls": 1,
+    "generation_wall_s": 14.39806430000317,
+    "gold_doc_id": "p_e8b07bd5f387de32502c",
+    "gold_document_in_top3": null,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "ba6bdcd867715376dd7eadca5ffae2bd71bf559bfa711680567348a236504e94",
+    "key": "hau:dev:147",
+    "localization": {
+      "answer": "Gwamnan Army",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 1.207124799999292,
+        "hit_output_limit": false,
+        "input_sha256": "4253f466a762076befbfd94230358ad8479a6583be76c9937830c3037577558a",
+        "input_tokens": 8,
+        "output_tokens": 8,
+        "reference_labels_used": false,
+        "score": -0.5349418520927429,
+        "source": "Shugaban Rundunar Sojoji",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "Commander of the Armed Forces"
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 1.3695375000024796,
+        "hit_output_limit": false,
+        "input_sha256": "d515ee1e37270f2be08ca520ca7fe318a54f7a4c119581b8ff30ceb8b20709c8",
+        "input_tokens": 7,
+        "output_tokens": 6,
+        "reference_labels_used": false,
+        "score": -0.389615535736084,
+        "source": "Chief of Army Staff",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Shugaban Rundunar Sojoji"
+      },
+      "method": "preserve_original_Hausa",
+      "reasons": [
+        "English_backtranslation_changed_content"
+      ],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "Gwamnan Army",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "A_native",
+    "prompt_tokens": 175,
+    "provided_doc_ids": [],
+    "question": "Mene ne mafi girman matsayi a cikin Sojojin Najeriya?",
+    "raw_Hausa_answer": "Gwamnan Army",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "8ec100ea51b1cc2900f07dc73ac232d116421072e374babf8ac22e51b24c9361",
+    "reference_aliases": [
+      "Shugaban hafsan soji"
+    ],
+    "selected_evidence_id": "NO_RETRIEVAL",
+    "selected_evidence_quote": "",
+    "selected_request_id": "ba6bdcd867715376dd7eadca5ffae2bd71bf559bfa711680567348a236504e94",
+    "evidence": [],
+    "question_translation": "What is the biggest position in the Nigerian military?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Gwamnan Army",
+      "answer_en": "Chief of Army Staff",
+      "question_translation": "What is the biggest position in the Nigerian military?"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "The largest rank in the Nigerian Armed Forces is the rank of the most senior soldier in the Nigerian military.",
+    "abstain": false,
+    "arm": "B_monolingual",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 77,
+    "generation_calls": 1,
+    "generation_wall_s": 16.360757500002364,
+    "gold_doc_id": "p_e8b07bd5f387de32502c",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "ed30302e6082063abe06c842604aa526553379b74d5933e880b9cfce237951a3",
+    "key": "hau:dev:147",
+    "localization": {
+      "answer": "jami'in soji mafi girma a rundunar sojin Najeriya",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 1.207124799999292,
+        "hit_output_limit": false,
+        "input_sha256": "d8454b9f55ed4557d98ce183a10b68a546816e903a5b4861ee42af09ee4601d2",
+        "input_tokens": 25,
+        "output_tokens": 23,
+        "reference_labels_used": false,
+        "score": -0.2926371395587921,
+        "source": "Matsayi mafi girma a cikin Sojojin Sojojin Najeriya shine matsayi na babban soja a cikin sojojin Najeriya.",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "The highest rank in the Nigerian Armed Forces is the rank of major general in the Nigerian Army."
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 1.3695375000024796,
+        "hit_output_limit": false,
+        "input_sha256": "297e9043d96b0596714b258b8c18966033a7de8ccad23fc07b9ca90a6eb071cd",
+        "input_tokens": 28,
+        "output_tokens": 23,
+        "reference_labels_used": false,
+        "score": -0.5229430198669434,
+        "source": "The largest rank in the Nigerian Armed Forces is the rank of the most senior soldier in the Nigerian military.",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Matsayi mafi girma a cikin Sojojin Sojojin Najeriya shine matsayi na babban soja a cikin sojojin Najeriya."
+      },
+      "method": "preserve_original_Hausa",
+      "reasons": [
+        "English_backtranslation_changed_content"
+      ],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "jami'in soji mafi girma a rundunar sojin Najeriya",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.16666666666666666
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "B_monolingual",
+    "prompt_tokens": 693,
+    "provided_doc_ids": [
+      "p_8eaa3edb4fb2842042e9",
+      "p_c9ad92abd2f095af51fe",
+      "p_e8b07bd5f387de32502c"
+    ],
+    "question": "Mene ne mafi girman matsayi a cikin Sojojin Najeriya?",
+    "raw_Hausa_answer": "jami'in soji mafi girma a rundunar sojin Najeriya",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.16666666666666666
+    },
+    "record_id": "a2e1e01cce565a3be8a641e3cc0a6751f6d7ce56047c2423bca99ba55e7c7059",
+    "reference_aliases": [
+      "Shugaban hafsan soji"
+    ],
+    "selected_evidence_id": "E3.1",
+    "selected_evidence_quote": "Rundunar Sojojin Najeriya (NA) ita ce rundunar sojin Najeriya. Majalisar Sojojin Najeriya (NAC) ce ke kula da ita. Shugaban Rundunar Sojoji shi ne jami'in soji mafi girma a rundunar sojin Najeriya. Tarihi.",
+    "selected_request_id": "ed30302e6082063abe06c842604aa526553379b74d5933e880b9cfce237951a3",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_8eaa3edb4fb2842042e9",
+        "original_chars": 714,
+        "provided_chars": 714,
+        "text": "Najeriya (/naɪˈdʒɪəriə/), a hukumance Jamhuriyar Tarayyar Najeriya, ƙasa ce a Yammacin Afirka. Tana tsakanin Sahel a arewa da Gulf of Guinea a kudu a Tekun Atlantika. Yana rufe yanki na kilomita 923,769 (356,669 sq mi), kuma tare da yawan mutane sama da miliyan 218, ita ce ƙasa mafi yawan jama'a a Afirka, kuma ƙasa ta shida mafi yawan jama'a a duniya. Nijeriya tana da iyaka da Nijar a arewa, da Chadi a arewa maso gabas, da Kamaru a gabas, da kuma Benin a yamma. Najeriya jamhuriyar tarayya ce wacce ta kunshi jihohi 36 da kuma Babban Birnin Tarayya, inda babban birnin kasar, Abuja, yake. Birni mafi girma a Najeriya shi ne Lagos, daya daga cikin manyan biranen birni a duniya kuma na biyu mafi girma a Afirka.",
+        "title": "Najeriya",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_c9ad92abd2f095af51fe",
+        "original_chars": 274,
+        "provided_chars": 274,
+        "text": "Kotun Koli ta Najeriya (SCN) ita ce kotun mafi girma a Najeriya, kuma tana cikin Babban Gundumar, Abuja, a cikin abin da aka sani da Yankin Makamai Uku, wanda ake kira saboda kusanci da ofisoshin Cibiyar Shugaban kasa, Majalisar Dinkin Duniya, da Kotun Koli. Bayani na gaba.",
+        "title": "Kotun Koli ta Nijeriya",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_e8b07bd5f387de32502c",
+        "original_chars": 205,
+        "provided_chars": 205,
+        "text": "Rundunar Sojojin Najeriya (NA) ita ce rundunar sojin Najeriya. Majalisar Sojojin Najeriya (NAC) ce ke kula da ita. Shugaban Rundunar Sojoji shi ne jami'in soji mafi girma a rundunar sojin Najeriya. Tarihi.",
+        "title": "Sojojin Najeriya",
+        "truncated": false
+      }
+    ],
+    "question_translation": "",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "jami'in soji mafi girma a rundunar sojin Najeriya",
+      "answer_en": "The largest rank in the Nigerian Armed Forces is the rank of the most senior soldier in the Nigerian military.",
+      "evidence_id": "E3.1"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "",
+    "abstain": true,
+    "arm": "G_R5_checked",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 1,
+    "decision": "abstain_no_checked_candidate",
+    "generated_tokens": 80,
+    "generation_calls": 2,
+    "generation_wall_s": 26.528115400000388,
+    "gold_doc_id": "p_e8b07bd5f387de32502c",
+    "gold_document_in_top3": false,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "ca399f4c9941428f4bec41f70ee414954c60c63801fbf3fc3e26029886ab8830",
+    "key": "hau:dev:147",
+    "localization": {
+      "answer": "",
+      "changed": false,
+      "method": "abstention_or_empty",
+      "reasons": [],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "v16_repaired_verifier",
+    "original_arm": "E_R5_MT",
+    "prompt_tokens": 1608,
+    "provided_doc_ids": [
+      "p_31af2251bfce5baf7928",
+      "p_da020a01c887ff37dcd8",
+      "p_8eaa3edb4fb2842042e9"
+    ],
+    "question": "Mene ne mafi girman matsayi a cikin Sojojin Najeriya?",
+    "raw_Hausa_answer": "",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "ae17adfdf79a01edd8dac6590b480c3e78285a53cfebbd241b8ba03c162bee39",
+    "reference_aliases": [
+      "Shugaban hafsan soji"
+    ],
+    "selected_evidence_id": "ABSTAIN",
+    "selected_evidence_quote": "",
+    "selected_request_id": null,
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_31af2251bfce5baf7928",
+        "original_chars": 311,
+        "provided_chars": 311,
+        "text": "The most important tributary is the Benue River which merges with the Niger at Lokoja in Nigeria. The total volume of tributaries in Nigeria is six times higher than the inflow into Nigeria, with a flow near the mouth of the river standing at 177.0 km3/year before the 1980s and 147.3 km3/year during the 1980s.",
+        "title": "Niger River",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_da020a01c887ff37dcd8",
+        "original_chars": 845,
+        "provided_chars": 845,
+        "text": "Nigeria is the largest oil and gas producer in Africa. Crude oil from the Niger delta basin comes in two types: light, and comparatively heavy – the lighter around 36 gravity and the heavier, 20–25 gravity. Both types are paraffinic and low in sulfur. Nigeria's economy and budget has been largely supported from income and revenues generated from the petroleum industry since 1960. Statistics as of February 2021 shows that the Nigeria's oil sector contributes to about 9% of the entire country's GDP. Nigeria as the largest oil and gas producer in Africa, is a major exporter of Crude oil and petroleum products to the United States of America. In 2010, Nigeria exported over one million barrels per day to the United States of America representing 9% of  the U.S total crude oil and petroleum products imports and over 40% of Nigeria exports.",
+        "title": "Petroleum industry in Nigeria",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_8eaa3edb4fb2842042e9",
+        "original_chars": 765,
+        "provided_chars": 765,
+        "text": "Nigeria (/naɪˈdʒɪəriə/ ), officially the Federal Republic of Nigeria, is a country in West Africa.  It is geographically situated between the Sahel to the north and the Gulf of Guinea to the south in the Atlantic Ocean. It covers an area of 923,769 square kilometres (356,669 sq mi), and with a population of over 218 million, it is the most populous country in Africa, and the world’s sixth-most populous country. Nigeria borders Niger in the north, Chad in the northeast, Cameroon in the east, and Benin in the west. Nigeria is a federal republic comprising 36 states and the Federal Capital Territory, where the capital, Abuja, is located. The largest city in Nigeria is Lagos, one of the largest metropolitan areas in the world and the second-largest in Africa.",
+        "title": "Nigeria",
+        "truncated": false
+      }
+    ],
+    "question_translation": "What is the highest rank in the Nigerian Army?",
+    "canonical_response": {
+      "abstain": true,
+      "answer": "",
+      "answer_en": "",
+      "evidence_id": "ABSTAIN"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "China",
+    "abstain": false,
+    "arm": "A_native",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 54,
+    "generation_calls": 1,
+    "generation_wall_s": 12.686374900000374,
+    "gold_doc_id": "p_b6a40fb21aa605425cd8",
+    "gold_document_in_top3": null,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "4e833f96c8fbf7e139b446a9484e0c6dc4292cfc1b77d4973102445eec78b901",
+    "key": "hau:dev:42",
+    "localization": {
+      "answer": "Kasar Sin",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 1.3939442000009876,
+        "hit_output_limit": false,
+        "input_sha256": "30a1417ab98d5aa7f04b317ed81d02c03bfe23cc62356d18f0695d62eb8ad7d4",
+        "input_tokens": 5,
+        "output_tokens": 1,
+        "reference_labels_used": false,
+        "score": -0.4040031433105469,
+        "source": "Kasar Sin",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "China"
+      },
+      "changed": true,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 1.6759305999985372,
+        "hit_output_limit": false,
+        "input_sha256": "9c7f5d3858f8b5efbd6b354eac828c76aa36abb372c21c098596a69fdc8d260f",
+        "input_tokens": 3,
+        "output_tokens": 3,
+        "reference_labels_used": false,
+        "score": -0.4428415298461914,
+        "source": "China",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Kasar Sin"
+      },
+      "method": "fixed_NLLB_roundtrip_guard",
+      "reasons": [],
+      "translation_accepted": true
+    },
+    "localized_Hausa_answer": "Kasar Sin",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "A_native",
+    "prompt_tokens": 177,
+    "provided_doc_ids": [],
+    "question": "Yaya sunan babbar kasuwar siyar da kifi ta duniya da ke a kasar Japan?",
+    "raw_Hausa_answer": "China",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0
+    },
+    "record_id": "6becaa9cbeb261efd5e9422660c99ad6b44f1491737f9ffc850edeb9f88f73c4",
+    "reference_aliases": [
+      "Tsukiji"
+    ],
+    "selected_evidence_id": "NO_RETRIEVAL",
+    "selected_evidence_quote": "",
+    "selected_request_id": "4e833f96c8fbf7e139b446a9484e0c6dc4292cfc1b77d4973102445eec78b901",
+    "evidence": [],
+    "question_translation": "What is the name of the big country that sells cotton in the world and is in Japan?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "China",
+      "answer_en": "China",
+      "question_translation": "What is the name of the big country that sells cotton in the world and is in Japan?"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "Tsukiji",
+    "abstain": false,
+    "arm": "B_monolingual",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "raw_initial",
+    "generated_tokens": 45,
+    "generation_calls": 1,
+    "generation_wall_s": 13.054210099999182,
+    "gold_doc_id": "p_b6a40fb21aa605425cd8",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "2a5a37faee232b2a42ed665288c415e75c36ebfe127af102122572a11fa72d5f",
+    "key": "hau:dev:42",
+    "localization": {
+      "answer": "Tsukiji",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 1.3939442000009876,
+        "hit_output_limit": false,
+        "input_sha256": "b37760de1c138b83472f9c2b4282d78daf2bb29a881e7f9a6b22fa6a7794d99f",
+        "input_tokens": 5,
+        "output_tokens": 4,
+        "reference_labels_used": false,
+        "score": -1.4569443464279175,
+        "source": "Tsukiji",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "The shrimp"
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 1.6759305999985372,
+        "hit_output_limit": false,
+        "input_sha256": "b37760de1c138b83472f9c2b4282d78daf2bb29a881e7f9a6b22fa6a7794d99f",
+        "input_tokens": 5,
+        "output_tokens": 3,
+        "reference_labels_used": false,
+        "score": -0.2542266845703125,
+        "source": "Tsukiji",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Tsukiji"
+      },
+      "method": "preserve_original_Hausa",
+      "reasons": [
+        "English_backtranslation_changed_content"
+      ],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "Tsukiji",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 1,
+      "signed_numeric_em": 1,
+      "token_f1": 1
+    },
+    "origin": "exact_frozen_v15_baseline_reused",
+    "original_arm": "B_monolingual",
+    "prompt_tokens": 678,
+    "provided_doc_ids": [
+      "p_e8d9e8d3c1b7db6abdd6",
+      "p_b6a40fb21aa605425cd8",
+      "p_ec15ddee6107e1f24543"
+    ],
+    "question": "Yaya sunan babbar kasuwar siyar da kifi ta duniya da ke a kasar Japan?",
+    "raw_Hausa_answer": "Tsukiji",
+    "raw_metrics": {
+      "em": 1,
+      "signed_numeric_em": 1,
+      "token_f1": 1
+    },
+    "record_id": "d04beffce101e27bb3c65fe95adb693b4ec6480b231c0eb233f9d98ac8bc6beb",
+    "reference_aliases": [
+      "Tsukiji"
+    ],
+    "selected_evidence_id": "E2.1",
+    "selected_evidence_quote": "Kasuwar Tsukiji (築地市場, Tsukiji shijō), wanda kasuwar sayar da kifi da abincin teku mafi girma a duniya ke kula da shi. Har ila yau, yana ɗaya daga cikin manyan manyan kantunan sayar da kayayyaki na kowane irin. An bude kasuwar a ranar 11 ga Fabrairu, 1935 a matsayin maye gurbin tsohuwar kasuwa wacce aka lalata a cikin Babban Girgizar Kasa ta Kantō na 1923. An rufe shi a ranar 6 ga Oktoba, 2018, tare da ayyukan motsawa zuwa sabon Kasuwar Toyosu.",
+    "selected_request_id": "2a5a37faee232b2a42ed665288c415e75c36ebfe127af102122572a11fa72d5f",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_e8d9e8d3c1b7db6abdd6",
+        "original_chars": 622,
+        "provided_chars": 622,
+        "text": "Japan (Japanese: 日本, Nippon ko Nihon,[nb 1] kuma a hukumance 日本国, Nihonkoku[nb 2]) ƙasa ce ta tsibiri a gabashin Asiya. Tana arewa maso yammacin Tekun Fasifik, kuma tana da iyaka a yamma da Tekun Japan, yayin da ta fara daga Tekun Okhotsk a arewa zuwa Tekun Gabashin Sin, Tekun Filifin, da Taiwan a kudu. Japan wani bangare ne na Ring of Fire, kuma ya shafi tsibiri 6852 da ke rufe kilomita 377,975 (145,937 sq mi); manyan tsibirai biyar sune Hokkaido, Honshu ( \"ƙasar\"), Shikoku, Kyushu, da Okinawa. Tokyo ita ce babban birnin kasar kuma birni mafi girma, sannan Yokohama, Osaka, Nagoya, Sapporo, Fukuoka, Kobe, da Kyoto.",
+        "title": "Japan",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_b6a40fb21aa605425cd8",
+        "original_chars": 448,
+        "provided_chars": 448,
+        "text": "Kasuwar Tsukiji (築地市場, Tsukiji shijō), wanda kasuwar sayar da kifi da abincin teku mafi girma a duniya ke kula da shi. Har ila yau, yana ɗaya daga cikin manyan manyan kantunan sayar da kayayyaki na kowane irin. An bude kasuwar a ranar 11 ga Fabrairu, 1935 a matsayin maye gurbin tsohuwar kasuwa wacce aka lalata a cikin Babban Girgizar Kasa ta Kantō na 1923. An rufe shi a ranar 6 ga Oktoba, 2018, tare da ayyukan motsawa zuwa sabon Kasuwar Toyosu.",
+        "title": "Kasuwar kifi ta Tsukiji",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_ec15ddee6107e1f24543",
+        "original_chars": 70,
+        "provided_chars": 70,
+        "text": "Dokokin shan giya na Turkiyya sun tsara sayar da giya da kuma shan ta.",
+        "title": "Dokokin shan giya na Turkiyya",
+        "truncated": false
+      }
+    ],
+    "question_translation": "",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Tsukiji",
+      "answer_en": "Tsukiji",
+      "evidence_id": "E2.1"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  },
+  {
+    "English_answer": "Tsukiji Market",
+    "abstain": false,
+    "arm": "G_R5_checked",
+    "cohort": "new_Dev12",
+    "contract_valid": true,
+    "correction_calls": 0,
+    "decision": "retain_checked_initial",
+    "generated_tokens": 47,
+    "generation_calls": 1,
+    "generation_wall_s": 18.049771200003306,
+    "gold_doc_id": "p_b6a40fb21aa605425cd8",
+    "gold_document_in_top3": true,
+    "human_hallucination_label": "",
+    "human_semantic_accuracy": null,
+    "initial_request_id": "6a7dce545e9ba4905626b472a9141d06b9ba669da28c62ca1bd87a09c68792f7",
+    "key": "hau:dev:42",
+    "localization": {
+      "answer": "Tsukiji Market",
+      "automatic_guard_is_not_human_verification": true,
+      "backtranslation": {
+        "batch_items": 16,
+        "batch_wall_s": 1.3939442000009876,
+        "hit_output_limit": false,
+        "input_sha256": "dd64677e188cc123ab1450ecb660409db886f060e60d2c7c394b8ba9cec0c049",
+        "input_tokens": 7,
+        "output_tokens": 5,
+        "reference_labels_used": false,
+        "score": -0.5217523574829102,
+        "source": "Kasuwar Tsukiji",
+        "source_language": "hau_Latn",
+        "target_language": "eng_Latn",
+        "translation": "The Tsukiji Market"
+      },
+      "changed": false,
+      "forward": {
+        "batch_items": 16,
+        "batch_wall_s": 1.6759305999985372,
+        "hit_output_limit": false,
+        "input_sha256": "64292775527a38a7499f77edf68fec558c2dbf5ce958bb5486cc1bf78dd04746",
+        "input_tokens": 6,
+        "output_tokens": 5,
+        "reference_labels_used": false,
+        "score": -0.12551920115947723,
+        "source": "Tsukiji Market",
+        "source_language": "eng_Latn",
+        "target_language": "hau_Latn",
+        "translation": "Kasuwar Tsukiji"
+      },
+      "method": "preserve_original_Hausa",
+      "reasons": [
+        "English_backtranslation_changed_content"
+      ],
+      "translation_accepted": false
+    },
+    "localized_Hausa_answer": "Tsukiji Market",
+    "localized_contract_valid": true,
+    "localized_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.6666666666666666
+    },
+    "origin": "v16_repaired_verifier",
+    "original_arm": "E_R5_MT",
+    "prompt_tokens": 741,
+    "provided_doc_ids": [
+      "p_e8d9e8d3c1b7db6abdd6",
+      "p_a67438578d858dae240c",
+      "p_b6a40fb21aa605425cd8"
+    ],
+    "question": "Yaya sunan babbar kasuwar siyar da kifi ta duniya da ke a kasar Japan?",
+    "raw_Hausa_answer": "Tsukiji Market",
+    "raw_metrics": {
+      "em": 0,
+      "signed_numeric_em": 0,
+      "token_f1": 0.6666666666666666
+    },
+    "record_id": "e4320bdcbdf86064c1027c7c1b2ce975e14695323f7b4477610984bcedd610e5",
+    "reference_aliases": [
+      "Tsukiji"
+    ],
+    "selected_evidence_id": "E3.1",
+    "selected_evidence_quote": "The Tsukiji Market (築地市場, Tsukiji shijō), supervised by the Tokyo Metropolitan Central Wholesale Market (東京都中央卸売市場, Tōkyō-to Chūō Oroshiuri Shijō) of the Tokyo Metropolitan Bureau of Industrial and Labor Affairs, was the largest wholesale fish and seafood market in the world. It was also one of the largest wholesale supermarkets of any kind. The market opened on 11 February 1935 as a replacement for an older market that was destroyed in the 1923 Great Kantō earthquake.",
+    "selected_request_id": "6a7dce545e9ba4905626b472a9141d06b9ba669da28c62ca1bd87a09c68792f7",
+    "evidence": [
+      {
+        "citation_id": "E1",
+        "doc_id": "p_e8d9e8d3c1b7db6abdd6",
+        "original_chars": 671,
+        "provided_chars": 671,
+        "text": "Japan (Japanese: 日本, Nippon or Nihon,[nb 1] and formally 日本国, Nihonkoku[nb 2]) is an island country in East Asia. It is situated in the northwest Pacific Ocean, and is bordered on the west by the Sea of Japan, while extending from the Sea of Okhotsk in the north toward the East China Sea, Philippine Sea, and Taiwan in the south. Japan is a part of the Ring of Fire, and spans an archipelago of 6852 islands covering 377,975 square kilometers (145,937 sq mi); the five main islands are Hokkaido, Honshu (the \"mainland\"), Shikoku, Kyushu, and Okinawa. Tokyo is the nation's capital and largest city, followed by Yokohama, Osaka, Nagoya, Sapporo, Fukuoka, Kobe, and Kyoto.",
+        "title": "Japan",
+        "truncated": false
+      },
+      {
+        "citation_id": "E2",
+        "doc_id": "p_a67438578d858dae240c",
+        "original_chars": 581,
+        "provided_chars": 581,
+        "text": "Big Tobacco is a name used to refer to the largest companies in the tobacco industry. The six largest tobacco companies are: China National Tobacco Company (Chinese state monopoly with almost no exports), British American Tobacco, Philip Morris International, Imperial Brands, Altria Group, and Japan Tobacco International. These are collectively referred to as Big Tobacco. These companies have substantial power economically, with revenues matching some small countries. These companies are well-known for lobbying governments, advocating for looser restrictions and lower taxes.",
+        "title": "Big Tobacco",
+        "truncated": false
+      },
+      {
+        "citation_id": "E3",
+        "doc_id": "p_b6a40fb21aa605425cd8",
+        "original_chars": 562,
+        "provided_chars": 562,
+        "text": "The Tsukiji Market (築地市場, Tsukiji shijō), supervised by the Tokyo Metropolitan Central Wholesale Market (東京都中央卸売市場, Tōkyō-to Chūō Oroshiuri Shijō) of the Tokyo Metropolitan Bureau of Industrial and Labor Affairs, was the largest wholesale fish and seafood market in the world. It was also one of the largest wholesale supermarkets of any kind. The market opened on 11 February 1935 as a replacement for an older market that was destroyed in the 1923 Great Kantō earthquake. It was closed on 6 October 2018, with operations moving to the new Toyosu Market.",
+        "title": "Tsukiji fish market",
+        "truncated": false
+      }
+    ],
+    "question_translation": "What is the name of the world's largest fish market in Japan?",
+    "canonical_response": {
+      "abstain": false,
+      "answer": "Tsukiji Market",
+      "answer_en": "Tsukiji Market",
+      "evidence_id": "E3.1"
+    },
+    "effective_raw_contract_valid": true,
+    "effective_localized_contract_valid": true,
+    "contract_reasons": [],
+    "localized_contract_reasons": []
+  }
+]

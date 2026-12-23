@@ -1,0 +1,21 @@
+{
+  "rank": 8,
+  "frozen_encoder": true,
+  "bilingual_teacher": "179_Train_English_questions_only",
+  "train_negative_pool": "173_Train_documents_3_screened_per_query",
+  "loss": "document_InfoNCE + .25*bilingual_pair_InfoNCE + 2*adapter_L2",
+  "epochs": 30,
+  "checkpoints": [
+    0,
+    10,
+    30
+  ],
+  "blend": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "selection": "Dev_R3_then_MRR_then_R1_include_E3",
+  "seed": 20261218,
+  "test_evaluations": 0
+}

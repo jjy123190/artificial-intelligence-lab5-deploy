@@ -1,0 +1,22 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narration,Microsoft YaHei,38,&H00F8FCFE,&H00F8FCFE,&H001F2632,&H001F2632,0,0,0,0,100,100,0,0,1,0.4,0,2,115,115,16,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.36,0:00:05.29,Narration,,0,0,0,,以英文证据支持豪萨语问答，追溯答案来源。
+Dialogue: 0,0:00:06.42,0:00:12.46,Narration,,0,0,0,,固定配置 → 生成并封存预测 → 读取标签评分。\N四组使用相同题目。
+Dialogue: 0,0:00:13.86,0:00:19.82,Narration,,0,0,0,,A直接回答；B检索豪萨语证据；\NC翻译问题、检索英文证据，再转换答案。
+Dialogue: 0,0:00:20.46,0:00:25.70,Narration,,0,0,0,,C＋复用初答，增加短答整理和专名保护。\N四组评估参数保持冻结。
+Dialogue: 0,0:00:27.97,0:00:30.83,Narration,,0,0,0,,C＋命中125题，比C多命中8题。
+Dialogue: 0,0:00:32.74,0:00:38.53,Narration,,0,0,0,,204次追加调用，追加生成耗时80.05秒。\NF1有17题提高、6题下降。
+Dialogue: 0,0:00:39.73,0:00:45.15,Narration,,0,0,0,,Test18：C的初答已包含97。\NC＋提取数字后，完全匹配得分达到1。
+Dialogue: 0,0:00:46.69,0:00:52.47,Narration,,0,0,0,,Test26：把“超过30家”抽成“30”。\N词面匹配提高，同时丢失数量限定。
+Dialogue: 0,0:00:54.00,0:00:58.91,Narration,,0,0,0,,结合模块消融、事实核查和调用成本，\N逐项检验收益来源。

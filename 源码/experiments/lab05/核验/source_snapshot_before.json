@@ -1,0 +1,77 @@
+[
+  {
+    "path": "data/dev.jsonl",
+    "bytes": 221568,
+    "sha256": "997ea39e52b2d48d0ee90cc9bb3b4bfc247a9ee9322edbdfa28116c12a413ecf"
+  },
+  {
+    "path": "results/development_release_v16_20261218/outputs.jsonl",
+    "bytes": 626422,
+    "sha256": "bda8b9973597d703eb51850e74507b18511e0e6b60c938163ff0c3e5da359834"
+  },
+  {
+    "path": "results/development_release_v16_20261218/report_data.json",
+    "bytes": 960107,
+    "sha256": "2651c1951ff8a6cd21ef1d60b244c0758565b36f181d69f536e575dcbf51da18"
+  },
+  {
+    "path": "results/retrieval_v15_20261218/summary.json",
+    "bytes": 2837,
+    "sha256": "33cd67c30b0b79df9e21965ffc97d3a2bc2bc952078b133916d68d80766460b5"
+  },
+  {
+    "path": "results/development_release_v16_20261218/release_manifest.json",
+    "bytes": 54318,
+    "sha256": "09d8af17567ee4341292c6939db3cff2a2626b627093b91ca1ec635e76f06a48"
+  },
+  {
+    "path": "results/qa_v16_20261218/evaluation/comparison.jsonl",
+    "bytes": 316314,
+    "sha256": "caf6e6ad6aeffe6650ccaa5bc129d0bfdf7efa815e99a09e036f30951c2ea9f0"
+  },
+  {
+    "path": "results/qa_v16_20261218/evaluation/blind_mapping.jsonl",
+    "bytes": 61420,
+    "sha256": "38671f88fff98e5ffaf17f32556a46d9a2c9f38e1e5bbb42c4ced40569e06000"
+  },
+  {
+    "path": "results/development_release_v16_20261218/human_review_template.csv",
+    "bytes": 1220039,
+    "sha256": "1f9dacda6cd30d7f02acf0ae9168b8322bbcece1ef91066bb397e91ce1b05c29"
+  },
+  {
+    "path": "results/development_release_v16_20261218/human_review_template_seal.json",
+    "bytes": 855,
+    "sha256": "83e6865f7f0fcda3d74b5c8a5518465a5e21f2ef4ece51ae3e087624c0f23b87"
+  },
+  {
+    "path": "CURRENT_DEVELOPMENT_RELEASE.md",
+    "bytes": 3258,
+    "sha256": "e69ef5493697d78fa4a9450dd9945f45e95fa2ffe668c98cf8f1cd4667107fdc"
+  },
+  {
+    "path": "results/retrieval_v15_20261218/B_predictions.jsonl",
+    "bytes": 271869,
+    "sha256": "d5e2a59c3d3b0c04044d4cea0fe12c26264411ea443232f117c01e210410aa82"
+  },
+  {
+    "path": "results/retrieval_v15_20261218/C_predictions.jsonl",
+    "bytes": 268788,
+    "sha256": "36198fd5c845972454d9a50897ead388f27386e057b99a1d5f7d41e8fd63d685"
+  },
+  {
+    "path": "results/retrieval_recovery_v1_20261217/predictions/baseline_e5.jsonl",
+    "bytes": 283704,
+    "sha256": "13dbfd94304c1a20df8737d6bce95f1c970ec55bfb60d98273c4f215f632baab"
+  },
+  {
+    "path": "results/retrieval_recovery_v1_20261217/predictions/density_k10.jsonl",
+    "bytes": 315646,
+    "sha256": "3132570c968c61a9227bbe1a9a9b95ee17ad052c3aef0f7212e9209171e54687"
+  },
+  {
+    "path": "results/reranker_aligned_v5_20261218/predictions.jsonl",
+    "bytes": 464794,
+    "sha256": "b233d284d8472b0a84451fc52d9588cf4a5c560b88a1389d1d2bf7fa25edbf6e"
+  }
+]

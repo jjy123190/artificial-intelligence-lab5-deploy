@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "input_hashes_checked": 36,
+  "prediction_scores_recomputed": 2696,
+  "questions": 674,
+  "split_questions": {
+    "train": 179,
+    "dev": 196,
+    "test": 299
+  },
+  "split_labeled": {
+    "train": 178,
+    "dev": 196,
+    "test": 299
+  },
+  "summary_rows": 12,
+  "curve_positions": 674,
+  "paired_comparisons": 12,
+  "bootstrap_intervals_recomputed": 12,
+  "bootstrap_intervals_integrity_checked": 12,
+  "bootstrap_replicates": 10000,
+  "seed": 20261219,
+  "raw_prediction_rows": 956,
+  "unique_new_calls": 954,
+  "source_schema_valid": 942,
+  "source_truncated": 1,
+  "all_raw_rows_retained": true,
+  "article_groups_disjoint": true,
+  "model_calls": 0,
+  "network_calls": 0,
+  "independently_validated_factuality": false,
+  "limits": [
+    "Recomputes frozen cached predictions; does not regenerate outputs or retrain models.",
+    "EM/F1 measure text matching. No new human judgments or H_auto are produced.",
+    "Curves follow fixed question order and are not optimization/epoch learning curves.",
+    "Dev was used for development; Test had already been evaluated before the A/B supplement."
+  ]
+}

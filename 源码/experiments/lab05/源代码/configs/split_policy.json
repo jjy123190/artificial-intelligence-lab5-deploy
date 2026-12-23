@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "protocol_id": "hau_question_passage_article_groups_v2",
+  "priority": [
+    "test",
+    "dev",
+    "train"
+  ],
+  "exact_dimensions": [
+    "question_hau",
+    "question_en",
+    "passage_exact",
+    "passage_loose",
+    "article_title"
+  ],
+  "question_normalization": "HTML unescape, NFKC, casefold, punctuation/symbol to spaces, collapse whitespace",
+  "article_normalization": "HTML unescape, percent decode, underscores to spaces, NFKC, casefold, collapse whitespace; retain disambiguation parentheses",
+  "article_identity_status": "source title proxy, not canonical Wikipedia page or redirect ID",
+  "group_rule": "connected components over all evidence-bearing raw rows, including rows later quarantined",
+  "missing_title_policy": "quarantine and reserve component for its highest-priority source split; never infer article identity from answers",
+  "lexical_near_duplicates": {
+    "question_hau": {
+      "ngram": 3,
+      "min_tokens": 8,
+      "jaccard_min": 0.85,
+      "containment_min": null
+    },
+    "question_en": {
+      "ngram": 3,
+      "min_tokens": 8,
+      "jaccard_min": 0.85,
+      "containment_min": null
+    },
+    "passage_loose": {
+      "ngram": 5,
+      "min_tokens": 40,
+      "jaccard_min": 0.8,
+      "containment_min": 0.9
+    }
+  },
+  "pilot_unique_unit": "split_group_id",
+  "supervised_negative_pool": "retained training groups only",
+  "limitations": [
+    "Title aliases and Wikipedia redirects are not resolved.",
+    "Lexical thresholds do not prove semantic paraphrase disjointness.",
+    "The shared retrieval corpus is unlabelled benchmark evidence, not a supervised training pool."
+  ]
+}

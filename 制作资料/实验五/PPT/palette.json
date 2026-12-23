@@ -1,0 +1,16 @@
+{
+  "bg": "#f8f3ea",
+  "paper": "#fefcf8",
+  "surface": "#f5ece1",
+  "surfaceDeep": "#ecdfd0",
+  "ink": "#32261f",
+  "muted": "#66574e",
+  "border": "#dacdbf",
+  "primary": "#8b3e1d",
+  "primarySoft": "#f9e1d4",
+  "accentSoft": "#fce3be",
+  "A": "#64748b",
+  "B": "#c77722",
+  "C": "#3478c1",
+  "C_plus": "#087f72"
+}

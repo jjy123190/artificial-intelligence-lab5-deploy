@@ -1,0 +1,25 @@
+{
+  "localLinksChecked": 13,
+  "formalReportsUnchanged": true,
+  "previewHTTP": 200,
+  "servedSummaryMatchesDelivery": true,
+  "browserQA": {
+    "base": "http://127.0.0.1:8876",
+    "checks": [
+      "home card and all task entries",
+      "all 12 table rows agree with sealed data",
+      "same-axis curves, toggles and keyboard readout",
+      "downloads contain real data and charts",
+      "case filters, four answers and source documents",
+      "protocol, improvements and direct reload",
+      "responsive layouts, navigation and no page overflow",
+      "request error offers a working retry",
+      "no JavaScript errors or failed real requests"
+    ],
+    "errors": [],
+    "failedRequests": [],
+    "at": "2026-12-22T06:11:28.181Z"
+  },
+  "reportProposal": "F:\\人工智能\\课程作业交付_20261219\\报告更新审阅_20261222\\改前检测与更新建议.md",
+  "reportStatus": "awaiting_skill_pre_edit_confirmation"
+}

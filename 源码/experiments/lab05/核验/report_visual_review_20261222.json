@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-22T09:59:06.065Z",
+  "reviewer": "Codex 会话内逐页视觉审阅",
+  "document": "低资源语言RAG课程实验报告.docx",
+  "docxSha256": "92a327cee59b6eafd57a8af68a9cbe4305a9ecb73ef355b73580abd8b074880f",
+  "renderReceipt": "核验/render_20261222/render_receipt.json",
+  "renderReceiptSha256": "9bda29dde6743044a831686d8f8b570abdcb7a109b24b84f1ec6214188bb187f",
+  "pageCount": 25,
+  "tableCount": 19,
+  "status": "passed",
+  "pages": [
+    {
+      "page": 1,
+      "path": "核验/render_20261222/page-01.png",
+      "sha256": "ede14991dc847dede72e9749d4d7da73d189ed56c5c060720f970e002ae90a2c",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 2,
+      "path": "核验/render_20261222/page-02.png",
+      "sha256": "910c3f85bab9efe2157afa5020322e21ffcad1a65ee0cbdfcd9eed237e578506",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 3,
+      "path": "核验/render_20261222/page-03.png",
+      "sha256": "43ea35e206b8beeb45541b78afc4260a2d69d74f2fb4077fb2e59a54b772b7a8",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 4,
+      "path": "核验/render_20261222/page-04.png",
+      "sha256": "3a6a079a36444fa5ee2ed598bae9b09678bec38e33b47af39c2a6953328e3746",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 5,
+      "path": "核验/render_20261222/page-05.png",
+      "sha256": "05655546c3cd04183852bbcbf872ca3a65acdc9e1a355ae4d5df347be8aa9312",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 6,
+      "path": "核验/render_20261222/page-06.png",
+      "sha256": "57aedbd531746dddfed1e2ba0992f596e95a5aab07049c6e02453fe241866276",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 7,
+      "path": "核验/render_20261222/page-07.png",
+      "sha256": "25d9c2ac0a2c504542270e0adde683b707d31646f9b6dab3ae76827ff623c6a8",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 8,
+      "path": "核验/render_20261222/page-08.png",
+      "sha256": "ca0802e9ca83c8c93c2149b65ccf66216acd6ee2aed06dbfc5d0b8547103decb",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 9,
+      "path": "核验/render_20261222/page-09.png",
+      "sha256": "1ddc23974dacb3889fe1e3172da6d58683c9224928adb0ed8726d34b0bd074e5",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 10,
+      "path": "核验/render_20261222/page-10.png",
+      "sha256": "57987806af5959b95e5e516697786e74cadf294ccf031d71067f441b8479587e",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 11,
+      "path": "核验/render_20261222/page-11.png",
+      "sha256": "128824087a1d6b9505b0d3325615ca99d7b8158eda6cbb44be94f1da92caac07",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 12,
+      "path": "核验/render_20261222/page-12.png",
+      "sha256": "1a73cf0c91698a09a56666386ba85d596cad1354d255ff35d3d851f0b13dcdd3",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 13,
+      "path": "核验/render_20261222/page-13.png",
+      "sha256": "dd5552221ae656f8d016452a6a27c454ad4a09544a1f8d3048f30aa6f1ae1c76",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 14,
+      "path": "核验/render_20261222/page-14.png",
+      "sha256": "f5066cb3f3c615d840887d375dd84c9607d74193990842f5666ce0dc10f307a7",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 15,
+      "path": "核验/render_20261222/page-15.png",
+      "sha256": "7b0242e2b7aa8d0d431f1853ec67d3ac1703f229dc6116747a54c16a3500ffc9",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 16,
+      "path": "核验/render_20261222/page-16.png",
+      "sha256": "57da956177ecf761fd22984b31c85e2323702feaaadd9740f949d2ce73edb863",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 17,
+      "path": "核验/render_20261222/page-17.png",
+      "sha256": "468474095ed14c5b0796a76e0ee9ca0a93c1fbd6e05675331ccbea16f8b93a9d",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 18,
+      "path": "核验/render_20261222/page-18.png",
+      "sha256": "33245fc969244cf08183df44bc801bcff2b7777eddbb82e35bfa7bf178e9f203",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 19,
+      "path": "核验/render_20261222/page-19.png",
+      "sha256": "274df6b138e0ecf3b5043ac62c3743867e5d735696502006735f8b67ff6ff11c",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 20,
+      "path": "核验/render_20261222/page-20.png",
+      "sha256": "0ce0d46f3ba80491270b55262e7aa0f76be904fd6c9406d5a8167377a3f0b03b",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 21,
+      "path": "核验/render_20261222/page-21.png",
+      "sha256": "2904035abb28bea6f7862835cf3725408042981b4e1536f3c976647058adc25e",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 22,
+      "path": "核验/render_20261222/page-22.png",
+      "sha256": "223b67d70bf23d780509b4109820bba9718e808881d9c022ce074434367c4714",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 23,
+      "path": "核验/render_20261222/page-23.png",
+      "sha256": "59bf37606e198f9f7af095f7684acb53730423f5490de9b69b4404a0d54b46e5",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 24,
+      "path": "核验/render_20261222/page-24.png",
+      "sha256": "b9f45bcf869baa50c3894c4c2075d1500de62f141d431f457959da9b08a42403",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    },
+    {
+      "page": 25,
+      "path": "核验/render_20261222/page-25.png",
+      "sha256": "3768f69482e40f55766c203021997f1849da360e5f4769224618c228eec77fcc",
+      "status": "passed",
+      "review": "已逐页视觉检查，正文、图表、表格和页眉页脚可见，未见裁切、重叠或缺页。"
+    }
+  ],
+  "limitations": "仅记录版面视觉核验；实验数值另由离线复算记录支撑。核验/report_word.pdf 是历史文件，未作为本次报告验收对象。"
+}

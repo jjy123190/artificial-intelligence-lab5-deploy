@@ -1,0 +1,185 @@
+{
+  "scope": "Stage18 frozen inputs, exported curves/charts, and reference source files",
+  "files": [
+    {
+      "path": "数据/四方法补测_20261222/audit.json",
+      "bytes": 3450,
+      "sha256": "101977d7d4f2a972c484c000ff5b334013c4fce5d0c16363bee9ea5824c6f455"
+    },
+    {
+      "path": "数据/四方法补测_20261222/charts/cumulative_dev.png",
+      "bytes": 254842,
+      "sha256": "d9cc9e84e3f08438b995057b4c8159035ec43da1cbb593f0a6e4056710dca6ad"
+    },
+    {
+      "path": "数据/四方法补测_20261222/charts/cumulative_dev.svg",
+      "bytes": 122682,
+      "sha256": "841260a3fa0ac031f5da1c5092592104aecfc593620cfc6556e2ce95b17a0b4c"
+    },
+    {
+      "path": "数据/四方法补测_20261222/charts/cumulative_test.png",
+      "bytes": 240199,
+      "sha256": "256b1459ecfff45ee8543242bc6550fcea087a018f9bd1f66dcd56f2cd1483b3"
+    },
+    {
+      "path": "数据/四方法补测_20261222/charts/cumulative_test.svg",
+      "bytes": 129360,
+      "sha256": "7236cee2fb7c42f65fd3a062e5dd862e3762dd8e0af1d7d628bf46a6b79bb6a1"
+    },
+    {
+      "path": "数据/四方法补测_20261222/charts/cumulative_train.png",
+      "bytes": 250651,
+      "sha256": "7a3e370ade9a4cd3237daed3d7696710a508206b79223522a7e02d246b2bc905"
+    },
+    {
+      "path": "数据/四方法补测_20261222/charts/cumulative_train.svg",
+      "bytes": 116582,
+      "sha256": "6d32fb784fbd30f6edf9e6b2793adb0fa64f5635026e7f791860556b62a70ec5"
+    },
+    {
+      "path": "数据/四方法补测_20261222/charts/split_comparison.png",
+      "bytes": 163736,
+      "sha256": "92ee5cd93a3f024c82a18ab8a0c6efbe35c3d7a335c26637fe41573a126ede3a"
+    },
+    {
+      "path": "数据/四方法补测_20261222/charts/split_comparison.svg",
+      "bytes": 117642,
+      "sha256": "79fe99927d4a2239e82ef415205318239eafabddf8f7004b1f7f8c4d78f9cafa"
+    },
+    {
+      "path": "数据/四方法补测_20261222/charts/three_splits_em.png",
+      "bytes": 354533,
+      "sha256": "fee879e952434faf0fae0c088ed20dcb6135c032077287badecfe2fc0311d8f1"
+    },
+    {
+      "path": "数据/四方法补测_20261222/charts/three_splits_em.svg",
+      "bytes": 163272,
+      "sha256": "4310cec0e62b43e15d457b9efa15e7edf161d6e0a3a5f0b9744d0a120def971d"
+    },
+    {
+      "path": "数据/四方法补测_20261222/charts/three_splits_f1.png",
+      "bytes": 352846,
+      "sha256": "ceef8a516c8b2026bc2b5cc3cf6fb240a6e5d560e8227c84a23c3d0eb5d54910"
+    },
+    {
+      "path": "数据/四方法补测_20261222/charts/three_splits_f1.svg",
+      "bytes": 177981,
+      "sha256": "dd130395f225b2d7564a0e19d77565e4cb44e5b7be1a6034b353c6e68a3d0246"
+    },
+    {
+      "path": "数据/四方法补测_20261222/corpus.json",
+      "bytes": 976028,
+      "sha256": "9485d5e4ef9bde0c7c8459a5968f4c2077e2ed31966d1315c25c4d79dd46c9c2"
+    },
+    {
+      "path": "数据/四方法补测_20261222/curves.csv",
+      "bytes": 126653,
+      "sha256": "579818c479797c8dfb1903861ee987d10e2f0c0446ea03f783667fad314c2b5d"
+    },
+    {
+      "path": "数据/四方法补测_20261222/experiment.json",
+      "bytes": 1934676,
+      "sha256": "618ac29c8d6dd97cd28d94566b36d7032cea339e9a22a1d8da165d1d821079f2"
+    },
+    {
+      "path": "数据/四方法补测_20261222/paired.csv",
+      "bytes": 2990,
+      "sha256": "10c31458b8eb6027a56223b6e239eefeb883e3c81c5ec648167759dcd665ebaa"
+    },
+    {
+      "path": "数据/四方法补测_20261222/PROTOCOL.md",
+      "bytes": 1890,
+      "sha256": "4f7497cba07c17a4989ee3f1c1f0416aa1e8e5b1e5ae3af841e1e106be9272aa"
+    },
+    {
+      "path": "数据/四方法补测_20261222/RESULTS.md",
+      "bytes": 6054,
+      "sha256": "a43b67e5a6bb5aa9f515763284578bd8944c2a5efea324b8f771260cc6962ed9"
+    },
+    {
+      "path": "数据/四方法补测_20261222/scores.jsonl",
+      "bytes": 1863833,
+      "sha256": "6e744eaaf2a3b87f01c17382eeac56aa68982b84a2b0c4af5bea7d81f842bf52"
+    },
+    {
+      "path": "数据/四方法补测_20261222/summary.csv",
+      "bytes": 1705,
+      "sha256": "6afadb43f71b17ce013564eb0db842c18db69a36c26b970f803cf005e2f51a70"
+    },
+    {
+      "path": "数据/阶段十八封存/dev_replay.json",
+      "bytes": 343,
+      "sha256": "8746dd13c7b7c41259245165a326df65b52a45e0adc2d4392887d2f166a537c9"
+    },
+    {
+      "path": "数据/阶段十八封存/freeze.json",
+      "bytes": 5163,
+      "sha256": "0cefd9e5d43e3e0eb9b851b5e720dcd3c603f7a07e116911d1d21a7a4f8fbf71"
+    },
+    {
+      "path": "数据/阶段十八封存/handoff_check.json",
+      "bytes": 963,
+      "sha256": "57555a2b7bbc352c2f8981bf5f8607ec4230489c2ca6dfd253cdcd60c485ca03"
+    },
+    {
+      "path": "数据/阶段十八封存/prediction_seal.json",
+      "bytes": 549,
+      "sha256": "13ea14fd3d9d4bf27be0c61a6c36c0ccef49f2364dbbce2c420c7a92acf5bfe2"
+    },
+    {
+      "path": "数据/阶段十八封存/predictions.jsonl",
+      "bytes": 1269617,
+      "sha256": "0f3949b5204e222f028baac9c9b26f95e69bdf60e541dfecd40e44b867320508"
+    },
+    {
+      "path": "数据/阶段十八封存/request_plan.json",
+      "bytes": 337,
+      "sha256": "a064706206686be6f96b883f4184324ab5223d62d95c67a662d3702789ea9caa"
+    },
+    {
+      "path": "数据/阶段十八封存/retrieval_receipt.json",
+      "bytes": 657,
+      "sha256": "54895c1b9eea0fc98c2b68231761db354d858b9ce19a504ea06e7f710a302084"
+    },
+    {
+      "path": "数据/阶段十八封存/scoring_started.json",
+      "bytes": 195,
+      "sha256": "9c0565fb5b762844b68f7e7240de0a3018dc848039cd6a807a24423f504320aa"
+    },
+    {
+      "path": "源代码/阶段十八/baseline_protocol.py",
+      "bytes": 6699,
+      "sha256": "e1597468aedd16fba6980bde778073b17925d5556782ee0ed505c39765360c5a"
+    },
+    {
+      "path": "源代码/阶段十八/build_delivery.py",
+      "bytes": 16165,
+      "sha256": "7c669f4c014fd4642659b98c6523f08d35f904aab2af3283d29bcb16e315c7c1"
+    },
+    {
+      "path": "源代码/阶段十八/freeze.json",
+      "bytes": 5163,
+      "sha256": "0cefd9e5d43e3e0eb9b851b5e720dcd3c603f7a07e116911d1d21a7a4f8fbf71"
+    },
+    {
+      "path": "源代码/阶段十八/frozen_eval.py",
+      "bytes": 3115,
+      "sha256": "ff69d8884591667c6fb5fca819e64519075eed7c1b5e5d5565b811ddac812a02"
+    },
+    {
+      "path": "源代码/阶段十八/prediction_seal.json",
+      "bytes": 549,
+      "sha256": "13ea14fd3d9d4bf27be0c61a6c36c0ccef49f2364dbbce2c420c7a92acf5bfe2"
+    },
+    {
+      "path": "源代码/阶段十八/run_supplement.py",
+      "bytes": 11819,
+      "sha256": "614047546ba1f2321f303bdc2d69d4014105de2371d7866b02311c16670ada65"
+    },
+    {
+      "path": "源代码/阶段十八/runtime_support.py",
+      "bytes": 8324,
+      "sha256": "f482c7566fbc4b1b4e2d4fcf0f0cf83934df532b15575c2d4148050c913d52a9"
+    }
+  ]
+}

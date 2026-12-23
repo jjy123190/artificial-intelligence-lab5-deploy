@@ -25,7 +25,8 @@
     "test:lab04-product": "node scripts/check-lab04-product.mjs",
     "test:lab04-product-contract": "node scripts/check-lab04-product-contract.mjs",
     "test:lab04-visuals": "node scripts/check-result-analysis.mjs",
-    "test:lab04-recovery": "node scripts/check-lab04-recovery.mjs"
+    "test:lab04-recovery": "node scripts/check-lab04-recovery.mjs",
+    "test:lab05": "node scripts/check-lab05-browser.mjs"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",

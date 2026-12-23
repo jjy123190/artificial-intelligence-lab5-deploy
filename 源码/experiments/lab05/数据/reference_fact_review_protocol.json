@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-19",
+  "status": "post_hoc_model_assisted_diagnostic",
+  "judge": "Codex assistant in this conversation",
+  "human_reviewer": false,
+  "blind": false,
+  "scope": "Existing v16 new_Dev12 raw English companion answers for A_native, B_monolingual, G_R5_checked; all 36 records retained.",
+  "material": "Fixed original English Dev questions, answer_pivot and gold_context_original; never current-world replacements; Hausa quality is not judged.",
+  "classes": {
+    "supported": "The answer conveys the reference fact, including explicit entity aliases.",
+    "contradicted": "The answer asserts a specific incompatible entity, date, relation or category for the asked fact.",
+    "undetermined": "An incomplete, tautological, nonresponsive or overspecific answer cannot be assigned a factual truth value from the frozen reference.",
+    "abstained": "Explicit abstain flag or a clear natural-language statement that the answer is unavailable; separately count flag versus content."
+  },
+  "rates": {
+    "reference_conflict": "contradicted / (supported + contradicted)",
+    "determinate_coverage": "(supported + contradicted) / non-abstained English companion outputs",
+    "lower_bound": "contradicted / non-abstained",
+    "upper_bound": "(contradicted + undetermined) / non-abstained"
+  },
+  "limits": [
+    "Not human accuracy or human factual hallucination rate.",
+    "Not a validated Hausa factual evaluation. English companion answers may disagree with Hausa output.",
+    "This is a single non-blind post-hoc machine review and has not been independently validated.",
+    "Reference text and question wording may be imperfect or historical.",
+    "Refusal changes the answered population and prevents a like-for-like general hallucination-reduction claim.",
+    "No source outputs, prompt, parameters or gold labels are altered."
+  ],
+  "test_data_parsed": false
+}

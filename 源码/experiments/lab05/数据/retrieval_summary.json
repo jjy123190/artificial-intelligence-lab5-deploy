@@ -1,0 +1,108 @@
+{
+  "retrieval": {
+    "B_monolingual": {
+      "all_Dev196": {
+        "n": 196,
+        "recall_at_1": 0.5816326530612245,
+        "recall_at_3": 0.7806122448979592,
+        "recall_at_20": 0.9183673469387755,
+        "hit_at_1": 114,
+        "hit_at_3": 153,
+        "hit_at_20": 180
+      },
+      "new_generation_Dev12": {
+        "n": 12,
+        "recall_at_1": 0.3333333333333333,
+        "recall_at_3": 0.75,
+        "recall_at_20": 0.9166666666666666,
+        "hit_at_1": 4,
+        "hit_at_3": 9,
+        "hit_at_20": 11
+      }
+    },
+    "C_translation_BM25": {
+      "all_Dev196": {
+        "n": 196,
+        "recall_at_1": 0.5714285714285714,
+        "recall_at_3": 0.6989795918367347,
+        "recall_at_20": 0.8928571428571429,
+        "hit_at_1": 112,
+        "hit_at_3": 137,
+        "hit_at_20": 175
+      },
+      "new_generation_Dev12": {
+        "n": 12,
+        "recall_at_1": 0.5,
+        "recall_at_3": 0.5,
+        "recall_at_20": 0.8333333333333334,
+        "hit_at_1": 6,
+        "hit_at_3": 6,
+        "hit_at_20": 10
+      }
+    },
+    "D_crosslingual_E5": {
+      "all_Dev196": {
+        "n": 196,
+        "recall_at_1": 0.45918367346938777,
+        "recall_at_3": 0.6377551020408163,
+        "recall_at_20": 0.8010204081632653,
+        "hit_at_1": 90,
+        "hit_at_3": 125,
+        "hit_at_20": 157
+      },
+      "new_generation_Dev12": {
+        "n": 12,
+        "recall_at_1": 0.25,
+        "recall_at_3": 0.4166666666666667,
+        "recall_at_20": 0.6666666666666666,
+        "hit_at_1": 3,
+        "hit_at_3": 5,
+        "hit_at_20": 8
+      }
+    },
+    "Dprime_density": {
+      "all_Dev196": {
+        "n": 196,
+        "recall_at_1": 0.5459183673469388,
+        "recall_at_3": 0.7244897959183674,
+        "recall_at_20": 0.8673469387755102,
+        "hit_at_1": 107,
+        "hit_at_3": 142,
+        "hit_at_20": 170
+      },
+      "new_generation_Dev12": {
+        "n": 12,
+        "recall_at_1": 0.25,
+        "recall_at_3": 0.5,
+        "recall_at_20": 0.6666666666666666,
+        "hit_at_1": 3,
+        "hit_at_3": 6,
+        "hit_at_20": 8
+      }
+    },
+    "E_R5": {
+      "all_Dev196": {
+        "n": 196,
+        "recall_at_1": 0.6224489795918368,
+        "recall_at_3": 0.7857142857142857,
+        "recall_at_20": 0.8673469387755102,
+        "hit_at_1": 122,
+        "hit_at_3": 154,
+        "hit_at_20": 170
+      },
+      "new_generation_Dev12": {
+        "n": 12,
+        "recall_at_1": 0.4166666666666667,
+        "recall_at_3": 0.5833333333333334,
+        "recall_at_20": 0.6666666666666666,
+        "hit_at_1": 5,
+        "hit_at_3": 7,
+        "hit_at_20": 8
+      }
+    }
+  },
+  "generation_implied": false,
+  "independent_test": false,
+  "test_evaluations": 0,
+  "B_translation_quality": "unreviewed fixed machine translation; read corpus_summary_final.json for warnings"
+}

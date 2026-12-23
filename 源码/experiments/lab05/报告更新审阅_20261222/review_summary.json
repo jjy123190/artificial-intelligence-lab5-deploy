@@ -1,0 +1,72 @@
+{
+  "hanCharacters": 5879,
+  "scriptParagraphs": 67,
+  "scriptHeadings": 38,
+  "candidateCount": 129,
+  "rename": {
+    "candidates": 55,
+    "groups": 4,
+    "groupsPerCandidateParagraph": 0.07272727272727272,
+    "paragraphsAtLeastTwo": 0,
+    "labels": {
+      "0组": 51,
+      "1组": 4
+    }
+  },
+  "cohesion": {
+    "candidates": 55,
+    "labels": {
+      "无法判断": 3,
+      "明确承接": 32,
+      "有关但转换突然": 20
+    },
+    "longestChain": 9,
+    "longChains": [
+      {
+        "interfaces": 7,
+        "startLine": 166,
+        "endLine": 209,
+        "disposition": "保留",
+        "reason": "核查定义与分母解释，或编号限制与复现流程的必要承接；候选序列跨标题和表格，不制造人为跳转。"
+      },
+      {
+        "interfaces": 9,
+        "startLine": 225,
+        "endLine": 261,
+        "disposition": "保留",
+        "reason": "核查定义与分母解释，或编号限制与复现流程的必要承接；候选序列跨标题和表格，不制造人为跳转。"
+      }
+    ]
+  },
+  "colon": {
+    "candidates": 18,
+    "conclusion": 0,
+    "metadata": 17,
+    "otherBody": 1,
+    "conclusionRatioAllCandidates": 0,
+    "conclusionRatioBody": 0
+  },
+  "iso3": {
+    "candidates": 1,
+    "highlyIsomorphic": 0
+  },
+  "enumerations": {
+    "raw": 22,
+    "effective": 7,
+    "planned": 7,
+    "retained": 15
+  },
+  "semicolons": {
+    "raw": 65,
+    "effective": 26,
+    "planned": 26,
+    "retained": 39
+  },
+  "quotes": {
+    "pairs": 12,
+    "planned": 0,
+    "retained": 12
+  },
+  "noRawCandidatesRemoved": true,
+  "articleModified": false
+}

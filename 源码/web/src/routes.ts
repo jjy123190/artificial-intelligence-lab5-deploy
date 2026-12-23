@@ -24,6 +24,7 @@ export type Address = {
   moduleId?: string;
 };
 export const modules: Record<LabId, string[]> = {
+  lab05: ["comparison", "curves", "cases", "protocol", "improvements"],
   lab04: ["inference", "protocol", "evaluation"],
   lab03: ["search", "optimization", "assistant", "evaluation"],
   lab01: ["representation", "industry", "demo", "limitations"],

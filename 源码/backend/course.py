@@ -24,6 +24,13 @@ LABS["lab04"]={"id":"lab04","number":"04","name":"小样本图像分类","summar
  {"id":"protocol","title":"模型说明","requirement":"ResNet12、图像特征与局部区域匹配。","description":"了解模型结构、输入要求和分类方式。","kind":"使用说明"},
  {"id":"evaluation","title":"模型对比","requirement":"Baseline、MAML、校准策略与局部匹配的固定任务比较。","description":"比较全部分类方案的准确率、置信区间和推理条件。","kind":"模型性能"}]}
 
+LABS["lab05"]={"id":"lab05","number":"05","name":"低资源语言检索增强问答","summary":"在同一批豪萨语问题上比较四种问答方法，查看训练、验证、测试结果与逐题证据。","code":"experiments/lab05/","entry":"#/labs/lab05","modules":[
+ {"id":"comparison","title":"四方法对比","requirement":"同题、同分母比较原生模型、单语RAG、英文检索RAG与短答改进。","description":"切换数据划分，比较完全匹配率、F1与配对提升。","kind":"实验结果"},
+ {"id":"curves","title":"评估曲线","requirement":"训练、验证、测试同坐标对照，曲线终点与结果表一致。","description":"查看四方法累计评估曲线，以及同一方法在三种划分上的变化。","kind":"可视化"},
+ {"id":"cases","title":"逐题案例","requirement":"逐题保留豪萨语问题、参考答案、模型输出与来源证据。","description":"按提升或失败案例筛选，比较四种回答并展开检索文档。","kind":"案例分析"},
+ {"id":"protocol","title":"实验方案","requirement":"固定模型、检索库、提示词与评分口径，保存可复核预测。","description":"了解四种方法的流程、数据划分与复现实验设置。","kind":"方法说明"},
+ {"id":"improvements","title":"提升方向","requirement":"结合实际失败类型，给出下一轮可验证的改进方案。","description":"从证据利用、翻译短答和独立验证三个方面分析后续空间。","kind":"结果讨论"}]}
+
 # 正式报告/源码使用第33组；实验三演示材料保留另一平台的第4组文件名。
 FILES={
  "lab01":{
@@ -47,6 +54,12 @@ FILES["lab03"]={
 # Obsolete lab04 reports, slides and videos were removed on 2026-11-27.
 # Register new materials only after they match the current model release.
 FILES["lab04"]={}
+FILES["lab05"]={
+ "report":("实验五课程报告","deliverables/lab5/实验五_低资源语言RAG_实验报告.docx","report"),
+ "slides":("实验五汇报PPT","deliverables/lab5/实验五_豪萨语RAG_汇报.pptx","slides"),
+ "slides-pdf":("实验五PPT预览","deliverables/lab5/实验五_豪萨语RAG_汇报.pdf","slides"),
+ "presentation-video":("实验五PPT汇报视频","deliverables/lab5/实验五_PPT汇报_1.5倍语速.mp4","video"),
+ "demo-video":("实验五网页演示","deliverables/lab5/实验五_网页演示_90秒.mp4","video")}
 
 def _material_path(relative):
     base = ROOT.parent if ROOT.name == "源码" and (ROOT.parent / "deliverables").is_dir() else ROOT
@@ -69,7 +82,7 @@ def catalog():
             files.append({"id":id,"label":label,"kind":kind,"path":relative,"available":path.is_file(),"bytes":path.stat().st_size if path.is_file() else 0,
                 "href":"/api/course/files/"+lab["id"]+"/"+id})
         labs.append({**lab,"files":files})
-    return {"title":"股权知识与智能推理实验平台","scene":"企业股权关系、结构线索与人工复核","labs":labs,"note":"网站仅展示实验、交互与可视化，共享案例与基础能力；各实验方法和结果独立版本。"}
+    return {"title":"人工智能课程实验平台","scene":"知识表示、智能推理、图像识别与语言问答","labs":labs,"note":"网站仅展示实验、交互与可视化，共享案例与基础能力；各实验方法和结果独立版本。"}
 
 def file_path(lab,identifier):
     if lab not in FILES or identifier not in FILES[lab]:raise KeyError("文件入口不存在")

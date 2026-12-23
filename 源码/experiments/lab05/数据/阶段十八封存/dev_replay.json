@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-22T12:59:28.531710+08:00",
+  "summary": {
+    "A_native": {
+      "EM_count": 26,
+      "F1": 0.15941233636311666,
+      "n": 196
+    },
+    "B_monolingual": {
+      "EM_count": 61,
+      "F1": 0.4330054904323456,
+      "n": 196
+    }
+  },
+  "exact_prompt_replay_rows": 392,
+  "fresh_generation_calls": 0
+}

@@ -71,6 +71,7 @@ const CoursePortal = lazy(() => import("./components/CoursePortal"));
 const LabOne = lazy(() => import("./components/LabOne"));
 const LabThree = lazy(() => import("./components/LabThree"));
 const LabFour = lazy(() => import("./components/LabFour"));
+const LabFive = lazy(() => import("./components/LabFive"));
 const LabTwo = lazy(() => import("./components/LabTwo"));
 // Experiment four keeps a sampled episode while its explanation/results tabs change.
 const taskInstanceKey = (address: Address) =>
@@ -847,10 +848,12 @@ export default function App() {
                 ? "三"
                 : address.labId === "lab04"
                   ? "四"
-                  : "二")
+                  : address.labId === "lab05"
+                    ? "五"
+                    : "二")
           : names[route]) +
       (address.labId === "lab02" ? " · 实验二" : "") +
-      " · 股权推理";
+      " · 人工智能课程";
   }, [
     route,
     entity?.name,
@@ -885,13 +888,17 @@ export default function App() {
         跳转到主要内容
       </a>
       <header ref={headerRef} className="app-header course-app-header">
-        <a className="brand" href="#/home" aria-label="股权知识实验平台首页">
+        <a
+          className="brand"
+          href="#/home"
+          aria-label="人工智能课程实验平台首页"
+        >
           <span className="brand-symbol">
             <Graph size={24} weight="bold" />
           </span>
           <span>
-            股权知识实验
-            <span className="brand-subtitle">知识表示 · 智能推理</span>
+            人工智能实验
+            <span className="brand-subtitle">方法 · 实验 · 结果</span>
           </span>
         </a>
         <nav aria-label="主导航" className="course-navigation">
@@ -934,6 +941,14 @@ export default function App() {
           >
             <ImageSquare size={18} />
             <span>实验四</span>
+          </a>
+          <a
+            href={labHref("lab05")}
+            className={address.labId === "lab05" ? "active" : ""}
+            aria-current={address.labId === "lab05" ? "location" : undefined}
+          >
+            <BookOpen size={18} />
+            <span>实验五</span>
           </a>
           <ActionMenu
             label="公共工具"
@@ -1047,6 +1062,8 @@ export default function App() {
                   <LabOne lab={lab} moduleId={moduleId} active={active} />
                 ) : labId === "lab03" ? (
                   <LabThree lab={lab} moduleId={moduleId} active={active} />
+                ) : labId === "lab05" ? (
+                  <LabFive lab={lab} moduleId={moduleId} active={active} />
                 ) : labId === "lab04" ? (
                   <LabFour
                     lab={lab}

@@ -1,0 +1,290 @@
+[
+  {
+    "answer_pivot": [
+      "15th century"
+    ],
+    "answer_start_original": [
+      83
+    ],
+    "article_key": "european exploration of africa",
+    "article_title": "European exploration of Africa",
+    "eligible_native_supervision": true,
+    "gold_context_original": "European exploration of Sub-Saharan Africa begins with the Age of Discovery in the 15th century, pioneered by the Kingdom of Portugal under Henry the Navigator. The Cape of Good Hope was first reached by Bartolomeu Dias on 12 March 1488, opening the important sea route to India and the Far East, but European exploration of Africa itself remained very limited during the 16th and 17th centuries. The European powers were content to establish trading posts along the coast while they were actively exploring and colonizing the New World. European exploration of the interior of Africa was thus mostly left to the Muslim slave traders, who in tandem with the Muslim conquest of Sudan established far-reaching networks and supported the economy of a number of Sahelian kingdoms during the 15th to 18th centuries.",
+    "gold_doc_id": "p_1081e1fcfbb2a3d3b9b5",
+    "key": "hau:dev:110",
+    "language": "hau",
+    "native_aliases": [
+      "ƙarni na 15"
+    ],
+    "question": "A wace shekara turawa suka zo Afrika?",
+    "question_en": "In what year did the Europeans come to Africa?",
+    "sampling_type": "date_year",
+    "source_id": "110",
+    "split": "dev",
+    "split_group_id": "grp_dab053104cfafe7663f0"
+  },
+  {
+    "answer_pivot": [
+      "Petroleum and natural gas"
+    ],
+    "answer_start_original": [
+      0
+    ],
+    "article_key": "economy of qatar",
+    "article_title": "Economy of Qatar",
+    "eligible_native_supervision": true,
+    "gold_context_original": "Petroleum and natural gas are the cornerstones of Qatar's economy and account for more than 70% of total government revenue, more than 60% of gross domestic product, and roughly 85% of export earnings. Qatar has the world's third largest proven natural gas reserve and is the second-largest exporter of natural gas.",
+    "gold_doc_id": "p_38655b5588e971f1c225",
+    "key": "hau:dev:125",
+    "language": "hau",
+    "native_aliases": [
+      "man fetur da gas"
+    ],
+    "question": "Menene ginshikin tushen samun arzikin Qatar?",
+    "question_en": "What is the main source of income of Qatar?",
+    "sampling_type": "entity_other",
+    "source_id": "125",
+    "split": "dev",
+    "split_group_id": "grp_23a1d77965a639de253b"
+  },
+  {
+    "answer_pivot": [
+      "Wharton School of the University of Pennsylvania"
+    ],
+    "answer_start_original": [
+      25
+    ],
+    "article_key": "donald trump",
+    "article_title": "Donald Trump",
+    "eligible_native_supervision": true,
+    "gold_context_original": "Trump graduated from the Wharton School of the University of Pennsylvania with a bachelor's degree in 1968. He became president of his father Fred Trump's real estate business in 1971 and renamed it The Trump Organization. Trump expanded the company's operations to building and renovating skyscrapers, hotels, casinos, and golf courses. He later started side ventures, mostly by licensing his name. From 2004 to 2015, he co-produced and hosted the reality television series The Apprentice. Trump and his businesses have been involved in more than 4,000 state and federal legal actions, including six bankruptcies.",
+    "gold_doc_id": "p_dc120d7257a6cfa3e184",
+    "key": "hau:dev:145",
+    "language": "hau",
+    "native_aliases": [
+      "Wharton School of the University of Pennsylvania"
+    ],
+    "question": "Wace jami'a Donald Trump gama?",
+    "question_en": "Which university did Donald Trump finish from?",
+    "sampling_type": "entity_other",
+    "source_id": "145",
+    "split": "dev",
+    "split_group_id": "grp_52d2b1ad80eb3b563d9c"
+  },
+  {
+    "answer_pivot": [
+      "Chief of Army Staff"
+    ],
+    "answer_start_original": [
+      126
+    ],
+    "article_key": "nigerian army",
+    "article_title": "Nigerian Army",
+    "eligible_native_supervision": true,
+    "gold_context_original": "The Nigerian Army (NA) is the land force of the Nigerian Armed Forces. It is governed by the Nigerian Army Council (NAC). The Chief of Army Staff is the highest ranking military officer of the Nigerian Army. History.",
+    "gold_doc_id": "p_e8b07bd5f387de32502c",
+    "key": "hau:dev:147",
+    "language": "hau",
+    "native_aliases": [
+      "Shugaban hafsan soji"
+    ],
+    "question": "Mene ne mafi girman matsayi a cikin Sojojin Najeriya?",
+    "question_en": "What is the highest rank in the Nigerian Army?",
+    "sampling_type": "entity_other",
+    "source_id": "147",
+    "split": "dev",
+    "split_group_id": "grp_67de5e8b2f9e40e188a5"
+  },
+  {
+    "answer_pivot": [
+      "Uruguay"
+    ],
+    "answer_start_original": [
+      11
+    ],
+    "article_key": "1930 fifa world cup",
+    "article_title": "1930 FIFA World Cup",
+    "eligible_native_supervision": true,
+    "gold_context_original": "Argentina, Uruguay, the United States and Yugoslavia each won their respective groups to qualify for the semi-finals. In the final, hosts and pre-tournament favourites Uruguay defeated Argentina 4–2 in front of a crowd of 68,346 people to become the first nation to win the World Cup.",
+    "gold_doc_id": "p_43d3496e4cdb9013a525",
+    "key": "hau:dev:189",
+    "language": "hau",
+    "native_aliases": [
+      "Uruguay"
+    ],
+    "question": "Wace kungiya ce ta lashe kofin duniya na farko?",
+    "question_en": "Which team won the first FIFA world cup?",
+    "sampling_type": "entity_other",
+    "source_id": "189",
+    "split": "dev",
+    "split_group_id": "grp_5a25b390857d9aaa86fb"
+  },
+  {
+    "answer_pivot": [
+      "Lagos"
+    ],
+    "answer_start_original": [
+      0
+    ],
+    "article_key": "lagos",
+    "article_title": "Lagos",
+    "eligible_native_supervision": true,
+    "gold_context_original": "Lagos (Nigerian English: /ˈleɪɡɒs/; Yoruba: Èkó) is the largest city in Nigeria and the second most populous city in Africa, with a population of 15.4 million as of 2015 within the city proper - daily the Lagos area is growing by some 3,000 people, or around 1.1 million annually, so the true population figure of the greater Lagos area in 2022 is roughly 28 million (up from some 23.5 million in 2018). Lagos may therefore have overtaken Kinshasa as Africa's most populous city.\nLagos was the national capital of Nigeria until December 1991 before the government decided to move their capital to Abuja in the centre of the country. The Lagos metropolitan area has a total population of roughly 23.5 million as of 2018, making it the largest metropolitan area in Africa. Lagos is a major African financial centre and is the economic hub of Lagos State and Nigeria at large. The city has been described as the cultural, financial, and entertainment capital of Africa, and is a significant influence on commerce, entertainment, technology, education, politics, tourism, art, fashion. Lagos is also among the top ten of the world's fastest-growing cities and urban areas. The megacity has the fourth-highest GDP in Africa and houses one of the largest and busiest seaports on the continent. The Lagos metropolitan area is a major educational and cultural centre in Sub Saharan Africa.",
+    "gold_doc_id": "p_b08b0381b78e08630536",
+    "key": "hau:dev:200",
+    "language": "hau",
+    "native_aliases": [
+      "Legas"
+    ],
+    "question": "Wani birni ne a Najeria ya fara zama babban birni a Najeria?",
+    "question_en": "Which city in Nigeria first became the capital of Nigeria?",
+    "sampling_type": "entity_other",
+    "source_id": "200",
+    "split": "dev",
+    "split_group_id": "grp_25aa7e188f1618ab8943"
+  },
+  {
+    "answer_pivot": [
+      "2002"
+    ],
+    "answer_start_original": [
+      237
+    ],
+    "article_key": "priyanka chopra",
+    "article_title": "Priyanka Chopra",
+    "eligible_native_supervision": true,
+    "gold_context_original": "Although Chopra initially aspired to study aeronautical engineering, she accepted offers to join the Indian film industry, opportunities which arose as a result of her pageant wins. She made her acting debut in the Tamil film Thamizhan (2002). She then made her Bollywood debut in The Hero: Love Story of a Spy (2003). She played the leading lady in the box-office hits Andaaz (2003) and Mujhse Shaadi Karogi (2004) and received critical acclaim for her breakout role in the 2004 thriller Aitraaz. Chopra established herself with starring roles in the top-grossing productions Krrish and Don (both 2006), and she later reprised her role in their sequels.",
+    "gold_doc_id": "p_4e1bc4228704a04ff380",
+    "key": "hau:dev:206",
+    "language": "hau",
+    "native_aliases": [
+      "2002"
+    ],
+    "question": "A wace shekara Priyanka Chopra ta fara fim?",
+    "question_en": "In what year did Priyanka Chopra start filming?",
+    "sampling_type": "date_year",
+    "source_id": "206",
+    "split": "dev",
+    "split_group_id": "grp_50707e1386bd34e44b3b"
+  },
+  {
+    "answer_pivot": [
+      "French and English"
+    ],
+    "answer_start_original": [
+      374
+    ],
+    "article_key": "languages of cameroon",
+    "article_title": "Languages of Cameroon",
+    "eligible_native_supervision": true,
+    "gold_context_original": "Cameroon is home to at least 250 languages. However, some accounts report around 600 languages. These include 55 Afro-Asiatic languages, two Nilo-Saharan languages, four Ubangian languages, and 169 Niger–Congo languages. This latter group comprises one Senegambian language (Fulfulde), 28 Adamawa languages, and 142 Benue–Congo languages (130 of which are Bantu languages).\nFrench and English are official languages, a heritage of Cameroon's colonial past as a colony of both France and the United Kingdom from 1916 to 1960. Eight out of the ten regions of Cameroon are primarily francophone, representing 83% of the country's population, and two are anglophone, representing 17%. The anglophone proportion of the country is in constant regression, having decreased from 21% in 1976 to 20% in 1987 and to 17% in 2005, and is estimated at 16% in 2015 (whose fourth census should take place in 2015).",
+    "gold_doc_id": "p_683bd0ef88fa0bb88add",
+    "key": "hau:dev:25",
+    "language": "hau",
+    "native_aliases": [
+      "Faransanci da turanci"
+    ],
+    "question": "Wane yare ne mafi suna a ƙasar Kamaru?",
+    "question_en": "What is the most popular language in Cameroon?",
+    "sampling_type": "entity_other",
+    "source_id": "25",
+    "split": "dev",
+    "split_group_id": "grp_c1fdb6dac5335e87c924"
+  },
+  {
+    "answer_pivot": [
+      "Tsukiji"
+    ],
+    "answer_start_original": [
+      4
+    ],
+    "article_key": "tsukiji fish market",
+    "article_title": "Tsukiji fish market",
+    "eligible_native_supervision": true,
+    "gold_context_original": "The Tsukiji Market (築地市場, Tsukiji shijō), supervised by the Tokyo Metropolitan Central Wholesale Market (東京都中央卸売市場, Tōkyō-to Chūō Oroshiuri Shijō) of the Tokyo Metropolitan Bureau of Industrial and Labor Affairs, was the largest wholesale fish and seafood market in the world. It was also one of the largest wholesale supermarkets of any kind. The market opened on 11 February 1935 as a replacement for an older market that was destroyed in the 1923 Great Kantō earthquake. It was closed on 6 October 2018, with operations moving to the new Toyosu Market.",
+    "gold_doc_id": "p_b6a40fb21aa605425cd8",
+    "key": "hau:dev:42",
+    "language": "hau",
+    "native_aliases": [
+      "Tsukiji"
+    ],
+    "question": "Yaya sunan babbar kasuwar siyar da kifi ta duniya da ke a kasar Japan?",
+    "question_en": "What is the name of the largest fish market in Japan?",
+    "sampling_type": "entity_other",
+    "source_id": "42",
+    "split": "dev",
+    "split_group_id": "grp_1b876f9fb5a14d8df67c"
+  },
+  {
+    "answer_pivot": [
+      "Maritime transport"
+    ],
+    "answer_start_original": [
+      0
+    ],
+    "article_key": "maritime transport",
+    "article_title": "Maritime transport",
+    "eligible_native_supervision": true,
+    "gold_context_original": "Maritime transport (or ocean transport) and hydraulic effluvial transport, or more generally waterborne transport, is the transport of people (passengers) or goods (cargo) via waterways. Freight transport by sea has been widely used throughout recorded history. The advent of aviation has diminished the importance of sea travel for passengers, though it is still popular for short trips and pleasure cruises. Transport by water is cheaper than transport by air, despite fluctuating exchange rates and a fee placed on top of freighting charges for carrier companies known as the currency adjustment factor. Maritime transport accounts for roughly 80% of international trade, according to UNCTAD in 2020.",
+    "gold_doc_id": "p_6d056295ca6208b0ae8c",
+    "key": "hau:dev:49",
+    "language": "hau",
+    "native_aliases": [
+      "sufurin jirgin ruwa"
+    ],
+    "question": "Wace hanya ake amfani da ita wurin shigo da kaya qasashe wanda akan iya yin watannin kafin aya sukai wata qasar?",
+    "question_en": "What are the widely used mode of transportation that are used to import goods that can take months before they arrive in another country?",
+    "sampling_type": "entity_other",
+    "source_id": "49",
+    "split": "dev",
+    "split_group_id": "grp_d2ad8f065cf8c57ae116"
+  },
+  {
+    "answer_pivot": [
+      "red card"
+    ],
+    "answer_start_original": [
+      156
+    ],
+    "article_key": "fouls and misconduct (association football)",
+    "article_title": "Fouls and misconduct (association football)",
+    "eligible_native_supervision": true,
+    "gold_context_original": "Misconduct will result in the player either receiving a caution (indicated by a yellow card) or being dismissed (\"sent off\") from the field (indicated by a red card). A dismissed player cannot be replaced; their team is required to play the remainder of the game with one fewer player. A second caution results in the player being dismissed. The referee has considerable discretion in applying the Laws; in particular, the offence of unsporting behaviour may be used to deal with most events that violate the spirit of the game, even if they are not listed as specific offences.",
+    "gold_doc_id": "p_0d06ee3de1f84285021f",
+    "key": "hau:dev:9",
+    "language": "hau",
+    "native_aliases": [
+      "jan kati"
+    ],
+    "question": "Wane launi na katin ke buƙatar ɗan wasan ƙwallon ƙafa ya daina wasa kuma ya bar filin nan da nan?",
+    "question_en": "What colour of card requires a soccer player to stop playing and leave the field immediately?",
+    "sampling_type": "entity_other",
+    "source_id": "9",
+    "split": "dev",
+    "split_group_id": "grp_04c90f6c387d2ad4a7c4"
+  },
+  {
+    "answer_pivot": [
+      "Shaka kaSenzangakhona"
+    ],
+    "answer_start_original": [
+      0
+    ],
+    "article_key": "shaka",
+    "article_title": "Shaka",
+    "eligible_native_supervision": true,
+    "gold_context_original": "Shaka kaSenzangakhona ( – 22 September 1828), also known as Shaka Zulu () and Sigidi kaSenzangakhona, was the founder of the Zulu Kingdom from 1816 to 1828. He was one of the most influential monarchs of the Zulu, responsible for re-organizing the military into a formidable force via a series of wide-reaching and influential reforms. Shaka was born in the lunar month of \"uNtulikazi\" (July) in the year of 1787 near present-day Melmoth, KwaZulu-Natal Province, the son of the Zulu chief Senzangakhona. Spurned as an illegitimate son, Shaka spent his childhood in his mother's settlements, where he was initiated into an \"ibutho lempi\" (fighting unit), serving as a warrior under Dingiswayo.",
+    "gold_doc_id": "p_bc66dba25c18fdd7e7c8",
+    "key": "hau:dev:98",
+    "language": "hau",
+    "native_aliases": [
+      "Shaka kaSenzangakhona"
+    ],
+    "question": "Wanene ya kafa masarautar Zulu daga 1816 zuwa 1828?",
+    "question_en": "Who is the founder of the Zulu kingdom from 1816 to 1828?",
+    "sampling_type": "entity_other",
+    "source_id": "98",
+    "split": "dev",
+    "split_group_id": "grp_cac490cecbc5a937694b"
+  }
+]

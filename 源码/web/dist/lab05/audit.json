@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "samePopulation": [
+    {
+      "split": "train",
+      "method": "A",
+      "questionCount": 179,
+      "labeledCount": 178,
+      "orderedKeysSha256": "c8b867e3270a354da7492ade181b7046707e52851f72cd4bf6e17cbf4aa14755",
+      "samePopulation": true
+    },
+    {
+      "split": "train",
+      "method": "B",
+      "questionCount": 179,
+      "labeledCount": 178,
+      "orderedKeysSha256": "c8b867e3270a354da7492ade181b7046707e52851f72cd4bf6e17cbf4aa14755",
+      "samePopulation": true
+    },
+    {
+      "split": "train",
+      "method": "C",
+      "questionCount": 179,
+      "labeledCount": 178,
+      "orderedKeysSha256": "c8b867e3270a354da7492ade181b7046707e52851f72cd4bf6e17cbf4aa14755",
+      "samePopulation": true
+    },
+    {
+      "split": "train",
+      "method": "C_plus",
+      "questionCount": 179,
+      "labeledCount": 178,
+      "orderedKeysSha256": "c8b867e3270a354da7492ade181b7046707e52851f72cd4bf6e17cbf4aa14755",
+      "samePopulation": true
+    },
+    {
+      "split": "dev",
+      "method": "A",
+      "questionCount": 196,
+      "labeledCount": 196,
+      "orderedKeysSha256": "f84afe77c577b26c07bd36d87b5579234a019baecb5180ce33a98badb07c33f0",
+      "samePopulation": true
+    },
+    {
+      "split": "dev",
+      "method": "B",
+      "questionCount": 196,
+      "labeledCount": 196,
+      "orderedKeysSha256": "f84afe77c577b26c07bd36d87b5579234a019baecb5180ce33a98badb07c33f0",
+      "samePopulation": true
+    },
+    {
+      "split": "dev",
+      "method": "C",
+      "questionCount": 196,
+      "labeledCount": 196,
+      "orderedKeysSha256": "f84afe77c577b26c07bd36d87b5579234a019baecb5180ce33a98badb07c33f0",
+      "samePopulation": true
+    },
+    {
+      "split": "dev",
+      "method": "C_plus",
+      "questionCount": 196,
+      "labeledCount": 196,
+      "orderedKeysSha256": "f84afe77c577b26c07bd36d87b5579234a019baecb5180ce33a98badb07c33f0",
+      "samePopulation": true
+    },
+    {
+      "split": "test",
+      "method": "A",
+      "questionCount": 299,
+      "labeledCount": 299,
+      "orderedKeysSha256": "acd4780aff1fa5d16538a3e139d580a6c880ed5805c4d1157755cfc1b1450902",
+      "samePopulation": true
+    },
+    {
+      "split": "test",
+      "method": "B",
+      "questionCount": 299,
+      "labeledCount": 299,
+      "orderedKeysSha256": "acd4780aff1fa5d16538a3e139d580a6c880ed5805c4d1157755cfc1b1450902",
+      "samePopulation": true
+    },
+    {
+      "split": "test",
+      "method": "C",
+      "questionCount": 299,
+      "labeledCount": 299,
+      "orderedKeysSha256": "acd4780aff1fa5d16538a3e139d580a6c880ed5805c4d1157755cfc1b1450902",
+      "samePopulation": true
+    },
+    {
+      "split": "test",
+      "method": "C_plus",
+      "questionCount": 299,
+      "labeledCount": 299,
+      "orderedKeysSha256": "acd4780aff1fa5d16538a3e139d580a6c880ed5805c4d1157755cfc1b1450902",
+      "samePopulation": true
+    }
+  ],
+  "historicalReplayed": true,
+  "oldArtifactsUnchanged": true,
+  "newPredictionsSealedAt": "2026-12-22T13:08:19.199937+08:00",
+  "newPredictionsSHA256": "0f3949b5204e222f028baac9c9b26f95e69bdf60e541dfecd40e44b867320508",
+  "newGenerationRows": 956,
+  "newUniqueCalls": 954,
+  "freezeSHA256": "0cefd9e5d43e3e0eb9b851b5e720dcd3c603f7a07e116911d1d21a7a4f8fbf71",
+  "parameterUpdates": 0,
+  "testSelectedParameters": false,
+  "factEvaluator": null
+}

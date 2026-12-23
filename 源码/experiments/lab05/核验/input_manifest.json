@@ -1,0 +1,72 @@
+[
+  {
+    "path": "数据/B_monolingual_rankings.jsonl",
+    "bytes": 271869,
+    "sha256": "d5e2a59c3d3b0c04044d4cea0fe12c26264411ea443232f117c01e210410aa82"
+  },
+  {
+    "path": "数据/C_translation_BM25_rankings.jsonl",
+    "bytes": 268788,
+    "sha256": "36198fd5c845972454d9a50897ead388f27386e057b99a1d5f7d41e8fd63d685"
+  },
+  {
+    "path": "数据/dev.jsonl",
+    "bytes": 221568,
+    "sha256": "997ea39e52b2d48d0ee90cc9bb3b4bfc247a9ee9322edbdfa28116c12a413ecf"
+  },
+  {
+    "path": "数据/Dprime_density_rankings.jsonl",
+    "bytes": 315646,
+    "sha256": "3132570c968c61a9227bbe1a9a9b95ee17ad052c3aef0f7212e9209171e54687"
+  },
+  {
+    "path": "数据/D_crosslingual_E5_rankings.jsonl",
+    "bytes": 283704,
+    "sha256": "13dbfd94304c1a20df8737d6bce95f1c970ec55bfb60d98273c4f215f632baab"
+  },
+  {
+    "path": "数据/E_R5_rankings.jsonl",
+    "bytes": 464794,
+    "sha256": "b233d284d8472b0a84451fc52d9588cf4a5c560b88a1389d1d2bf7fa25edbf6e"
+  },
+  {
+    "path": "数据/main_comparison_36.json",
+    "bytes": 165694,
+    "sha256": "cbc4facae033bd447f56600ea421f433f8920bd351e2672a03aa7227efe2fcfb"
+  },
+  {
+    "path": "数据/reference_dev12.json",
+    "bytes": 16237,
+    "sha256": "0db39d88667a1f48efe51811cff7c910fb3d8c0b9ed92171bc1b026c50c2479b"
+  },
+  {
+    "path": "数据/reference_fact_review_machine.json",
+    "bytes": 34997,
+    "sha256": "85fe55735fb4548b18191dff0bd9a826a3de80867b27e08fceb5f3ce9789f746"
+  },
+  {
+    "path": "数据/reference_fact_review_protocol.json",
+    "bytes": 1894,
+    "sha256": "9142bb5e8748382667f3246590bb11f26cac2a3178efa1cbc026dd53ee7cf3ad"
+  },
+  {
+    "path": "数据/retrieval_summary.json",
+    "bytes": 2837,
+    "sha256": "33cd67c30b0b79df9e21965ffc97d3a2bc2bc952078b133916d68d80766460b5"
+  },
+  {
+    "path": "数据/v16_comparison.jsonl",
+    "bytes": 316314,
+    "sha256": "caf6e6ad6aeffe6650ccaa5bc129d0bfdf7efa815e99a09e036f30951c2ea9f0"
+  },
+  {
+    "path": "数据/v16_outputs.jsonl",
+    "bytes": 626422,
+    "sha256": "bda8b9973597d703eb51850e74507b18511e0e6b60c938163ff0c3e5da359834"
+  },
+  {
+    "path": "数据/v16_report_data.json",
+    "bytes": 960107,
+    "sha256": "2651c1951ff8a6cd21ef1d60b244c0758565b36f181d69f536e575dcbf51da18"
+  }
+]
